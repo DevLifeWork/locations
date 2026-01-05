@@ -1,0 +1,870 @@
+[
+  {
+    "iso2": "01",
+    "name": "Ain",
+    "native": "Se faire",
+    "latitude": "46.06523850",
+    "longitude": "5.28477170"
+  },
+  {
+    "iso2": "02",
+    "name": "Aisne",
+    "native": "Aisne",
+    "latitude": "49.45328540",
+    "longitude": "3.60689900"
+  },
+  {
+    "iso2": "03",
+    "name": "Allier",
+    "native": "Allier",
+    "latitude": "46.36746410",
+    "longitude": "3.16388280"
+  },
+  {
+    "iso2": "04",
+    "name": "Alpes-de-Haute-Provence",
+    "native": "Alpes-de-Haute-Provence",
+    "latitude": "44.16408320",
+    "longitude": "6.18785150"
+  },
+  {
+    "iso2": "06",
+    "name": "Alpes-Maritimes",
+    "native": "Alpes-Maritimes",
+    "latitude": "43.94199960",
+    "longitude": "7.02026550"
+  },
+  {
+    "iso2": "6AE",
+    "name": "Alsace",
+    "native": "Alsace",
+    "latitude": "48.00987120",
+    "longitude": "7.58750210"
+  },
+  {
+    "iso2": "07",
+    "name": "Ardèche",
+    "native": "Ardèche",
+    "latitude": "44.81519400",
+    "longitude": "4.39865250"
+  },
+  {
+    "iso2": "08",
+    "name": "Ardennes",
+    "native": "Ardennes",
+    "latitude": "49.69801170",
+    "longitude": "4.67160050"
+  },
+  {
+    "iso2": "09",
+    "name": "Ariège",
+    "native": "Ariège",
+    "latitude": "42.94553680",
+    "longitude": "1.40655440"
+  },
+  {
+    "iso2": "10",
+    "name": "Aube",
+    "native": "Aube",
+    "latitude": "48.32019210",
+    "longitude": "4.19053970"
+  },
+  {
+    "iso2": "11",
+    "name": "Aude",
+    "native": "entendus",
+    "latitude": "43.05427330",
+    "longitude": "2.51247150"
+  },
+  {
+    "iso2": "ARA",
+    "name": "Auvergne-Rhône-Alpes",
+    "native": "Auvergne-Rhône-Alpes",
+    "latitude": "45.29681190",
+    "longitude": "4.66048090"
+  },
+  {
+    "iso2": "12",
+    "name": "Aveyron",
+    "native": "Aveyron",
+    "latitude": "44.31585740",
+    "longitude": "2.50656970"
+  },
+  {
+    "iso2": "67",
+    "name": "Bas-Rhin",
+    "native": "Bas-Rhin",
+    "latitude": "48.59917830",
+    "longitude": "7.53367290"
+  },
+  {
+    "iso2": "13",
+    "name": "Bouches-du-Rhône",
+    "native": "Bouches-du-Rhône",
+    "latitude": "43.54241820",
+    "longitude": "5.03432360"
+  },
+  {
+    "iso2": "BFC",
+    "name": "Bourgogne-Franche-Comté",
+    "native": "Bourgogne-Franche-Comté",
+    "latitude": "47.11871100",
+    "longitude": "4.96910440"
+  },
+  {
+    "iso2": "BRE",
+    "name": "Bretagne",
+    "native": "Bretagne",
+    "latitude": "48.26408450",
+    "longitude": "-2.92024080"
+  },
+  {
+    "iso2": "14",
+    "name": "Calvados",
+    "native": "Calvados",
+    "latitude": "49.09076480",
+    "longitude": "-0.24139510"
+  },
+  {
+    "iso2": "15",
+    "name": "Cantal",
+    "native": "Cantal",
+    "latitude": "45.04977010",
+    "longitude": "2.69971760"
+  },
+  {
+    "iso2": "CVL",
+    "name": "Centre-Val de Loire",
+    "native": "Centre-Val de Loire",
+    "latitude": "47.54902510",
+    "longitude": "1.73240620"
+  },
+  {
+    "iso2": "16",
+    "name": "Charente",
+    "native": "Charente",
+    "latitude": "45.73022670",
+    "longitude": "-0.72128760"
+  },
+  {
+    "iso2": "17",
+    "name": "Charente-Maritime",
+    "native": "Charente-Maritime",
+    "latitude": "45.73022670",
+    "longitude": "-0.72128760"
+  },
+  {
+    "iso2": "18",
+    "name": "Cher",
+    "native": "Cher",
+    "latitude": "47.02488240",
+    "longitude": "2.57533340"
+  },
+  {
+    "iso2": "CP",
+    "name": "Clipperton",
+    "native": "Clipperton",
+    "latitude": "10.30212870",
+    "longitude": "-109.21783500"
+  },
+  {
+    "iso2": "19",
+    "name": "Corrèze",
+    "native": "Corrèze",
+    "latitude": "45.34290470",
+    "longitude": "1.81764240"
+  },
+  {
+    "iso2": "20R",
+    "name": "Corse",
+    "native": "Corsée",
+    "latitude": "42.18808960",
+    "longitude": "9.06841380"
+  },
+  {
+    "iso2": "2A",
+    "name": "Corse-du-Sud",
+    "native": "Corse-du-Sud",
+    "latitude": "41.87340830",
+    "longitude": "9.00870520"
+  },
+  {
+    "iso2": "21",
+    "name": "Côte-d'Or",
+    "native": "Côte-d'Or",
+    "latitude": "47.46550340",
+    "longitude": "4.74812230"
+  },
+  {
+    "iso2": "22",
+    "name": "Côtes-d'Armor",
+    "native": "Côtes-d'Armor",
+    "latitude": "48.46148770",
+    "longitude": "-2.75143280"
+  },
+  {
+    "iso2": "23",
+    "name": "Creuse",
+    "native": "Creuse",
+    "latitude": "46.05934850",
+    "longitude": "2.04890100"
+  },
+  {
+    "iso2": "79",
+    "name": "Deux-Sèvres",
+    "native": "Deux-Sèvres",
+    "latitude": "46.53914000",
+    "longitude": "-0.29947850"
+  },
+  {
+    "iso2": "24",
+    "name": "Dordogne",
+    "native": "Dordogne",
+    "latitude": "45.14291980",
+    "longitude": "0.63212580"
+  },
+  {
+    "iso2": "25",
+    "name": "Doubs",
+    "native": "Doubs",
+    "latitude": "46.93217740",
+    "longitude": "6.34762140"
+  },
+  {
+    "iso2": "26",
+    "name": "Drôme",
+    "native": "Drôme",
+    "latitude": "44.72953470",
+    "longitude": "5.20463720"
+  },
+  {
+    "iso2": "91",
+    "name": "Essonne",
+    "native": "Essonne",
+    "latitude": "48.53034020",
+    "longitude": "2.23929180"
+  },
+  {
+    "iso2": "27",
+    "name": "Eure",
+    "native": "Ton",
+    "latitude": "49.07563580",
+    "longitude": "0.96518290"
+  },
+  {
+    "iso2": "28",
+    "name": "Eure-et-Loir",
+    "native": "Eure-et-Loir",
+    "latitude": "48.44741020",
+    "longitude": "1.39988200"
+  },
+  {
+    "iso2": "29",
+    "name": "Finistère",
+    "native": "Finistère",
+    "latitude": "48.24511520",
+    "longitude": "-4.04409020"
+  },
+  {
+    "iso2": "973",
+    "name": "French Guiana",
+    "native": "French Guiana",
+    "latitude": "4.00398820",
+    "longitude": "-52.99999800"
+  },
+  {
+    "iso2": "PF",
+    "name": "French Polynesia",
+    "native": "Polynésie française",
+    "latitude": "-17.02437490",
+    "longitude": "-144.64348980"
+  },
+  {
+    "iso2": "TF",
+    "name": "French Southern and Antarctic Lands",
+    "native": "Terres du sud et de l'Antarctique français",
+    "latitude": "-49.23744200",
+    "longitude": "69.62275900"
+  },
+  {
+    "iso2": "30",
+    "name": "Gard",
+    "native": "Gardien",
+    "latitude": "43.95995000",
+    "longitude": "4.29763700"
+  },
+  {
+    "iso2": "32",
+    "name": "Gers",
+    "native": "Génie",
+    "latitude": "43.69552760",
+    "longitude": "0.41010190"
+  },
+  {
+    "iso2": "33",
+    "name": "Gironde",
+    "native": "Gironde",
+    "latitude": "44.88374600",
+    "longitude": "-0.60512640"
+  },
+  {
+    "iso2": "GES",
+    "name": "Grand-Est",
+    "native": "Grand-Est",
+    "latitude": "48.48451570",
+    "longitude": "6.11303500"
+  },
+  {
+    "iso2": "971",
+    "name": "Guadeloupe",
+    "native": "Guadeloupe",
+    "latitude": "16.25288270",
+    "longitude": "-61.56868550"
+  },
+  {
+    "iso2": "68",
+    "name": "Haut-Rhin",
+    "native": "Peau",
+    "latitude": "47.86547460",
+    "longitude": "7.23154330"
+  },
+  {
+    "iso2": "2B",
+    "name": "Haute-Corse",
+    "native": "Haute-Corse",
+    "latitude": "42.42196980",
+    "longitude": "9.10090650"
+  },
+  {
+    "iso2": "31",
+    "name": "Haute-Garonne",
+    "native": "Haute-Garonne",
+    "latitude": "43.30545460",
+    "longitude": "0.97167920"
+  },
+  {
+    "iso2": "43",
+    "name": "Haute-Loire",
+    "native": "Haute-Loire",
+    "latitude": "45.08572490",
+    "longitude": "3.83382610"
+  },
+  {
+    "iso2": "52",
+    "name": "Haute-Marne",
+    "native": "Haute-Marne",
+    "latitude": "48.13294140",
+    "longitude": "5.25291080"
+  },
+  {
+    "iso2": "70",
+    "name": "Haute-Saône",
+    "native": "Haute-Saône",
+    "latitude": "47.63842330",
+    "longitude": "6.09511410"
+  },
+  {
+    "iso2": "74",
+    "name": "Haute-Savoie",
+    "native": "Haute-Savoie",
+    "latitude": "46.06904060",
+    "longitude": "6.34453210"
+  },
+  {
+    "iso2": "87",
+    "name": "Haute-Vienne",
+    "native": "Haute-Vienne",
+    "latitude": "45.91901920",
+    "longitude": "1.20317680"
+  },
+  {
+    "iso2": "05",
+    "name": "Hautes-Alpes",
+    "native": "Hautes-Alpes",
+    "latitude": "44.65646660",
+    "longitude": "6.35202460"
+  },
+  {
+    "iso2": "65",
+    "name": "Hautes-Pyrénées",
+    "native": "Hautes-Pyrénées",
+    "latitude": "43.14379250",
+    "longitude": "0.15866610"
+  },
+  {
+    "iso2": "HDF",
+    "name": "Hauts-de-France",
+    "native": "Hauts-de-France",
+    "latitude": "50.10246060",
+    "longitude": "2.72475150"
+  },
+  {
+    "iso2": "92",
+    "name": "Hauts-de-Seine",
+    "native": "Hauts-de-Seine",
+    "latitude": "48.84018590",
+    "longitude": "2.19863000"
+  },
+  {
+    "iso2": "34",
+    "name": "Hérault",
+    "native": "Hérault",
+    "latitude": "43.59142200",
+    "longitude": "3.35533090"
+  },
+  {
+    "iso2": "IDF",
+    "name": "Île-de-France",
+    "native": "Île-de-France",
+    "latitude": "48.64430570",
+    "longitude": "2.75378630"
+  },
+  {
+    "iso2": "35",
+    "name": "Ille-et-Vilaine",
+    "native": "Ille-et-Vilaine",
+    "latitude": "48.17276810",
+    "longitude": "-1.64980920"
+  },
+  {
+    "iso2": "36",
+    "name": "Indre",
+    "native": "Interne",
+    "latitude": "46.81210570",
+    "longitude": "1.53820520"
+  },
+  {
+    "iso2": "37",
+    "name": "Indre-et-Loire",
+    "native": "Indre-et-Loire",
+    "latitude": "47.22320460",
+    "longitude": "0.68667030"
+  },
+  {
+    "iso2": "38",
+    "name": "Isère",
+    "native": "Isère",
+    "latitude": "45.28979320",
+    "longitude": "5.63438250"
+  },
+  {
+    "iso2": "39",
+    "name": "Jura",
+    "native": "Jura",
+    "latitude": "46.78336250",
+    "longitude": "5.78328570"
+  },
+  {
+    "iso2": "974",
+    "name": "La Réunion",
+    "native": "La Réunion",
+    "latitude": "-21.13073790",
+    "longitude": "55.53648010"
+  },
+  {
+    "iso2": "40",
+    "name": "Landes",
+    "native": "Landes",
+    "latitude": "44.00996940",
+    "longitude": "-0.64338720"
+  },
+  {
+    "iso2": "41",
+    "name": "Loir-et-Cher",
+    "native": "Loir-et-Cher",
+    "latitude": "47.65977520",
+    "longitude": "1.29718350"
+  },
+  {
+    "iso2": "42",
+    "name": "Loire",
+    "native": "Loire",
+    "latitude": "47.61507310",
+    "longitude": "-0.97843910"
+  },
+  {
+    "iso2": "44",
+    "name": "Loire-Atlantique",
+    "native": "Loire-Atlantique",
+    "latitude": "47.34816140",
+    "longitude": "-1.87274610"
+  },
+  {
+    "iso2": "45",
+    "name": "Loiret",
+    "native": "Loiret",
+    "latitude": "47.91387240",
+    "longitude": "2.30750360"
+  },
+  {
+    "iso2": "46",
+    "name": "Lot",
+    "native": "Parcelle",
+    "latitude": "44.62499180",
+    "longitude": "1.66577420"
+  },
+  {
+    "iso2": "47",
+    "name": "Lot-et-Garonne",
+    "native": "Lot-et-Garonne",
+    "latitude": "44.36917030",
+    "longitude": "0.45391580"
+  },
+  {
+    "iso2": "48",
+    "name": "Lozère",
+    "native": "Lozère",
+    "latitude": "44.54257060",
+    "longitude": "3.52111460"
+  },
+  {
+    "iso2": "49",
+    "name": "Maine-et-Loire",
+    "native": "Maine-et-Loire",
+    "latitude": "47.38863050",
+    "longitude": "-0.39090970"
+  },
+  {
+    "iso2": "50",
+    "name": "Manche",
+    "native": "Quelques",
+    "latitude": "49.09189520",
+    "longitude": "-1.24549520"
+  },
+  {
+    "iso2": "51",
+    "name": "Marne",
+    "native": "Marne",
+    "latitude": "48.96126400",
+    "longitude": "4.31224360"
+  },
+  {
+    "iso2": "972",
+    "name": "Martinique",
+    "native": "Martinique",
+    "latitude": "14.63679270",
+    "longitude": "-61.01582690"
+  },
+  {
+    "iso2": "53",
+    "name": "Mayenne",
+    "native": "Mayenne",
+    "latitude": "48.30442180",
+    "longitude": "-0.61798710"
+  },
+  {
+    "iso2": "976",
+    "name": "Mayotte",
+    "native": "Mayotte",
+    "latitude": "-12.82304800",
+    "longitude": "45.15207550"
+  },
+  {
+    "iso2": "69M",
+    "name": "Métropole de Lyon",
+    "native": "Métropole de Lyon",
+    "latitude": "45.74816160",
+    "longitude": "4.85568590"
+  },
+  {
+    "iso2": "54",
+    "name": "Meurthe-et-Moselle",
+    "native": "Meurthe-et-Moselle",
+    "latitude": "48.95596820",
+    "longitude": "5.98703830"
+  },
+  {
+    "iso2": "55",
+    "name": "Meuse",
+    "native": "Miuse",
+    "latitude": "49.01296850",
+    "longitude": "5.42866910"
+  },
+  {
+    "iso2": "56",
+    "name": "Morbihan",
+    "native": "Morbihan",
+    "latitude": "47.82598120",
+    "longitude": "-2.76334930"
+  },
+  {
+    "iso2": "57",
+    "name": "Moselle",
+    "native": "Moselle",
+    "latitude": "49.02072590",
+    "longitude": "6.53803520"
+  },
+  {
+    "iso2": "58",
+    "name": "Nièvre",
+    "native": "Nièvre",
+    "latitude": "47.11969710",
+    "longitude": "3.54488980"
+  },
+  {
+    "iso2": "59",
+    "name": "Nord",
+    "native": "Nord",
+    "latitude": "50.52896150",
+    "longitude": "3.08835080"
+  },
+  {
+    "iso2": "NOR",
+    "name": "Normandie",
+    "native": "Normandie",
+    "latitude": "49.06777080",
+    "longitude": "0.31385320"
+  },
+  {
+    "iso2": "NAQ",
+    "name": "Nouvelle-Aquitaine",
+    "native": "Nouvelle-Aquitaine",
+    "latitude": "45.40393670",
+    "longitude": "0.37561990"
+  },
+  {
+    "iso2": "NC",
+    "name": "Nouvelle-Calédonie",
+    "native": "Nouvelle-Calédonie",
+    "latitude": "-21.25000000",
+    "longitude": "165.30000000"
+  },
+  {
+    "iso2": "OCC",
+    "name": "Occitanie",
+    "native": "Occitanie",
+    "latitude": "43.64878510",
+    "longitude": "2.34356840"
+  },
+  {
+    "iso2": "60",
+    "name": "Oise",
+    "native": "Oise",
+    "latitude": "49.41205460",
+    "longitude": "2.40648780"
+  },
+  {
+    "iso2": "61",
+    "name": "Orne",
+    "native": "Orne",
+    "latitude": "48.57588800",
+    "longitude": "0.04487940"
+  },
+  {
+    "iso2": "75C",
+    "name": "Paris",
+    "native": "Paris",
+    "latitude": "48.85661400",
+    "longitude": "2.35222190"
+  },
+  {
+    "iso2": "62",
+    "name": "Pas-de-Calais",
+    "native": "Pas-de-Calais",
+    "latitude": "50.51440610",
+    "longitude": "2.25800780"
+  },
+  {
+    "iso2": "PDL",
+    "name": "Pays-de-la-Loire",
+    "native": "Pays-de-la-Loire",
+    "latitude": "47.65948640",
+    "longitude": "-0.81861430"
+  },
+  {
+    "iso2": "PAC",
+    "name": "Provence-Alpes-Côte-d’Azur",
+    "native": "Provence-Alpes-Côte-d’Azur",
+    "latitude": "44.05805630",
+    "longitude": "6.06385060"
+  },
+  {
+    "iso2": "63",
+    "name": "Puy-de-Dôme",
+    "native": "Puy-de-Dôme",
+    "latitude": "45.77264940",
+    "longitude": "2.96440700"
+  },
+  {
+    "iso2": "64",
+    "name": "Pyrénées-Atlantiques",
+    "native": "Pyrénées-Atlantiques",
+    "latitude": "43.18718650",
+    "longitude": "-0.72824740"
+  },
+  {
+    "iso2": "66",
+    "name": "Pyrénées-Orientales",
+    "native": "Pyrénées-Orientales",
+    "latitude": "42.62589400",
+    "longitude": "2.50650900"
+  },
+  {
+    "iso2": "69",
+    "name": "Rhône",
+    "native": "Rhône",
+    "latitude": "45.88023480",
+    "longitude": "4.56453360"
+  },
+  {
+    "iso2": "PM",
+    "name": "Saint Pierre and Miquelon",
+    "native": "Saint Pierre and Miquelon",
+    "latitude": "46.83745440",
+    "longitude": "-56.21205550"
+  },
+  {
+    "iso2": "BL",
+    "name": "Saint-Barthélemy",
+    "native": "Saint-Barthélemy",
+    "latitude": "17.90051340",
+    "longitude": "-62.82058710"
+  },
+  {
+    "iso2": "MF",
+    "name": "Saint-Martin",
+    "native": "Saint-Martin",
+    "latitude": "18.08140660",
+    "longitude": "-63.04671310"
+  },
+  {
+    "iso2": "71",
+    "name": "Saône-et-Loire",
+    "native": "Saône-et-Loire",
+    "latitude": "46.65570860",
+    "longitude": "4.55855480"
+  },
+  {
+    "iso2": "72",
+    "name": "Sarthe",
+    "native": "Sarthe",
+    "latitude": "48.02692870",
+    "longitude": "0.25382170"
+  },
+  {
+    "iso2": "73",
+    "name": "Savoie",
+    "native": "Savoie",
+    "latitude": "45.49489520",
+    "longitude": "6.38466040"
+  },
+  {
+    "iso2": "77",
+    "name": "Seine-et-Marne",
+    "native": "Seine-et-Marne",
+    "latitude": "48.61902070",
+    "longitude": "3.04181580"
+  },
+  {
+    "iso2": "76",
+    "name": "Seine-Maritime",
+    "native": "Seine-Maritime",
+    "latitude": "49.66323740",
+    "longitude": "0.94011340"
+  },
+  {
+    "iso2": "93",
+    "name": "Seine-Saint-Denis",
+    "native": "Seine-Saint-Denis",
+    "latitude": "48.90981250",
+    "longitude": "2.45286350"
+  },
+  {
+    "iso2": "80",
+    "name": "Somme",
+    "native": "Somme",
+    "latitude": "49.96894820",
+    "longitude": "2.37388550"
+  },
+  {
+    "iso2": "81",
+    "name": "Tarn",
+    "native": "Tarn",
+    "latitude": "43.79217410",
+    "longitude": "2.13396480"
+  },
+  {
+    "iso2": "82",
+    "name": "Tarn-et-Garonne",
+    "native": "Tarn-et-Garonne",
+    "latitude": "44.08065600",
+    "longitude": "1.20506330"
+  },
+  {
+    "iso2": "90",
+    "name": "Territoire de Belfort",
+    "native": "Territoire de Belfort",
+    "latitude": "47.62923100",
+    "longitude": "6.89930120"
+  },
+  {
+    "iso2": "95",
+    "name": "Val-d'Oise",
+    "native": "Val-d'Oise",
+    "latitude": "49.07507040",
+    "longitude": "2.20981140"
+  },
+  {
+    "iso2": "94",
+    "name": "Val-de-Marne",
+    "native": "Val-de-Marne",
+    "latitude": "48.77448930",
+    "longitude": "2.45433210"
+  },
+  {
+    "iso2": "83",
+    "name": "Var",
+    "native": "Notre",
+    "latitude": "43.41735510",
+    "longitude": "6.26646370"
+  },
+  {
+    "iso2": "84",
+    "name": "Vaucluse",
+    "native": "Vaucluse",
+    "latitude": "43.99386430",
+    "longitude": "5.18188980"
+  },
+  {
+    "iso2": "85",
+    "name": "Vendée",
+    "native": "Vendée",
+    "latitude": "46.67577320",
+    "longitude": "-1.29144630"
+  },
+  {
+    "iso2": "86",
+    "name": "Vienne",
+    "native": "Vienne",
+    "latitude": "45.52524000",
+    "longitude": "4.87477000"
+  },
+  {
+    "iso2": "88",
+    "name": "Vosges",
+    "native": "Vosges",
+    "latitude": "48.16378600",
+    "longitude": "6.38207120"
+  },
+  {
+    "iso2": "WF",
+    "name": "Wallis and Futuna",
+    "native": "Wallis et Futuna",
+    "latitude": "-13.28940200",
+    "longitude": "-176.20422400"
+  },
+  {
+    "iso2": "89",
+    "name": "Yonne",
+    "native": "Yonne",
+    "latitude": "47.85512570",
+    "longitude": "3.64504390"
+  },
+  {
+    "iso2": "78",
+    "name": "Yvelines",
+    "native": "Yvelines",
+    "latitude": "48.76203730",
+    "longitude": "1.88713760"
+  }
+]

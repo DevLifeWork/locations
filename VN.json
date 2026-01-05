@@ -1,0 +1,240 @@
+[
+  {
+    "iso2": "44",
+    "name": "An Giang",
+    "native": "An Giang",
+    "latitude": "10.31886720",
+    "longitude": "105.04324880"
+  },
+  {
+    "iso2": "56",
+    "name": "Bắc Ninh",
+    "native": "Bắc Ninh",
+    "latitude": "21.17815150",
+    "longitude": "106.07100780"
+  },
+  {
+    "iso2": "59",
+    "name": "Cà Mau",
+    "native": "Cà Mau",
+    "latitude": "9.17620030",
+    "longitude": "105.15084150"
+  },
+  {
+    "iso2": "CT",
+    "name": "Cần Thơ",
+    "native": "Cần Thơ",
+    "latitude": "10.03646340",
+    "longitude": "105.78758210"
+  },
+  {
+    "iso2": "04",
+    "name": "Cao Bằng",
+    "native": "Cao Bằng",
+    "latitude": "22.66578100",
+    "longitude": "106.25878240"
+  },
+  {
+    "iso2": "DN",
+    "name": "Đà Nẵng",
+    "native": "Đà Nẵng",
+    "latitude": "16.06800000",
+    "longitude": "108.21200000"
+  },
+  {
+    "iso2": "33",
+    "name": "Đắk Lắk",
+    "native": "Đắk Lắk",
+    "latitude": "12.87418560",
+    "longitude": "108.79793020"
+  },
+  {
+    "iso2": "71",
+    "name": "Điện Biên",
+    "native": "Điện Biên",
+    "latitude": "21.65465660",
+    "longitude": "103.21686320"
+  },
+  {
+    "iso2": "39",
+    "name": "Đồng Nai",
+    "native": "Đồng Nai",
+    "latitude": "11.42854460",
+    "longitude": "107.16242450"
+  },
+  {
+    "iso2": "45",
+    "name": "Đồng Tháp",
+    "native": "Đồng Tháp",
+    "latitude": "10.42518300",
+    "longitude": "105.92713620"
+  },
+  {
+    "iso2": "30",
+    "name": "Gia Lai",
+    "native": "Gia Lai",
+    "latitude": "14.02013730",
+    "longitude": "108.63545240"
+  },
+  {
+    "iso2": "HN",
+    "name": "Hà Nội",
+    "native": "Hà Nội",
+    "latitude": "21.02833340",
+    "longitude": "105.85404100"
+  },
+  {
+    "iso2": "23",
+    "name": "Hà Tĩnh",
+    "native": "Hà Tĩnh",
+    "latitude": "18.33818100",
+    "longitude": "105.89589710"
+  },
+  {
+    "iso2": "HP",
+    "name": "Hải Phòng",
+    "native": "Hải Phòng",
+    "latitude": "20.86232780",
+    "longitude": "106.67992660"
+  },
+  {
+    "iso2": "SG",
+    "name": "Hồ Chí Minh",
+    "native": "Hồ Chí Minh",
+    "latitude": "10.77638970",
+    "longitude": "106.70113910"
+  },
+  {
+    "iso2": "66",
+    "name": "Hưng Yên",
+    "native": "Hưng Yên",
+    "latitude": "20.65684060",
+    "longitude": "106.05403600"
+  },
+  {
+    "iso2": "34",
+    "name": "Khánh Hòa",
+    "native": "Khánh Hòa",
+    "latitude": "12.29807510",
+    "longitude": "108.99503860"
+  },
+  {
+    "iso2": "01",
+    "name": "Lai Châu",
+    "native": "Lai Châu",
+    "latitude": "22.39966120",
+    "longitude": "103.45168820"
+  },
+  {
+    "iso2": "35",
+    "name": "Lâm Đồng",
+    "native": "Lâm Đồng",
+    "latitude": "11.66149570",
+    "longitude": "108.13352790"
+  },
+  {
+    "iso2": "09",
+    "name": "Lạng Sơn",
+    "native": "Lạng Sơn",
+    "latitude": "21.85370800",
+    "longitude": "106.76151900"
+  },
+  {
+    "iso2": "02",
+    "name": "Lào Cai",
+    "native": "Lào Cai",
+    "latitude": "22.50039440",
+    "longitude": "103.96562000"
+  },
+  {
+    "iso2": "22",
+    "name": "Nghệ An",
+    "native": "Nghệ An",
+    "latitude": "19.19760010",
+    "longitude": "105.06067600"
+  },
+  {
+    "iso2": "18",
+    "name": "Ninh Bình",
+    "native": "Ninh Bình",
+    "latitude": "20.25061490",
+    "longitude": "105.97445360"
+  },
+  {
+    "iso2": "68",
+    "name": "Phú Thọ",
+    "native": "Phú Thọ",
+    "latitude": "21.30075380",
+    "longitude": "105.13496040"
+  },
+  {
+    "iso2": "29",
+    "name": "Quảng Ngãi",
+    "native": "Quảng Ngãi",
+    "latitude": "15.12138730",
+    "longitude": "108.80441450"
+  },
+  {
+    "iso2": "13",
+    "name": "Quảng Ninh",
+    "native": "Quảng Ninh",
+    "latitude": "21.17180460",
+    "longitude": "107.20127420"
+  },
+  {
+    "iso2": "25",
+    "name": "Quảng Trị",
+    "native": "Quảng Trị",
+    "latitude": "17.30246660",
+    "longitude": "106.66242870"
+  },
+  {
+    "iso2": "05",
+    "name": "Sơn La",
+    "native": "Sơn La",
+    "latitude": "21.32696010",
+    "longitude": "103.91438420"
+  },
+  {
+    "iso2": "37",
+    "name": "Tây Ninh",
+    "native": "Tây Ninh",
+    "latitude": "11.31365550",
+    "longitude": "106.09669690"
+  },
+  {
+    "iso2": "69",
+    "name": "Thái Nguyên",
+    "native": "Thái Nguyên",
+    "latitude": "21.59544480",
+    "longitude": "105.83869570"
+  },
+  {
+    "iso2": "21",
+    "name": "Thanh Hóa",
+    "native": "Thanh Hóa",
+    "latitude": "19.80669200",
+    "longitude": "105.78518160"
+  },
+  {
+    "iso2": "26",
+    "name": "Thừa Thiên-Huế",
+    "native": "Thừa Thiên-Huế",
+    "latitude": "16.55304730",
+    "longitude": "107.69003750"
+  },
+  {
+    "iso2": "07",
+    "name": "Tuyên Quang",
+    "native": "Tuyên Quang",
+    "latitude": "21.81922810",
+    "longitude": "105.21493550"
+  },
+  {
+    "iso2": "49",
+    "name": "Vĩnh Long",
+    "native": "Vĩnh Long",
+    "latitude": "10.25480900",
+    "longitude": "105.97146730"
+  }
+]

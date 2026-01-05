@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "AS",
+    "name": "Ali Sabieh",
+    "native": "Autrement l'a trouvé",
+    "latitude": "11.21338090",
+    "longitude": "42.86992490"
+  },
+  {
+    "iso2": "AR",
+    "name": "Arta",
+    "native": "Art",
+    "latitude": "11.52194590",
+    "longitude": "42.83936290"
+  },
+  {
+    "iso2": "DI",
+    "name": "Dikhil",
+    "native": "Dikhil",
+    "latitude": "11.10543360",
+    "longitude": "42.37047440"
+  },
+  {
+    "iso2": "DJ",
+    "name": "Djibouti",
+    "native": "Djibouti",
+    "latitude": "11.81459660",
+    "longitude": "42.84530610"
+  },
+  {
+    "iso2": "OB",
+    "name": "Obock",
+    "native": "Obosek",
+    "latitude": "12.21110510",
+    "longitude": "43.16858090"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tadjourah",
+    "native": "Tadamand",
+    "latitude": "12.03581210",
+    "longitude": "42.51745050"
+  }
+]

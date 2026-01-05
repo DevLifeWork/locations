@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "AH",
+    "name": "Ahuachapán",
+    "native": "Ahuachapán",
+    "latitude": "13.86349930",
+    "longitude": "-89.92738610"
+  },
+  {
+    "iso2": "CA",
+    "name": "Cabañas",
+    "native": "Cabañas",
+    "latitude": "13.88329140",
+    "longitude": "-88.73830960"
+  },
+  {
+    "iso2": "CH",
+    "name": "Chalatenango",
+    "native": "Chalatenango",
+    "latitude": "14.17653110",
+    "longitude": "-89.09329630"
+  },
+  {
+    "iso2": "CU",
+    "name": "Cuscatlán",
+    "native": "Cuscatlán",
+    "latitude": "13.85869030",
+    "longitude": "-89.06325920"
+  },
+  {
+    "iso2": "LI",
+    "name": "La Libertad",
+    "native": "La Libertad",
+    "latitude": "13.74496220",
+    "longitude": "-89.36108190"
+  },
+  {
+    "iso2": "PA",
+    "name": "La Paz",
+    "native": "La Paz",
+    "latitude": "13.46697660",
+    "longitude": "-88.98506220"
+  },
+  {
+    "iso2": "UN",
+    "name": "La Unión ",
+    "native": "La Unión ",
+    "latitude": "13.53263180",
+    "longitude": "-87.90258200"
+  },
+  {
+    "iso2": "MO",
+    "name": "Morazán",
+    "native": "Morazán",
+    "latitude": "13.77261760",
+    "longitude": "-88.09519730"
+  },
+  {
+    "iso2": "SM",
+    "name": "San Miguel",
+    "native": "San Miguel",
+    "latitude": "13.43202240",
+    "longitude": "-88.27173700"
+  },
+  {
+    "iso2": "SS",
+    "name": "San Salvador",
+    "native": "San Salvador",
+    "latitude": "13.73558800",
+    "longitude": "-89.20055460"
+  },
+  {
+    "iso2": "SV",
+    "name": "San Vicente",
+    "native": "San Vicente",
+    "latitude": "13.52749350",
+    "longitude": "-88.73969860"
+  },
+  {
+    "iso2": "SA",
+    "name": "Santa Ana",
+    "native": "Santa Ana",
+    "latitude": "14.11455850",
+    "longitude": "-89.56781410"
+  },
+  {
+    "iso2": "SO",
+    "name": "Sonsonate",
+    "native": "Sonsonate",
+    "latitude": "13.71151050",
+    "longitude": "-89.66058420"
+  },
+  {
+    "iso2": "US",
+    "name": "Usulután",
+    "native": "Usulután",
+    "latitude": "13.43247020",
+    "longitude": "-88.53983580"
+  }
+]

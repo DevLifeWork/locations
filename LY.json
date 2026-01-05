@@ -1,0 +1,156 @@
+[
+  {
+    "iso2": "BU",
+    "name": "Al Butnan",
+    "native": "البطنان",
+    "latitude": "30.00000000",
+    "longitude": "24.00000000"
+  },
+  {
+    "iso2": "WA",
+    "name": "Al Wahat",
+    "native": "الواحات",
+    "latitude": "29.15731230",
+    "longitude": "21.74963920"
+  },
+  {
+    "iso2": "BA",
+    "name": "Benghazi",
+    "native": "بنغازي",
+    "latitude": "32.11942420",
+    "longitude": "20.08679090"
+  },
+  {
+    "iso2": "DR",
+    "name": "Derna",
+    "native": "درنة",
+    "latitude": "32.75561300",
+    "longitude": "22.63774320"
+  },
+  {
+    "iso2": "GT",
+    "name": "Ghat",
+    "native": "غات",
+    "latitude": "24.96403710",
+    "longitude": "10.17592850"
+  },
+  {
+    "iso2": "JA",
+    "name": "Jabal al Akhdar",
+    "native": "الجبل الأخضر",
+    "latitude": "32.48741190",
+    "longitude": "21.70897290"
+  },
+  {
+    "iso2": "JG",
+    "name": "Jabal al Gharbi",
+    "native": "جبل الغربي",
+    "latitude": "30.70464900",
+    "longitude": "13.22338590"
+  },
+  {
+    "iso2": "JI",
+    "name": "Jafara",
+    "native": "جفارة",
+    "latitude": "32.55879160",
+    "longitude": "13.07070240"
+  },
+  {
+    "iso2": "JU",
+    "name": "Jufra",
+    "native": "الجفرة",
+    "latitude": "28.00557240",
+    "longitude": "16.74302920"
+  },
+  {
+    "iso2": "KF",
+    "name": "Kufra",
+    "native": "الكفرة",
+    "latitude": "23.33237760",
+    "longitude": "22.08403310"
+  },
+  {
+    "iso2": "MJ",
+    "name": "Marj",
+    "native": "مارج",
+    "latitude": "31.91087280",
+    "longitude": "21.14778770"
+  },
+  {
+    "iso2": "MI",
+    "name": "Misrata",
+    "native": "مصراتة",
+    "latitude": "32.37459230",
+    "longitude": "15.09058030"
+  },
+  {
+    "iso2": "MB",
+    "name": "Murqub",
+    "native": "مرقب",
+    "latitude": "32.40710580",
+    "longitude": "13.86219030"
+  },
+  {
+    "iso2": "MQ",
+    "name": "Murzuq",
+    "native": "مرزق",
+    "latitude": "25.91822620",
+    "longitude": "13.92600010"
+  },
+  {
+    "iso2": "NL",
+    "name": "Nalut",
+    "native": "نالوت",
+    "latitude": "31.86378650",
+    "longitude": "10.98279030"
+  },
+  {
+    "iso2": "NQ",
+    "name": "Nuqat al Khams",
+    "native": "النقاط الخمس",
+    "latitude": "32.71771530",
+    "longitude": "11.98964150"
+  },
+  {
+    "iso2": "SB",
+    "name": "Sabha",
+    "native": "سبها",
+    "latitude": "27.03654060",
+    "longitude": "14.42902360"
+  },
+  {
+    "iso2": "SR",
+    "name": "Sirte",
+    "native": "سرت",
+    "latitude": "31.20596250",
+    "longitude": "16.58362060"
+  },
+  {
+    "iso2": "TB",
+    "name": "Tripoli",
+    "native": "طرابلس",
+    "latitude": "32.77338990",
+    "longitude": "13.33187320"
+  },
+  {
+    "iso2": "WD",
+    "name": "Wadi al Hayaa",
+    "native": "وادي الحياة",
+    "latitude": "26.42333690",
+    "longitude": "12.71836380"
+  },
+  {
+    "iso2": "WS",
+    "name": "Wadi al Shatii",
+    "native": "وادي الشاطئ",
+    "latitude": "27.60231720",
+    "longitude": "12.86376270"
+  },
+  {
+    "iso2": "ZA",
+    "name": "Zawiya",
+    "native": "زاوية",
+    "latitude": "32.76302820",
+    "longitude": "12.73649620"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "iso2": "02",
+    "name": "Anse Boileau",
+    "native": "Anse Boileau",
+    "latitude": "-4.70472680",
+    "longitude": "55.48593630"
+  },
+  {
+    "iso2": "03",
+    "name": "Anse Etoile",
+    "native": "Anse Étoile",
+    "latitude": "-4.59166667",
+    "longitude": "55.45000000"
+  },
+  {
+    "iso2": "05",
+    "name": "Anse Royale",
+    "native": "Anse Royale",
+    "latitude": "-4.73761210",
+    "longitude": "55.51760650"
+  },
+  {
+    "iso2": "01",
+    "name": "Anse-aux-Pins",
+    "native": "Anse-aux-Pins",
+    "latitude": "-4.69004430",
+    "longitude": "55.51502890"
+  },
+  {
+    "iso2": "04",
+    "name": "Au Cap",
+    "native": "Au Cap",
+    "latitude": "-4.70597230",
+    "longitude": "55.50810120"
+  },
+  {
+    "iso2": "06",
+    "name": "Baie Lazare",
+    "native": "Très lazare",
+    "latitude": "-4.74825250",
+    "longitude": "55.48593630"
+  },
+  {
+    "iso2": "07",
+    "name": "Baie Sainte Anne",
+    "native": "Baie Sainte Anne",
+    "latitude": "-4.34111720",
+    "longitude": "55.75642330"
+  },
+  {
+    "iso2": "08",
+    "name": "Beau Vallon",
+    "native": "Beau Vallon",
+    "latitude": "-4.62109670",
+    "longitude": "55.42778020"
+  },
+  {
+    "iso2": "09",
+    "name": "Bel Air",
+    "native": "Bel Air",
+    "latitude": "-4.64162060",
+    "longitude": "55.45186680"
+  },
+  {
+    "iso2": "10",
+    "name": "Bel Ombre",
+    "native": "Belles ombres",
+    "latitude": "-4.61937160",
+    "longitude": "55.41129790"
+  },
+  {
+    "iso2": "11",
+    "name": "Cascade",
+    "native": "Cascade",
+    "latitude": "-4.66912430",
+    "longitude": "55.49726930"
+  },
+  {
+    "iso2": "12",
+    "name": "Glacis",
+    "native": "Glacis",
+    "latitude": "-4.58365400",
+    "longitude": "55.43455260"
+  },
+  {
+    "iso2": "13",
+    "name": "Grand'Anse Mahé",
+    "native": "Grand'Anse Mahé",
+    "latitude": "-4.67501710",
+    "longitude": "55.45052860"
+  },
+  {
+    "iso2": "14",
+    "name": "Grand'Anse Praslin",
+    "native": "Grand'Anse Praslin",
+    "latitude": "-4.32697020",
+    "longitude": "55.71773430"
+  },
+  {
+    "iso2": "26",
+    "name": "Ile Perseverance I",
+    "native": "Ile Perseverance I",
+    "latitude": "-4.63000000",
+    "longitude": "55.47000000"
+  },
+  {
+    "iso2": "27",
+    "name": "Ile Perseverance II",
+    "native": "Ile Perseverance II",
+    "latitude": "-4.63500000",
+    "longitude": "55.47500000"
+  },
+  {
+    "iso2": "15",
+    "name": "La Digue",
+    "native": "La Digue",
+    "latitude": "-4.35622200",
+    "longitude": "55.83068950"
+  },
+  {
+    "iso2": "16",
+    "name": "La Rivière Anglaise",
+    "native": "La Rivière Anglaise",
+    "latitude": "-4.61569090",
+    "longitude": "55.45115300"
+  },
+  {
+    "iso2": "24",
+    "name": "Les Mamelles",
+    "native": "Les Mamelles",
+    "latitude": "-4.65704490",
+    "longitude": "55.48116080"
+  },
+  {
+    "iso2": "17",
+    "name": "Mont Buxton",
+    "native": "Mont Buxton",
+    "latitude": "-4.61666670",
+    "longitude": "55.44577680"
+  },
+  {
+    "iso2": "18",
+    "name": "Mont Fleuri",
+    "native": "Mont Fleuri",
+    "latitude": "-4.63631720",
+    "longitude": "55.46459410"
+  },
+  {
+    "iso2": "19",
+    "name": "Plaisance",
+    "native": "Plaisance",
+    "latitude": "-4.65391000",
+    "longitude": "55.46801750"
+  },
+  {
+    "iso2": "20",
+    "name": "Pointe La Rue",
+    "native": "Pointe La Rue",
+    "latitude": "-4.68048900",
+    "longitude": "55.51918570"
+  },
+  {
+    "iso2": "21",
+    "name": "Port Glaud",
+    "native": "Port Glaud",
+    "latitude": "-4.66406000",
+    "longitude": "55.41776060"
+  },
+  {
+    "iso2": "25",
+    "name": "Roche Caiman",
+    "native": "Roche Caiman",
+    "latitude": "-4.64930850",
+    "longitude": "55.48316560"
+  },
+  {
+    "iso2": "22",
+    "name": "Saint Louis",
+    "native": "Saint Louis",
+    "latitude": "-4.62230000",
+    "longitude": "55.43906180"
+  },
+  {
+    "iso2": "23",
+    "name": "Takamaka",
+    "native": "Takamaka",
+    "latitude": "-4.32508850",
+    "longitude": "55.73120420"
+  }
+]

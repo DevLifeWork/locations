@@ -1,0 +1,884 @@
+[
+  {
+    "iso2": "65",
+    "name": "Abruzzo",
+    "native": "Abruzzo",
+    "latitude": "42.22768100",
+    "longitude": "13.85498300"
+  },
+  {
+    "iso2": "AG",
+    "name": "Agrigento",
+    "native": "Agrigento",
+    "latitude": "37.31229910",
+    "longitude": "13.57465000"
+  },
+  {
+    "iso2": "AL",
+    "name": "Alessandria",
+    "native": "Alessandria",
+    "latitude": "44.83495330",
+    "longitude": "8.74503040"
+  },
+  {
+    "iso2": "AN",
+    "name": "Ancona",
+    "native": "Ancona",
+    "latitude": "43.48011890",
+    "longitude": "13.21872790"
+  },
+  {
+    "iso2": "23",
+    "name": "Aosta Valley",
+    "native": "Usando",
+    "latitude": "45.73009900",
+    "longitude": "7.38742600"
+  },
+  {
+    "iso2": "75",
+    "name": "Apulia",
+    "native": "Apulia",
+    "latitude": "40.98425390",
+    "longitude": "16.62100270"
+  },
+  {
+    "iso2": "AR",
+    "name": "Arezzo",
+    "native": "Arezzo",
+    "latitude": "43.51714420",
+    "longitude": "11.76392820"
+  },
+  {
+    "iso2": "AP",
+    "name": "Ascoli Piceno",
+    "native": "Ascoli Piceno",
+    "latitude": "42.85461850",
+    "longitude": "13.57550380"
+  },
+  {
+    "iso2": "AT",
+    "name": "Asti",
+    "native": "Asti",
+    "latitude": "44.90076520",
+    "longitude": "8.20643150"
+  },
+  {
+    "iso2": "AV",
+    "name": "Avellino",
+    "native": "Avellino",
+    "latitude": "40.99654460",
+    "longitude": "15.14056900"
+  },
+  {
+    "iso2": "BA",
+    "name": "Bari",
+    "native": "Bari",
+    "latitude": "41.11714300",
+    "longitude": "16.87187200"
+  },
+  {
+    "iso2": "BT",
+    "name": "Barletta-Andria-Trani",
+    "native": "Barletta-Andria-Trani",
+    "latitude": "41.18017200",
+    "longitude": "16.14664080"
+  },
+  {
+    "iso2": "77",
+    "name": "Basilicata",
+    "native": "Basilicata",
+    "latitude": "40.50057100",
+    "longitude": "16.08195300"
+  },
+  {
+    "iso2": "BL",
+    "name": "Belluno",
+    "native": "Belluno",
+    "latitude": "46.28054070",
+    "longitude": "12.07891370"
+  },
+  {
+    "iso2": "BN",
+    "name": "Benevento",
+    "native": "Benevento",
+    "latitude": "41.24763070",
+    "longitude": "14.70570540"
+  },
+  {
+    "iso2": "BG",
+    "name": "Bergamo",
+    "native": "Bergamo",
+    "latitude": "45.69826420",
+    "longitude": "9.67726980"
+  },
+  {
+    "iso2": "BI",
+    "name": "Biella",
+    "native": "Biella",
+    "latitude": "45.56281760",
+    "longitude": "8.05827170"
+  },
+  {
+    "iso2": "BO",
+    "name": "Bologna",
+    "native": "Bologna",
+    "latitude": "44.49488700",
+    "longitude": "11.34262100"
+  },
+  {
+    "iso2": "BS",
+    "name": "Brescia",
+    "native": "Brescia",
+    "latitude": "45.54155260",
+    "longitude": "10.21180190"
+  },
+  {
+    "iso2": "BR",
+    "name": "Brindisi",
+    "native": "Brindisi",
+    "latitude": "40.63585990",
+    "longitude": "17.68849750"
+  },
+  {
+    "iso2": "CA",
+    "name": "Cagliari",
+    "native": "Cagliari",
+    "latitude": "39.22380400",
+    "longitude": "9.12166700"
+  },
+  {
+    "iso2": "78",
+    "name": "Calabria",
+    "native": "Calabria",
+    "latitude": "39.05659740",
+    "longitude": "16.52498640"
+  },
+  {
+    "iso2": "CL",
+    "name": "Caltanissetta",
+    "native": "Caltanissetta",
+    "latitude": "37.48601300",
+    "longitude": "14.06149820"
+  },
+  {
+    "iso2": "72",
+    "name": "Campania",
+    "native": "Campania",
+    "latitude": "40.86067200",
+    "longitude": "14.84398400"
+  },
+  {
+    "iso2": "CB",
+    "name": "Campobasso",
+    "native": "Campobasso",
+    "latitude": "41.71726480",
+    "longitude": "14.82622670"
+  },
+  {
+    "iso2": "CE",
+    "name": "Caserta",
+    "native": "Caserta",
+    "latitude": "41.20351920",
+    "longitude": "14.11686240"
+  },
+  {
+    "iso2": "CT",
+    "name": "Catania",
+    "native": "Catania",
+    "latitude": "37.50287800",
+    "longitude": "15.08704200"
+  },
+  {
+    "iso2": "CZ",
+    "name": "Catanzaro",
+    "native": "Catanzaro",
+    "latitude": "38.82996030",
+    "longitude": "16.43155690"
+  },
+  {
+    "iso2": "CH",
+    "name": "Chieti",
+    "native": "Chieti",
+    "latitude": "42.10269280",
+    "longitude": "14.41590530"
+  },
+  {
+    "iso2": "CO",
+    "name": "Como",
+    "native": "COME",
+    "latitude": "45.80804160",
+    "longitude": "9.08517930"
+  },
+  {
+    "iso2": "CS",
+    "name": "Cosenza",
+    "native": "Cosenza",
+    "latitude": "39.59668530",
+    "longitude": "16.33305560"
+  },
+  {
+    "iso2": "CR",
+    "name": "Cremona",
+    "native": "Cremona",
+    "latitude": "45.22086410",
+    "longitude": "10.03703800"
+  },
+  {
+    "iso2": "KR",
+    "name": "Crotone",
+    "native": "Crotone",
+    "latitude": "39.08062230",
+    "longitude": "17.12719600"
+  },
+  {
+    "iso2": "CN",
+    "name": "Cuneo",
+    "native": "Cuneo",
+    "latitude": "44.45807030",
+    "longitude": "7.55813670"
+  },
+  {
+    "iso2": "45",
+    "name": "Emilia-Romagna",
+    "native": "Emilia-Romagna",
+    "latitude": "44.52569600",
+    "longitude": "11.03943700"
+  },
+  {
+    "iso2": "EN",
+    "name": "Enna",
+    "native": "Enna",
+    "latitude": "37.56762160",
+    "longitude": "14.27953490"
+  },
+  {
+    "iso2": "FM",
+    "name": "Fermo",
+    "native": "Fermo",
+    "latitude": "43.09224890",
+    "longitude": "13.63876810"
+  },
+  {
+    "iso2": "FE",
+    "name": "Ferrara",
+    "native": "Ferrara",
+    "latitude": "44.76676420",
+    "longitude": "11.82793900"
+  },
+  {
+    "iso2": "FI",
+    "name": "Florence",
+    "native": "Firenze",
+    "latitude": "43.76923100",
+    "longitude": "11.25588400"
+  },
+  {
+    "iso2": "FG",
+    "name": "Foggia",
+    "native": "Foggia",
+    "latitude": "41.50281050",
+    "longitude": "15.45289390"
+  },
+  {
+    "iso2": "FC",
+    "name": "Forlì-Cesena",
+    "native": "Forlì-Cesena",
+    "latitude": "44.02271930",
+    "longitude": "12.01410360"
+  },
+  {
+    "iso2": "36",
+    "name": "Friuli–Venezia Giulia",
+    "native": "Friuli–Venezia Giulia",
+    "latitude": "46.15104200",
+    "longitude": "13.05590400"
+  },
+  {
+    "iso2": "FR",
+    "name": "Frosinone",
+    "native": "Frosinone",
+    "latitude": "41.62854680",
+    "longitude": "13.57584980"
+  },
+  {
+    "iso2": "GE",
+    "name": "Genoa",
+    "native": "Genova",
+    "latitude": "44.41149100",
+    "longitude": "8.93285900"
+  },
+  {
+    "iso2": "GO",
+    "name": "Gorizia",
+    "native": "Gorizia",
+    "latitude": "45.86252100",
+    "longitude": "13.49792590"
+  },
+  {
+    "iso2": "GR",
+    "name": "Grosseto",
+    "native": "Grosseto",
+    "latitude": "42.77511020",
+    "longitude": "11.28780440"
+  },
+  {
+    "iso2": "IM",
+    "name": "Imperia",
+    "native": "Imperia",
+    "latitude": "43.95837530",
+    "longitude": "7.86674270"
+  },
+  {
+    "iso2": "IS",
+    "name": "Isernia",
+    "native": "Isernia",
+    "latitude": "41.60017500",
+    "longitude": "14.23830170"
+  },
+  {
+    "iso2": "AQ",
+    "name": "L'Aquila",
+    "native": "L'Aquila",
+    "latitude": "42.13688530",
+    "longitude": "13.61034100"
+  },
+  {
+    "iso2": "SP",
+    "name": "La Spezia",
+    "native": "La Spezia",
+    "latitude": "44.23836600",
+    "longitude": "9.69123260"
+  },
+  {
+    "iso2": "LT",
+    "name": "Latina",
+    "native": "Latina",
+    "latitude": "41.45952610",
+    "longitude": "13.01259120"
+  },
+  {
+    "iso2": "62",
+    "name": "Lazio",
+    "native": "Lazio",
+    "latitude": "41.98080380",
+    "longitude": "12.76623120"
+  },
+  {
+    "iso2": "LE",
+    "name": "Lecce",
+    "native": "Lecce",
+    "latitude": "40.15221730",
+    "longitude": "18.22606280"
+  },
+  {
+    "iso2": "LC",
+    "name": "Lecco",
+    "native": "Lecco",
+    "latitude": "45.90054850",
+    "longitude": "9.41202480"
+  },
+  {
+    "iso2": "42",
+    "name": "Liguria",
+    "native": "Liguria",
+    "latitude": "44.47776170",
+    "longitude": "8.70262960"
+  },
+  {
+    "iso2": "LI",
+    "name": "Livorno",
+    "native": "Livorno",
+    "latitude": "42.79023790",
+    "longitude": "10.34022390"
+  },
+  {
+    "iso2": "LO",
+    "name": "Lodi",
+    "native": "Lodi",
+    "latitude": "45.26131040",
+    "longitude": "9.49167810"
+  },
+  {
+    "iso2": "25",
+    "name": "Lombardy",
+    "native": "Lombardia",
+    "latitude": "45.57036940",
+    "longitude": "9.77325240"
+  },
+  {
+    "iso2": "LU",
+    "name": "Lucca",
+    "native": "Lucca",
+    "latitude": "43.83767360",
+    "longitude": "10.49505300"
+  },
+  {
+    "iso2": "MC",
+    "name": "Macerata",
+    "native": "Macerata",
+    "latitude": "43.15297810",
+    "longitude": "13.15088220"
+  },
+  {
+    "iso2": "MN",
+    "name": "Mantua",
+    "native": "Mantova",
+    "latitude": "45.15666830",
+    "longitude": "10.79171910"
+  },
+  {
+    "iso2": "57",
+    "name": "Marche",
+    "native": "Marche",
+    "latitude": "43.34583880",
+    "longitude": "13.14158720"
+  },
+  {
+    "iso2": "MS",
+    "name": "Massa and Carrara",
+    "native": "Massa e Carrara",
+    "latitude": "44.04101620",
+    "longitude": "10.15549220"
+  },
+  {
+    "iso2": "MT",
+    "name": "Matera",
+    "native": "Matera",
+    "latitude": "40.66634960",
+    "longitude": "16.60436360"
+  },
+  {
+    "iso2": "ME",
+    "name": "Messina",
+    "native": "Messina",
+    "latitude": "38.19395000",
+    "longitude": "15.55256200"
+  },
+  {
+    "iso2": "MI",
+    "name": "Milan",
+    "native": "Milano",
+    "latitude": "45.46679400",
+    "longitude": "9.19007200"
+  },
+  {
+    "iso2": "MO",
+    "name": "Modena",
+    "native": "Modena",
+    "latitude": "44.53847280",
+    "longitude": "10.93596090"
+  },
+  {
+    "iso2": "67",
+    "name": "Molise",
+    "native": "Molise",
+    "latitude": "41.63082800",
+    "longitude": "14.49292500"
+  },
+  {
+    "iso2": "MB",
+    "name": "Monza and Brianza",
+    "native": "Monza and Brianza",
+    "latitude": "45.63954180",
+    "longitude": "9.27883040"
+  },
+  {
+    "iso2": "NA",
+    "name": "Naples",
+    "native": "Napoli",
+    "latitude": "40.85177700",
+    "longitude": "14.26811700"
+  },
+  {
+    "iso2": "NO",
+    "name": "Novara",
+    "native": "Novara",
+    "latitude": "45.58425000",
+    "longitude": "8.54599700"
+  },
+  {
+    "iso2": "NU",
+    "name": "Nuoro",
+    "native": "Nuoro",
+    "latitude": "40.32106010",
+    "longitude": "9.32973390"
+  },
+  {
+    "iso2": "OR",
+    "name": "Oristano",
+    "native": "Oristano",
+    "latitude": "40.02656760",
+    "longitude": "8.67964160"
+  },
+  {
+    "iso2": "PD",
+    "name": "Padua",
+    "native": "Padova",
+    "latitude": "45.39140800",
+    "longitude": "11.80584870"
+  },
+  {
+    "iso2": "PA",
+    "name": "Palermo",
+    "native": "Palermo",
+    "latitude": "38.11569000",
+    "longitude": "13.36148680"
+  },
+  {
+    "iso2": "PR",
+    "name": "Parma",
+    "native": "Parma",
+    "latitude": "44.80153220",
+    "longitude": "10.32793540"
+  },
+  {
+    "iso2": "PV",
+    "name": "Pavia",
+    "native": "Pavia",
+    "latitude": "45.18600430",
+    "longitude": "9.15463750"
+  },
+  {
+    "iso2": "PG",
+    "name": "Perugia",
+    "native": "Perugia",
+    "latitude": "43.11196130",
+    "longitude": "12.38901040"
+  },
+  {
+    "iso2": "PU",
+    "name": "Pesaro and Urbino",
+    "native": "Pesaro and Urbino",
+    "latitude": "43.61301180",
+    "longitude": "12.71351210"
+  },
+  {
+    "iso2": "PE",
+    "name": "Pescara",
+    "native": "Pescara",
+    "latitude": "42.31026190",
+    "longitude": "13.95759010"
+  },
+  {
+    "iso2": "PC",
+    "name": "Piacenza",
+    "native": "Piacenza",
+    "latitude": "44.84763520",
+    "longitude": "9.66653130"
+  },
+  {
+    "iso2": "21",
+    "name": "Piedmont",
+    "native": "Piemonte",
+    "latitude": "45.06073500",
+    "longitude": "7.92354900"
+  },
+  {
+    "iso2": "PI",
+    "name": "Pisa",
+    "native": "Pisa",
+    "latitude": "43.72283150",
+    "longitude": "10.40171940"
+  },
+  {
+    "iso2": "PT",
+    "name": "Pistoia",
+    "native": "Pistoia",
+    "latitude": "43.97409570",
+    "longitude": "10.86870810"
+  },
+  {
+    "iso2": "PN",
+    "name": "Pordenone",
+    "native": "Pordenone",
+    "latitude": "46.10173670",
+    "longitude": "12.70390280"
+  },
+  {
+    "iso2": "PZ",
+    "name": "Potenza",
+    "native": "Potenza",
+    "latitude": "40.51731190",
+    "longitude": "15.82160880"
+  },
+  {
+    "iso2": "PO",
+    "name": "Prato",
+    "native": "Prato",
+    "latitude": "43.93571810",
+    "longitude": "11.09414730"
+  },
+  {
+    "iso2": "RG",
+    "name": "Ragusa",
+    "native": "Ragusa",
+    "latitude": "36.92692730",
+    "longitude": "14.72551290"
+  },
+  {
+    "iso2": "RA",
+    "name": "Ravenna",
+    "native": "Ravenna",
+    "latitude": "44.41844430",
+    "longitude": "12.20359980"
+  },
+  {
+    "iso2": "RC",
+    "name": "Reggio Calabria",
+    "native": "Reggio Calabria",
+    "latitude": "38.10882200",
+    "longitude": "15.64392200"
+  },
+  {
+    "iso2": "RE",
+    "name": "Reggio Emilia",
+    "native": "Reggio Emilia",
+    "latitude": "44.60866740",
+    "longitude": "10.59406670"
+  },
+  {
+    "iso2": "RI",
+    "name": "Rieti",
+    "native": "Rieti",
+    "latitude": "42.40265690",
+    "longitude": "12.86081300"
+  },
+  {
+    "iso2": "RN",
+    "name": "Rimini",
+    "native": "Rimini",
+    "latitude": "44.06782880",
+    "longitude": "12.56951580"
+  },
+  {
+    "iso2": "RM",
+    "name": "Rome",
+    "native": "Roma",
+    "latitude": "41.89277000",
+    "longitude": "12.48366000"
+  },
+  {
+    "iso2": "RO",
+    "name": "Rovigo",
+    "native": "Rovigo",
+    "latitude": "45.06981660",
+    "longitude": "11.78882000"
+  },
+  {
+    "iso2": "SA",
+    "name": "Salerno",
+    "native": "Salerno",
+    "latitude": "40.41944160",
+    "longitude": "15.31060850"
+  },
+  {
+    "iso2": "88",
+    "name": "Sardinia",
+    "native": "Sardegna",
+    "latitude": "40.09128130",
+    "longitude": "9.03057730"
+  },
+  {
+    "iso2": "SS",
+    "name": "Sassari",
+    "native": "Sassari",
+    "latitude": "40.72347460",
+    "longitude": "8.56126740"
+  },
+  {
+    "iso2": "SV",
+    "name": "Savona",
+    "native": "Savona",
+    "latitude": "44.23342380",
+    "longitude": "8.25257270"
+  },
+  {
+    "iso2": "82",
+    "name": "Sicily",
+    "native": "Sicilia",
+    "latitude": "37.58779400",
+    "longitude": "14.15504800"
+  },
+  {
+    "iso2": "SI",
+    "name": "Siena",
+    "native": "Siena",
+    "latitude": "43.31855360",
+    "longitude": "11.33165330"
+  },
+  {
+    "iso2": "SR",
+    "name": "Siracusa",
+    "native": "Siracusa",
+    "latitude": "37.06569240",
+    "longitude": "15.28571090"
+  },
+  {
+    "iso2": "SO",
+    "name": "Sondrio",
+    "native": "Sondrio",
+    "latitude": "46.17135530",
+    "longitude": "9.87342740"
+  },
+  {
+    "iso2": "SU",
+    "name": "South Sardinia",
+    "native": "Sudinia meridionale",
+    "latitude": "39.38935350",
+    "longitude": "8.93970000"
+  },
+  {
+    "iso2": "BZ",
+    "name": "South Tyrol",
+    "native": "Bolzano",
+    "latitude": "46.49933500",
+    "longitude": "11.35662200"
+  },
+  {
+    "iso2": "TA",
+    "name": "Taranto",
+    "native": "Taranto",
+    "latitude": "40.47124270",
+    "longitude": "17.24322780"
+  },
+  {
+    "iso2": "TE",
+    "name": "Teramo",
+    "native": "Teramo",
+    "latitude": "42.65811790",
+    "longitude": "13.69787460"
+  },
+  {
+    "iso2": "TR",
+    "name": "Terni",
+    "native": "Terni",
+    "latitude": "42.56414170",
+    "longitude": "12.64054660"
+  },
+  {
+    "iso2": "TP",
+    "name": "Trapani",
+    "native": "Trapani",
+    "latitude": "38.01831160",
+    "longitude": "12.51482650"
+  },
+  {
+    "iso2": "TN",
+    "name": "Trentino",
+    "native": "Trento",
+    "latitude": "46.06787800",
+    "longitude": "11.12108300"
+  },
+  {
+    "iso2": "32",
+    "name": "Trentino-South Tyrol",
+    "native": "Trentino-sud Tyrol",
+    "latitude": "46.49959340",
+    "longitude": "11.35530150"
+  },
+  {
+    "iso2": "TV",
+    "name": "Treviso",
+    "native": "Treviso",
+    "latitude": "45.66685170",
+    "longitude": "12.24306170"
+  },
+  {
+    "iso2": "TS",
+    "name": "Trieste",
+    "native": "Trieste",
+    "latitude": "45.68948230",
+    "longitude": "13.78330720"
+  },
+  {
+    "iso2": "TO",
+    "name": "Turin",
+    "native": "Torino",
+    "latitude": "45.07049600",
+    "longitude": "7.68682200"
+  },
+  {
+    "iso2": "52",
+    "name": "Tuscany",
+    "native": "Toscana",
+    "latitude": "43.45865410",
+    "longitude": "11.13892040"
+  },
+  {
+    "iso2": "UD",
+    "name": "Udine",
+    "native": "Udine",
+    "latitude": "46.14594800",
+    "longitude": "13.29743030"
+  },
+  {
+    "iso2": "55",
+    "name": "Umbria",
+    "native": "Umbria",
+    "latitude": "42.96591600",
+    "longitude": "12.49023600"
+  },
+  {
+    "iso2": "VA",
+    "name": "Varese",
+    "native": "Varese",
+    "latitude": "45.83972030",
+    "longitude": "8.75413380"
+  },
+  {
+    "iso2": "34",
+    "name": "Veneto",
+    "native": "Veneto",
+    "latitude": "45.64766630",
+    "longitude": "11.86652540"
+  },
+  {
+    "iso2": "VE",
+    "name": "Venice",
+    "native": "Venezia",
+    "latitude": "45.43409700",
+    "longitude": "12.33890600"
+  },
+  {
+    "iso2": "VB",
+    "name": "Verbano-Cusio-Ossola",
+    "native": "Verbano-Cusio-Ossola",
+    "latitude": "46.11557550",
+    "longitude": "8.38359670"
+  },
+  {
+    "iso2": "VC",
+    "name": "Vercelli",
+    "native": "Vercelli",
+    "latitude": "45.32022040",
+    "longitude": "8.41850800"
+  },
+  {
+    "iso2": "VR",
+    "name": "Verona",
+    "native": "Verona",
+    "latitude": "45.43849580",
+    "longitude": "10.99241220"
+  },
+  {
+    "iso2": "VV",
+    "name": "Vibo Valentia",
+    "native": "Vibo Valentia",
+    "latitude": "38.62665560",
+    "longitude": "16.09869350"
+  },
+  {
+    "iso2": "VI",
+    "name": "Vicenza",
+    "native": "Vicenza",
+    "latitude": "45.63485910",
+    "longitude": "11.40635430"
+  },
+  {
+    "iso2": "VT",
+    "name": "Viterbo",
+    "native": "Viterbo",
+    "latitude": "42.49295220",
+    "longitude": "11.94881360"
+  }
+]

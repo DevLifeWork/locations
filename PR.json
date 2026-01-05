@@ -1,0 +1,548 @@
+[
+  {
+    "iso2": "001",
+    "name": "Adjuntas",
+    "native": "Adjuntas",
+    "latitude": "18.16348480",
+    "longitude": "-66.72315800"
+  },
+  {
+    "iso2": "003",
+    "name": "Aguada",
+    "native": "Aguada",
+    "latitude": "18.38015790",
+    "longitude": "-67.18870400"
+  },
+  {
+    "iso2": "005",
+    "name": "Aguadilla",
+    "native": "Aguadilla",
+    "latitude": "18.44965510",
+    "longitude": "-67.11847640"
+  },
+  {
+    "iso2": "007",
+    "name": "Aguas Buenas",
+    "native": "Aguas Buenas",
+    "latitude": "18.25689890",
+    "longitude": "-66.10294420"
+  },
+  {
+    "iso2": "009",
+    "name": "Aibonito",
+    "native": "Aibonito",
+    "latitude": "18.12814720",
+    "longitude": "-66.26924410"
+  },
+  {
+    "iso2": "011",
+    "name": "Añasco",
+    "native": "Añasco",
+    "latitude": "18.28544760",
+    "longitude": "-67.14029350"
+  },
+  {
+    "iso2": "AR",
+    "name": "Arecibo",
+    "native": "Arecibo",
+    "latitude": "18.47055556",
+    "longitude": "-66.72083333"
+  },
+  {
+    "iso2": "015",
+    "name": "Arroyo",
+    "native": "Cauce seco de un río",
+    "latitude": "17.99619930",
+    "longitude": "-66.05316830"
+  },
+  {
+    "iso2": "017",
+    "name": "Barceloneta",
+    "native": "Barceloneta",
+    "latitude": "18.45466390",
+    "longitude": "-66.53868770"
+  },
+  {
+    "iso2": "019",
+    "name": "Barranquitas",
+    "native": "Barranquita",
+    "latitude": "18.18662420",
+    "longitude": "-66.30628020"
+  },
+  {
+    "iso2": "BY",
+    "name": "Bayamon",
+    "native": "Bayamon",
+    "latitude": "18.34495820",
+    "longitude": "-66.16837400"
+  },
+  {
+    "iso2": "023",
+    "name": "Cabo Rojo",
+    "native": "Cabo Rojo",
+    "latitude": "18.08662650",
+    "longitude": "-67.14573470"
+  },
+  {
+    "iso2": "CG",
+    "name": "Caguas",
+    "native": "Caguas",
+    "latitude": "18.23333333",
+    "longitude": "-66.03333333"
+  },
+  {
+    "iso2": "027",
+    "name": "Camuy",
+    "native": "Camuleta",
+    "latitude": "18.48383300",
+    "longitude": "-66.84489940"
+  },
+  {
+    "iso2": "029",
+    "name": "Canóvanas",
+    "native": "Canóvanas",
+    "latitude": "18.37487480",
+    "longitude": "-65.89975330"
+  },
+  {
+    "iso2": "CL",
+    "name": "Carolina",
+    "native": "Carolina",
+    "latitude": "18.38085160",
+    "longitude": "-65.95702440"
+  },
+  {
+    "iso2": "033",
+    "name": "Cataño",
+    "native": "Cataño",
+    "latitude": "18.44653550",
+    "longitude": "-66.13557750"
+  },
+  {
+    "iso2": "035",
+    "name": "Cayey",
+    "native": "Cayey",
+    "latitude": "18.11190510",
+    "longitude": "-66.16600000"
+  },
+  {
+    "iso2": "037",
+    "name": "Ceiba",
+    "native": "Ceiba",
+    "latitude": "18.18771390",
+    "longitude": "-65.89448400"
+  },
+  {
+    "iso2": "039",
+    "name": "Ciales",
+    "native": "Ciales",
+    "latitude": "18.33606220",
+    "longitude": "-66.46878230"
+  },
+  {
+    "iso2": "041",
+    "name": "Cidra",
+    "native": "Trampas",
+    "latitude": "18.17579140",
+    "longitude": "-66.16127790"
+  },
+  {
+    "iso2": "043",
+    "name": "Coamo",
+    "native": "Coamo",
+    "latitude": "18.07996160",
+    "longitude": "-66.35794730"
+  },
+  {
+    "iso2": "045",
+    "name": "Comerío",
+    "native": "Comerío",
+    "latitude": "18.21920010",
+    "longitude": "-66.22560220"
+  },
+  {
+    "iso2": "047",
+    "name": "Corozal",
+    "native": "Corozal",
+    "latitude": "18.30438780",
+    "longitude": "-66.32891860"
+  },
+  {
+    "iso2": "049",
+    "name": "Culebra",
+    "native": "Culebra",
+    "latitude": "18.31367760",
+    "longitude": "-65.28262260"
+  },
+  {
+    "iso2": "051",
+    "name": "Dorado",
+    "native": "Dorado",
+    "latitude": "18.45947660",
+    "longitude": "-66.26188460"
+  },
+  {
+    "iso2": "053",
+    "name": "Fajardo",
+    "native": "Fajardo",
+    "latitude": "18.32521480",
+    "longitude": "-65.65393560"
+  },
+  {
+    "iso2": "054",
+    "name": "Florida",
+    "native": "Florida",
+    "latitude": "18.36297720",
+    "longitude": "-66.56699610"
+  },
+  {
+    "iso2": "055",
+    "name": "Guánica",
+    "native": "Guánica",
+    "latitude": "17.97251450",
+    "longitude": "-66.90862640"
+  },
+  {
+    "iso2": "057",
+    "name": "Guayama",
+    "native": "Guayama",
+    "latitude": "17.98413280",
+    "longitude": "-66.11377670"
+  },
+  {
+    "iso2": "059",
+    "name": "Guayanilla",
+    "native": "Guayanilla",
+    "latitude": "18.01913140",
+    "longitude": "-66.79184200"
+  },
+  {
+    "iso2": "GN",
+    "name": "Guaynabo",
+    "native": "Guaynabo",
+    "latitude": "18.35915960",
+    "longitude": "-66.11568020"
+  },
+  {
+    "iso2": "063",
+    "name": "Gurabo",
+    "native": "Gurabo",
+    "latitude": "18.25439870",
+    "longitude": "-65.97294210"
+  },
+  {
+    "iso2": "065",
+    "name": "Hatillo",
+    "native": "Hatillo",
+    "latitude": "18.40715890",
+    "longitude": "-66.79592870"
+  },
+  {
+    "iso2": "067",
+    "name": "Hormigueros",
+    "native": "Hormigueros",
+    "latitude": "18.13346380",
+    "longitude": "-67.11281230"
+  },
+  {
+    "iso2": "069",
+    "name": "Humacao",
+    "native": "Humacao",
+    "latitude": "18.15157360",
+    "longitude": "-65.82485290"
+  },
+  {
+    "iso2": "071",
+    "name": "Isabela",
+    "native": "Isabela",
+    "latitude": "18.50075360",
+    "longitude": "-67.02374220"
+  },
+  {
+    "iso2": "073",
+    "name": "Jayuya",
+    "native": "Jayuya",
+    "latitude": "18.21856740",
+    "longitude": "-66.59156170"
+  },
+  {
+    "iso2": "075",
+    "name": "Juana Díaz",
+    "native": "Juana Díaz",
+    "latitude": "18.05343720",
+    "longitude": "-66.50750790"
+  },
+  {
+    "iso2": "077",
+    "name": "Juncos",
+    "native": "Juncos",
+    "latitude": "18.22745580",
+    "longitude": "-65.92099700"
+  },
+  {
+    "iso2": "079",
+    "name": "Lajas",
+    "native": "Lajas",
+    "latitude": "18.04996200",
+    "longitude": "-67.05934490"
+  },
+  {
+    "iso2": "081",
+    "name": "Lares",
+    "native": "Casas",
+    "latitude": "18.29486830",
+    "longitude": "-66.87760450"
+  },
+  {
+    "iso2": "083",
+    "name": "Las Marías",
+    "native": "Las Marías",
+    "latitude": "18.25224460",
+    "longitude": "-66.99181330"
+  },
+  {
+    "iso2": "085",
+    "name": "Las Piedras",
+    "native": "Las Piedras",
+    "latitude": "18.18244450",
+    "longitude": "-65.86467410"
+  },
+  {
+    "iso2": "087",
+    "name": "Loíza",
+    "native": "Flojo",
+    "latitude": "18.43299040",
+    "longitude": "-65.87836000"
+  },
+  {
+    "iso2": "089",
+    "name": "Luquillo",
+    "native": "Luquillo",
+    "latitude": "18.37245070",
+    "longitude": "-65.71655110"
+  },
+  {
+    "iso2": "091",
+    "name": "Manatí",
+    "native": "Manatí",
+    "latitude": "18.41824670",
+    "longitude": "-66.49178000"
+  },
+  {
+    "iso2": "093",
+    "name": "Maricao",
+    "native": "Maricao",
+    "latitude": "18.18079020",
+    "longitude": "-66.97990010"
+  },
+  {
+    "iso2": "095",
+    "name": "Maunabo",
+    "native": "Maunaloa, establecimiento",
+    "latitude": "18.00718850",
+    "longitude": "-65.89932890"
+  },
+  {
+    "iso2": "MG",
+    "name": "Mayagüez",
+    "native": "Mayagüez",
+    "latitude": "18.20111111",
+    "longitude": "-67.13972222"
+  },
+  {
+    "iso2": "099",
+    "name": "Moca",
+    "native": "Moca",
+    "latitude": "18.39475120",
+    "longitude": "-67.11367900"
+  },
+  {
+    "iso2": "101",
+    "name": "Morovis",
+    "native": "Morovis",
+    "latitude": "18.32578500",
+    "longitude": "-66.40655920"
+  },
+  {
+    "iso2": "103",
+    "name": "Naguabo",
+    "native": "Naguabo",
+    "latitude": "18.21162470",
+    "longitude": "-65.73488410"
+  },
+  {
+    "iso2": "105",
+    "name": "Naranjito",
+    "native": "Naranjito",
+    "latitude": "18.30078610",
+    "longitude": "-66.24489040"
+  },
+  {
+    "iso2": "107",
+    "name": "Orocovis",
+    "native": "Orocovis",
+    "latitude": "18.22692240",
+    "longitude": "-66.39116860"
+  },
+  {
+    "iso2": "109",
+    "name": "Patillas",
+    "native": "Patillas",
+    "latitude": "18.00373810",
+    "longitude": "-66.01340590"
+  },
+  {
+    "iso2": "111",
+    "name": "Peñuelas",
+    "native": "Peñuelas",
+    "latitude": "18.06335770",
+    "longitude": "-66.72738960"
+  },
+  {
+    "iso2": "PO",
+    "name": "Ponce",
+    "native": "Ponce",
+    "latitude": "18.01156400",
+    "longitude": "-66.61395800"
+  },
+  {
+    "iso2": "115",
+    "name": "Quebradillas",
+    "native": "Quebradillas",
+    "latitude": "18.47383300",
+    "longitude": "-66.93851200"
+  },
+  {
+    "iso2": "117",
+    "name": "Rincón",
+    "native": "Rincón",
+    "latitude": "18.33620740",
+    "longitude": "-67.23212020"
+  },
+  {
+    "iso2": "119",
+    "name": "Río Grande",
+    "native": "Río Grande",
+    "latitude": "18.36063210",
+    "longitude": "-67.23687230"
+  },
+  {
+    "iso2": "121",
+    "name": "Sabana Grande",
+    "native": "Sabana Grande",
+    "latitude": "18.07773920",
+    "longitude": "-66.96045490"
+  },
+  {
+    "iso2": "123",
+    "name": "Salinas",
+    "native": "Salinas",
+    "latitude": "17.97697790",
+    "longitude": "-66.29801870"
+  },
+  {
+    "iso2": "125",
+    "name": "San Germán",
+    "native": "San Germán",
+    "latitude": "18.08070820",
+    "longitude": "-67.04110960"
+  },
+  {
+    "iso2": "SJ",
+    "name": "San Juan",
+    "native": "San Juan",
+    "latitude": "18.38423900",
+    "longitude": "-66.05344000"
+  },
+  {
+    "iso2": "129",
+    "name": "San Lorenzo",
+    "native": "San Lorenzo",
+    "latitude": "18.19043030",
+    "longitude": "-65.96117940"
+  },
+  {
+    "iso2": "131",
+    "name": "San Sebastián",
+    "native": "San Sebastián",
+    "latitude": "18.32346000",
+    "longitude": "-66.97283700"
+  },
+  {
+    "iso2": "133",
+    "name": "Santa Isabel",
+    "native": "Santa Isabel",
+    "latitude": "17.96607750",
+    "longitude": "-66.40489200"
+  },
+  {
+    "iso2": "135",
+    "name": "Toa Alta",
+    "native": "Toa debajo",
+    "latitude": "18.38828230",
+    "longitude": "-66.24822370"
+  },
+  {
+    "iso2": "TB",
+    "name": "Toa Baja",
+    "native": "Toa acero",
+    "latitude": "18.44388900",
+    "longitude": "-66.25972200"
+  },
+  {
+    "iso2": "TA",
+    "name": "Trujillo Alto",
+    "native": "Trujillo Alto",
+    "latitude": "18.35424080",
+    "longitude": "-66.00737700"
+  },
+  {
+    "iso2": "141",
+    "name": "Utuado",
+    "native": "Utilizado",
+    "latitude": "18.26550950",
+    "longitude": "-66.70045190"
+  },
+  {
+    "iso2": "143",
+    "name": "Vega Alta",
+    "native": "Vega Alta",
+    "latitude": "18.41217030",
+    "longitude": "-66.33128050"
+  },
+  {
+    "iso2": "145",
+    "name": "Vega Baja",
+    "native": "Vega Baja",
+    "latitude": "18.44453140",
+    "longitude": "-66.38758700"
+  },
+  {
+    "iso2": "147",
+    "name": "Vieques",
+    "native": "Componentes",
+    "latitude": "18.12156220",
+    "longitude": "-65.45746400"
+  },
+  {
+    "iso2": "149",
+    "name": "Villalba",
+    "native": "Villalba",
+    "latitude": "18.12175540",
+    "longitude": "-66.49857870"
+  },
+  {
+    "iso2": "151",
+    "name": "Yabucoa",
+    "native": "Yabucoa",
+    "latitude": "18.05052010",
+    "longitude": "-65.87932880"
+  },
+  {
+    "iso2": "153",
+    "name": "Yauco",
+    "native": "Yauco",
+    "latitude": "18.03496400",
+    "longitude": "-66.84989830"
+  }
+]

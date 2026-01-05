@@ -1,0 +1,93 @@
+[
+  {
+    "iso2": "11",
+    "name": "Al Bahah",
+    "native": "الباحة",
+    "latitude": "20.23726710",
+    "longitude": "41.46154790"
+  },
+  {
+    "iso2": "12",
+    "name": "Al Jawf",
+    "native": "الجوف",
+    "latitude": "29.76738180",
+    "longitude": "39.56298830"
+  },
+  {
+    "iso2": "03",
+    "name": "Al Madinah",
+    "native": "المدينة المنورة",
+    "latitude": "25.13543630",
+    "longitude": "39.16259400"
+  },
+  {
+    "iso2": "05",
+    "name": "Al-Qassim",
+    "native": "القصيم",
+    "latitude": "26.19422350",
+    "longitude": "43.45657110"
+  },
+  {
+    "iso2": "14",
+    "name": "Asir",
+    "native": "عسير",
+    "latitude": "19.16666700",
+    "longitude": "43.16666700"
+  },
+  {
+    "iso2": "04",
+    "name": "Eastern Province",
+    "native": "المنطقة الشرقية",
+    "latitude": "23.30360770",
+    "longitude": "50.12588040"
+  },
+  {
+    "iso2": "06",
+    "name": "Ha'il",
+    "native": "يشيد",
+    "latitude": "26.99209870",
+    "longitude": "41.48925780"
+  },
+  {
+    "iso2": "09",
+    "name": "Jizan",
+    "native": "جيزان",
+    "latitude": "17.33333300",
+    "longitude": "42.66666700"
+  },
+  {
+    "iso2": "02",
+    "name": "Makkah",
+    "native": "مكة المكرمة",
+    "latitude": "21.66980630",
+    "longitude": "41.49960290"
+  },
+  {
+    "iso2": "10",
+    "name": "Najran",
+    "native": "نجران",
+    "latitude": "18.00000000",
+    "longitude": "45.66666700"
+  },
+  {
+    "iso2": "08",
+    "name": "Northern Borders",
+    "native": "الحدود الشمالية",
+    "latitude": "30.00000000",
+    "longitude": "42.66666700"
+  },
+  {
+    "iso2": "01",
+    "name": "Riyadh",
+    "native": "الرياض",
+    "latitude": "23.33333300",
+    "longitude": "45.33333300"
+  },
+  {
+    "iso2": "07",
+    "name": "Tabuk",
+    "native": "تبوك",
+    "latitude": "28.32518660",
+    "longitude": "37.63286480"
+  }
+]

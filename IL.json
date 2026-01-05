@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "M",
+    "name": "Central",
+    "native": "Central",
+    "latitude": "-25.34820600",
+    "longitude": "-57.56961500"
+  },
+  {
+    "iso2": "HA",
+    "name": "Haifa",
+    "native": "Haifa",
+    "latitude": "32.63042970",
+    "longitude": "34.98009920"
+  },
+  {
+    "iso2": "JM",
+    "name": "Jerusalem",
+    "native": "Jerusalem",
+    "latitude": "31.74282530",
+    "longitude": "35.06406900"
+  },
+  {
+    "iso2": "Z",
+    "name": "Northern",
+    "native": "Northern",
+    "latitude": "33.06018330",
+    "longitude": "35.24481950"
+  },
+  {
+    "iso2": "D",
+    "name": "Southern",
+    "native": "Southern",
+    "latitude": "30.68233340",
+    "longitude": "34.88242290"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tel Aviv",
+    "native": "Tel Aviv",
+    "latitude": "32.09290750",
+    "longitude": "34.80721650"
+  }
+]

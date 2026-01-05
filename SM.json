@@ -1,0 +1,65 @@
+[
+  {
+    "iso2": "01",
+    "name": "Acquaviva",
+    "native": "Acquaviva",
+    "latitude": "43.94642460",
+    "longitude": "12.41919090"
+  },
+  {
+    "iso2": "06",
+    "name": "Borgo Maggiore",
+    "native": "Borgo Maggiore",
+    "latitude": "43.94118650",
+    "longitude": "12.44742200"
+  },
+  {
+    "iso2": "02",
+    "name": "Chiesanuova",
+    "native": "Chiesanuova",
+    "latitude": "43.90533820",
+    "longitude": "12.42201870"
+  },
+  {
+    "iso2": "03",
+    "name": "Domagnano",
+    "native": "Domagnano",
+    "latitude": "43.95019290",
+    "longitude": "12.46815370"
+  },
+  {
+    "iso2": "04",
+    "name": "Faetano",
+    "native": "Condizione",
+    "latitude": "43.92691220",
+    "longitude": "12.49746330"
+  },
+  {
+    "iso2": "05",
+    "name": "Fiorentino",
+    "native": "Fiorentino",
+    "latitude": "43.90783370",
+    "longitude": "12.45812090"
+  },
+  {
+    "iso2": "08",
+    "name": "Montegiardino",
+    "native": "Montegiardino",
+    "latitude": "43.90529990",
+    "longitude": "12.48105420"
+  },
+  {
+    "iso2": "07",
+    "name": "San Marino",
+    "native": "San Marino",
+    "latitude": "43.94236000",
+    "longitude": "12.45777700"
+  },
+  {
+    "iso2": "09",
+    "name": "Serravalle",
+    "native": "Serravalle",
+    "latitude": "43.96990260",
+    "longitude": "12.48029460"
+  }
+]

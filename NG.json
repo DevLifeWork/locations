@@ -1,0 +1,261 @@
+[
+  {
+    "iso2": "AB",
+    "name": "Abia",
+    "native": "Abia",
+    "latitude": "5.45409530",
+    "longitude": "7.51530710"
+  },
+  {
+    "iso2": "FC",
+    "name": "Abuja Federal Capital Territory",
+    "native": "Abuja Federal Capital Territory",
+    "latitude": "8.83112280",
+    "longitude": "7.17246730"
+  },
+  {
+    "iso2": "AD",
+    "name": "Adamawa",
+    "native": "Adamawa",
+    "latitude": "9.51297720",
+    "longitude": "12.38818870"
+  },
+  {
+    "iso2": "AK",
+    "name": "Akwa Ibom",
+    "native": "Immoral",
+    "latitude": "4.99063790",
+    "longitude": "7.79662050"
+  },
+  {
+    "iso2": "AN",
+    "name": "Anambra",
+    "native": "Anambra",
+    "latitude": "6.21831360",
+    "longitude": "6.95318420"
+  },
+  {
+    "iso2": "BA",
+    "name": "Bauchi",
+    "native": "Bauchi",
+    "latitude": "10.62282840",
+    "longitude": "10.02877540"
+  },
+  {
+    "iso2": "BY",
+    "name": "Bayelsa",
+    "native": "Bayelsa",
+    "latitude": "4.76297860",
+    "longitude": "6.02889800"
+  },
+  {
+    "iso2": "BE",
+    "name": "Benue",
+    "native": "Benue",
+    "latitude": "7.35057470",
+    "longitude": "8.77728770"
+  },
+  {
+    "iso2": "BO",
+    "name": "Borno",
+    "native": "Borno",
+    "latitude": "12.18753920",
+    "longitude": "13.30800340"
+  },
+  {
+    "iso2": "CR",
+    "name": "Cross River",
+    "native": "Cross River",
+    "latitude": "5.86719660",
+    "longitude": "8.52047740"
+  },
+  {
+    "iso2": "DE",
+    "name": "Delta",
+    "native": "Delta",
+    "latitude": "5.52730610",
+    "longitude": "6.17841670"
+  },
+  {
+    "iso2": "EB",
+    "name": "Ebonyi",
+    "native": "Ebonyi",
+    "latitude": "6.19969180",
+    "longitude": "8.03489060"
+  },
+  {
+    "iso2": "ED",
+    "name": "Edo",
+    "native": "Or",
+    "latitude": "6.60765750",
+    "longitude": "5.97227130"
+  },
+  {
+    "iso2": "EK",
+    "name": "Ekiti",
+    "native": "Ekiti",
+    "latitude": "7.73689100",
+    "longitude": "5.27383260"
+  },
+  {
+    "iso2": "EN",
+    "name": "Enugu",
+    "native": "Enugu",
+    "latitude": "6.55360940",
+    "longitude": "7.41430610"
+  },
+  {
+    "iso2": "GO",
+    "name": "Gombe",
+    "native": "Gombe",
+    "latitude": "10.43040180",
+    "longitude": "11.20654080"
+  },
+  {
+    "iso2": "IM",
+    "name": "Imo",
+    "native": "Imo",
+    "latitude": "5.58594560",
+    "longitude": "7.06696510"
+  },
+  {
+    "iso2": "JI",
+    "name": "Jigawa",
+    "native": "Jigawa",
+    "latitude": "12.32523620",
+    "longitude": "9.51032960"
+  },
+  {
+    "iso2": "KD",
+    "name": "Kaduna",
+    "native": "Kaduna",
+    "latitude": "10.38253180",
+    "longitude": "7.85332260"
+  },
+  {
+    "iso2": "KN",
+    "name": "Kano",
+    "native": "Kano",
+    "latitude": "11.89483890",
+    "longitude": "8.53641360"
+  },
+  {
+    "iso2": "KT",
+    "name": "Katsina",
+    "native": "Katsina",
+    "latitude": "12.56308250",
+    "longitude": "7.62070630"
+  },
+  {
+    "iso2": "KE",
+    "name": "Kebbi",
+    "native": "Kebbi",
+    "latitude": "11.41675740",
+    "longitude": "4.10745450"
+  },
+  {
+    "iso2": "KO",
+    "name": "Kogi",
+    "native": "Kogi",
+    "latitude": "7.79496020",
+    "longitude": "6.68686690"
+  },
+  {
+    "iso2": "KW",
+    "name": "Kwara",
+    "native": "Kwara",
+    "latitude": "8.83678910",
+    "longitude": "4.66884870"
+  },
+  {
+    "iso2": "LA",
+    "name": "Lagos",
+    "native": "Lagos",
+    "latitude": "6.45505750",
+    "longitude": "3.39417950"
+  },
+  {
+    "iso2": "NA",
+    "name": "Nasarawa",
+    "native": "Nasarawa",
+    "latitude": "8.43878680",
+    "longitude": "8.23828490"
+  },
+  {
+    "iso2": "NI",
+    "name": "Niger",
+    "native": "Niger",
+    "latitude": "9.93260830",
+    "longitude": "5.65110880"
+  },
+  {
+    "iso2": "OG",
+    "name": "Ogun",
+    "native": "Ogun",
+    "latitude": "6.97885820",
+    "longitude": "3.43892930"
+  },
+  {
+    "iso2": "ON",
+    "name": "Ondo",
+    "native": "Ondo",
+    "latitude": "7.02096860",
+    "longitude": "5.05674770"
+  },
+  {
+    "iso2": "OS",
+    "name": "Osun",
+    "native": "Osun",
+    "latitude": "7.54840470",
+    "longitude": "4.49783070"
+  },
+  {
+    "iso2": "OY",
+    "name": "Oyo",
+    "native": "Oyo",
+    "latitude": "8.21512490",
+    "longitude": "3.56428970"
+  },
+  {
+    "iso2": "PL",
+    "name": "Plateau",
+    "native": "Plateau",
+    "latitude": "9.05834460",
+    "longitude": "9.68262890"
+  },
+  {
+    "iso2": "RI",
+    "name": "Rivers",
+    "native": "Rivers",
+    "latitude": "4.84160280",
+    "longitude": "6.86040880"
+  },
+  {
+    "iso2": "SO",
+    "name": "Sokoto",
+    "native": "Sokoto",
+    "latitude": "13.06111950",
+    "longitude": "5.31522030"
+  },
+  {
+    "iso2": "TA",
+    "name": "Taraba",
+    "native": "Taraba",
+    "latitude": "8.01413340",
+    "longitude": "10.73763360"
+  },
+  {
+    "iso2": "YO",
+    "name": "Yobe",
+    "native": "Yobe",
+    "latitude": "12.12332420",
+    "longitude": "11.50659370"
+  },
+  {
+    "iso2": "ZA",
+    "name": "Zamfara",
+    "native": "Zamfara",
+    "latitude": "12.00789980",
+    "longitude": "6.41914320"
+  }
+]

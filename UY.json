@@ -1,0 +1,135 @@
+[
+  {
+    "iso2": "AR",
+    "name": "Artigas",
+    "native": "Artigas",
+    "latitude": "-30.61707560",
+    "longitude": "-56.93734510"
+  },
+  {
+    "iso2": "CA",
+    "name": "Canelones",
+    "native": "Canelones",
+    "latitude": "-34.62224820",
+    "longitude": "-55.99037970"
+  },
+  {
+    "iso2": "CL",
+    "name": "Cerro Largo",
+    "native": "Cerro Largo",
+    "latitude": "-32.33333300",
+    "longitude": "-54.33333300"
+  },
+  {
+    "iso2": "CO",
+    "name": "Colonia",
+    "native": "Colonia",
+    "latitude": "-34.16645160",
+    "longitude": "-57.49932680"
+  },
+  {
+    "iso2": "DU",
+    "name": "Durazno",
+    "native": "Durazno",
+    "latitude": "-33.08333290",
+    "longitude": "-56.08333310"
+  },
+  {
+    "iso2": "FS",
+    "name": "Flores",
+    "native": "Flores",
+    "latitude": "-33.65188450",
+    "longitude": "-56.83935530"
+  },
+  {
+    "iso2": "FD",
+    "name": "Florida",
+    "native": "Florida",
+    "latitude": "-33.83333300",
+    "longitude": "-55.91666700"
+  },
+  {
+    "iso2": "LA",
+    "name": "Lavalleja",
+    "native": "Lavalleja",
+    "latitude": "-33.99719640",
+    "longitude": "-54.99922420"
+  },
+  {
+    "iso2": "MA",
+    "name": "Maldonado",
+    "native": "Maldonado",
+    "latitude": "-34.66666700",
+    "longitude": "-54.91666700"
+  },
+  {
+    "iso2": "MO",
+    "name": "Montevideo",
+    "native": "Montevideo",
+    "latitude": "-34.86527240",
+    "longitude": "-56.18195120"
+  },
+  {
+    "iso2": "PA",
+    "name": "Paysandú",
+    "native": "Paysandú",
+    "latitude": "-32.00000000",
+    "longitude": "-57.25000000"
+  },
+  {
+    "iso2": "RN",
+    "name": "Río Negro",
+    "native": "Río Negro",
+    "latitude": "-32.72574190",
+    "longitude": "-57.38757800"
+  },
+  {
+    "iso2": "RV",
+    "name": "Rivera",
+    "native": "Rivera",
+    "latitude": "-31.50000000",
+    "longitude": "-55.25000000"
+  },
+  {
+    "iso2": "RO",
+    "name": "Rocha",
+    "native": "Rocha",
+    "latitude": "-34.00000000",
+    "longitude": "-54.00000000"
+  },
+  {
+    "iso2": "SA",
+    "name": "Salto",
+    "native": "Tacón",
+    "latitude": "-31.38802800",
+    "longitude": "-57.96124550"
+  },
+  {
+    "iso2": "SJ",
+    "name": "San José",
+    "native": "San José",
+    "latitude": "-34.33965210",
+    "longitude": "-56.71431550"
+  },
+  {
+    "iso2": "SO",
+    "name": "Soriano",
+    "native": "Soriano",
+    "latitude": "-33.49212660",
+    "longitude": "-57.78931050"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tacuarembó",
+    "native": "Tacuarembó",
+    "latitude": "-31.71101830",
+    "longitude": "-55.97887620"
+  },
+  {
+    "iso2": "TT",
+    "name": "Treinta y Tres",
+    "native": "Treinta y Tres",
+    "latitude": "-33.00000000",
+    "longitude": "-54.25000000"
+  }
+]

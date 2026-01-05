@@ -1,0 +1,72 @@
+[
+  {
+    "iso2": "AD",
+    "name": "Adamawa",
+    "native": "Adamawa",
+    "latitude": "6.84967080",
+    "longitude": "13.21632220"
+  },
+  {
+    "iso2": "CE",
+    "name": "Centre",
+    "native": "Centre",
+    "latitude": "4.68626700",
+    "longitude": "11.94145120"
+  },
+  {
+    "iso2": "ES",
+    "name": "East",
+    "native": "Est",
+    "latitude": "3.98943930",
+    "longitude": "14.17837300"
+  },
+  {
+    "iso2": "EN",
+    "name": "Far North",
+    "native": "Grand Nord",
+    "latitude": "10.63771860",
+    "longitude": "14.27381560"
+  },
+  {
+    "iso2": "LT",
+    "name": "Littoral",
+    "native": "Littoral",
+    "latitude": "4.20303300",
+    "longitude": "10.05630570"
+  },
+  {
+    "iso2": "NO",
+    "name": "North",
+    "native": "North",
+    "latitude": "8.77127940",
+    "longitude": "13.78036270"
+  },
+  {
+    "iso2": "NW",
+    "name": "Northwest",
+    "native": "Nord-ouest",
+    "latitude": "6.37752550",
+    "longitude": "10.38641710"
+  },
+  {
+    "iso2": "SU",
+    "name": "South",
+    "native": "Sud",
+    "latitude": "2.73123740",
+    "longitude": "11.62546220"
+  },
+  {
+    "iso2": "SW",
+    "name": "Southwest",
+    "native": "Sud-ouest",
+    "latitude": "5.05776060",
+    "longitude": "9.22894070"
+  },
+  {
+    "iso2": "OU",
+    "name": "West",
+    "native": "Ouest",
+    "latitude": "5.53563820",
+    "longitude": "10.58288260"
+  }
+]

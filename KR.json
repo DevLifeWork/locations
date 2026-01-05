@@ -1,0 +1,121 @@
+[
+  {
+    "iso2": "26",
+    "name": "Busan",
+    "native": "부산",
+    "latitude": "35.17955430",
+    "longitude": "129.07564160"
+  },
+  {
+    "iso2": "27",
+    "name": "Daegu",
+    "native": "대구",
+    "latitude": "35.87143540",
+    "longitude": "128.60144500"
+  },
+  {
+    "iso2": "30",
+    "name": "Daejeon",
+    "native": "대전",
+    "latitude": "36.35041190",
+    "longitude": "127.38454750"
+  },
+  {
+    "iso2": "42",
+    "name": "Gangwon",
+    "native": "강원도",
+    "latitude": "37.88500000",
+    "longitude": "127.72970000"
+  },
+  {
+    "iso2": "29",
+    "name": "Gwangju",
+    "native": "광주",
+    "latitude": "35.15954540",
+    "longitude": "126.85260120"
+  },
+  {
+    "iso2": "41",
+    "name": "Gyeonggi",
+    "native": "경기도",
+    "latitude": "37.28846750",
+    "longitude": "127.05352310"
+  },
+  {
+    "iso2": "28",
+    "name": "Incheon",
+    "native": "인천",
+    "latitude": "37.45625570",
+    "longitude": "126.70520620"
+  },
+  {
+    "iso2": "49",
+    "name": "Jeju",
+    "native": "제주",
+    "latitude": "33.49982890",
+    "longitude": "126.53139020"
+  },
+  {
+    "iso2": "43",
+    "name": "North Chungcheong",
+    "native": "충청북도",
+    "latitude": "36.63570000",
+    "longitude": "127.49150000"
+  },
+  {
+    "iso2": "47",
+    "name": "North Gyeongsang",
+    "native": "경상북도",
+    "latitude": "36.57540000",
+    "longitude": "128.50580000"
+  },
+  {
+    "iso2": "45",
+    "name": "North Jeolla",
+    "native": "전라북도",
+    "latitude": "35.81989990",
+    "longitude": "127.10900000"
+  },
+  {
+    "iso2": "50",
+    "name": "Sejong City",
+    "native": "세종시",
+    "latitude": "36.47999990",
+    "longitude": "127.28900000"
+  },
+  {
+    "iso2": "11",
+    "name": "Seoul",
+    "native": "서울",
+    "latitude": "37.56653500",
+    "longitude": "126.97796920"
+  },
+  {
+    "iso2": "44",
+    "name": "South Chungcheong",
+    "native": "충청남도",
+    "latitude": "36.65930000",
+    "longitude": "126.67290000"
+  },
+  {
+    "iso2": "48",
+    "name": "South Gyeongsang",
+    "native": "경상남도",
+    "latitude": "35.23820000",
+    "longitude": "128.69250000"
+  },
+  {
+    "iso2": "46",
+    "name": "South Jeolla",
+    "native": "전라남도",
+    "latitude": "34.81590000",
+    "longitude": "126.46290000"
+  },
+  {
+    "iso2": "31",
+    "name": "Ulsan",
+    "native": "울산",
+    "latitude": "35.53837730",
+    "longitude": "129.31135960"
+  }
+]

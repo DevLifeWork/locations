@@ -1,0 +1,492 @@
+[
+  {
+    "iso2": "01",
+    "name": "Akmenė",
+    "native": "Akmenė",
+    "latitude": "56.24550290",
+    "longitude": "22.74711690"
+  },
+  {
+    "iso2": "03",
+    "name": "Alytus",
+    "native": "Alytus",
+    "latitude": "54.39246770",
+    "longitude": "24.10876070"
+  },
+  {
+    "iso2": "02",
+    "name": "Alytus",
+    "native": "Alytus",
+    "latitude": "54.39246770",
+    "longitude": "24.10876070"
+  },
+  {
+    "iso2": "AL",
+    "name": "Alytus",
+    "native": "Alytus",
+    "latitude": "54.39246770",
+    "longitude": "24.10876070"
+  },
+  {
+    "iso2": "04",
+    "name": "Anykščiai",
+    "native": "Anykščiai",
+    "latitude": "55.52579350",
+    "longitude": "25.10612470"
+  },
+  {
+    "iso2": "05",
+    "name": "Birštonas",
+    "native": "Birštonas",
+    "latitude": "54.58641940",
+    "longitude": "24.04217360"
+  },
+  {
+    "iso2": "06",
+    "name": "Biržai",
+    "native": "Biržai",
+    "latitude": "56.20177190",
+    "longitude": "24.75601180"
+  },
+  {
+    "iso2": "07",
+    "name": "Druskininkai",
+    "native": "Druskininkai",
+    "latitude": "54.01719320",
+    "longitude": "23.97722820"
+  },
+  {
+    "iso2": "08",
+    "name": "Elektrėnai",
+    "native": "Elektrėnai",
+    "latitude": "54.78665700",
+    "longitude": "24.67083980"
+  },
+  {
+    "iso2": "09",
+    "name": "Ignalina",
+    "native": "Ignalina",
+    "latitude": "55.33989750",
+    "longitude": "26.16140430"
+  },
+  {
+    "iso2": "10",
+    "name": "Jonava",
+    "native": "Jonava",
+    "latitude": "55.07272420",
+    "longitude": "24.27933370"
+  },
+  {
+    "iso2": "11",
+    "name": "Joniškis",
+    "native": "Joniškis",
+    "latitude": "56.23607300",
+    "longitude": "23.61365790"
+  },
+  {
+    "iso2": "12",
+    "name": "Jurbarkas",
+    "native": "Jurbarkas",
+    "latitude": "55.07770770",
+    "longitude": "22.76469450"
+  },
+  {
+    "iso2": "13",
+    "name": "Kaišiadorys",
+    "native": "Kaišiadorys",
+    "latitude": "54.86023370",
+    "longitude": "24.45447850"
+  },
+  {
+    "iso2": "14",
+    "name": "Kalvarija",
+    "native": "Kalvarija",
+    "latitude": "54.37616740",
+    "longitude": "23.19203210"
+  },
+  {
+    "iso2": "KU",
+    "name": "Kaunas",
+    "native": "Kaunas",
+    "latitude": "54.89821390",
+    "longitude": "23.90448170"
+  },
+  {
+    "iso2": "16",
+    "name": "Kaunas",
+    "native": "Kaunas",
+    "latitude": "54.89821390",
+    "longitude": "23.90448170"
+  },
+  {
+    "iso2": "15",
+    "name": "Kaunas",
+    "native": "Kaunas",
+    "latitude": "54.89821390",
+    "longitude": "23.90448170"
+  },
+  {
+    "iso2": "17",
+    "name": "Kazlų Rūda",
+    "native": "Kazlų Rūda",
+    "latitude": "54.75206690",
+    "longitude": "23.49851410"
+  },
+  {
+    "iso2": "18",
+    "name": "Kėdainiai",
+    "native": "Kėdainiai",
+    "latitude": "55.28873220",
+    "longitude": "23.97583590"
+  },
+  {
+    "iso2": "19",
+    "name": "Kelmė",
+    "native": "Kelmė",
+    "latitude": "55.62946790",
+    "longitude": "22.93130950"
+  },
+  {
+    "iso2": "KL",
+    "name": "Klaipėda",
+    "native": "Klaipėda",
+    "latitude": "55.71275290",
+    "longitude": "21.13504690"
+  },
+  {
+    "iso2": "21",
+    "name": "Klaipėda",
+    "native": "Klaipėda",
+    "latitude": "55.71275290",
+    "longitude": "21.13504690"
+  },
+  {
+    "iso2": "20",
+    "name": "Klaipėdos miestas",
+    "native": "Klaipėdos miestas",
+    "latitude": "55.70329430",
+    "longitude": "21.14427950"
+  },
+  {
+    "iso2": "22",
+    "name": "Kretinga",
+    "native": "Kretinga",
+    "latitude": "55.88384200",
+    "longitude": "21.23509190"
+  },
+  {
+    "iso2": "23",
+    "name": "Kupiškis",
+    "native": "Kupiškis",
+    "latitude": "55.83889090",
+    "longitude": "24.97604310"
+  },
+  {
+    "iso2": "24",
+    "name": "Lazdijai",
+    "native": "Lazdijai",
+    "latitude": "54.23432670",
+    "longitude": "23.51565050"
+  },
+  {
+    "iso2": "25",
+    "name": "Marijampolė",
+    "native": "Marijampolė",
+    "latitude": "54.55625360",
+    "longitude": "23.35036650"
+  },
+  {
+    "iso2": "MR",
+    "name": "Marijampolė",
+    "native": "Marijampolė",
+    "latitude": "54.55625360",
+    "longitude": "23.35036650"
+  },
+  {
+    "iso2": "26",
+    "name": "Mažeikiai",
+    "native": "Mažeikiai",
+    "latitude": "56.30924390",
+    "longitude": "22.34146800"
+  },
+  {
+    "iso2": "27",
+    "name": "Molėtai",
+    "native": "Molėtai",
+    "latitude": "55.22653090",
+    "longitude": "25.41800110"
+  },
+  {
+    "iso2": "28",
+    "name": "Neringa",
+    "native": "Neringa",
+    "latitude": "55.47568280",
+    "longitude": "21.09258700"
+  },
+  {
+    "iso2": "29",
+    "name": "Pagėgiai",
+    "native": "Pagėgiai",
+    "latitude": "55.13325200",
+    "longitude": "21.91043980"
+  },
+  {
+    "iso2": "30",
+    "name": "Pakruojis",
+    "native": "Pakruojis",
+    "latitude": "55.97770840",
+    "longitude": "23.84517970"
+  },
+  {
+    "iso2": "31",
+    "name": "Palanga",
+    "native": "Palanga",
+    "latitude": "55.92019800",
+    "longitude": "21.06776140"
+  },
+  {
+    "iso2": "32",
+    "name": "Panevėžio miestas",
+    "native": "Panevėžio miestas",
+    "latitude": "55.73449850",
+    "longitude": "24.35780550"
+  },
+  {
+    "iso2": "33",
+    "name": "Panevėžys",
+    "native": "Panevėžys",
+    "latitude": "55.73449850",
+    "longitude": "24.35780550"
+  },
+  {
+    "iso2": "PN",
+    "name": "Panevėžys",
+    "native": "Panevėžys",
+    "latitude": "55.73449850",
+    "longitude": "24.35780550"
+  },
+  {
+    "iso2": "34",
+    "name": "Pasvalys",
+    "native": "Pasvalys",
+    "latitude": "56.06046190",
+    "longitude": "24.39629100"
+  },
+  {
+    "iso2": "35",
+    "name": "Plungė",
+    "native": "Plungė",
+    "latitude": "55.91078400",
+    "longitude": "21.84540690"
+  },
+  {
+    "iso2": "36",
+    "name": "Prienai",
+    "native": "Prienai",
+    "latitude": "54.63835800",
+    "longitude": "23.94680090"
+  },
+  {
+    "iso2": "37",
+    "name": "Radviliškis",
+    "native": "Radviliškis",
+    "latitude": "55.81083990",
+    "longitude": "23.54648700"
+  },
+  {
+    "iso2": "38",
+    "name": "Raseiniai",
+    "native": "Raseiniai",
+    "latitude": "55.38194990",
+    "longitude": "23.11561290"
+  },
+  {
+    "iso2": "39",
+    "name": "Rietavas",
+    "native": "Rietavas",
+    "latitude": "55.72294080",
+    "longitude": "21.92708040"
+  },
+  {
+    "iso2": "40",
+    "name": "Rokiškis",
+    "native": "Rokiškis",
+    "latitude": "55.95550390",
+    "longitude": "25.58592490"
+  },
+  {
+    "iso2": "41",
+    "name": "Šakiai",
+    "native": "Šakiai",
+    "latitude": "54.95267100",
+    "longitude": "23.04801990"
+  },
+  {
+    "iso2": "42",
+    "name": "Šalčininkai",
+    "native": "Šalčininkai",
+    "latitude": "54.30976700",
+    "longitude": "25.38756400"
+  },
+  {
+    "iso2": "SA",
+    "name": "Šiauliai",
+    "native": "Šiauliai",
+    "latitude": "55.93408230",
+    "longitude": "23.31577750"
+  },
+  {
+    "iso2": "43",
+    "name": "Šiauliai",
+    "native": "Šiauliai",
+    "latitude": "55.93408230",
+    "longitude": "23.31577750"
+  },
+  {
+    "iso2": "44",
+    "name": "Šiauliai",
+    "native": "Šiauliai",
+    "latitude": "55.93408230",
+    "longitude": "23.31577750"
+  },
+  {
+    "iso2": "45",
+    "name": "Šilalė ",
+    "native": "Šilalė",
+    "latitude": "55.49268000",
+    "longitude": "22.18455590"
+  },
+  {
+    "iso2": "46",
+    "name": "Šilutė",
+    "native": "Šilutė",
+    "latitude": "55.34137470",
+    "longitude": "21.46056970"
+  },
+  {
+    "iso2": "47",
+    "name": "Širvintos",
+    "native": "Širvintos",
+    "latitude": "55.04310200",
+    "longitude": "24.95698100"
+  },
+  {
+    "iso2": "48",
+    "name": "Skuodas",
+    "native": "Skuodas",
+    "latitude": "56.27021690",
+    "longitude": "21.52143310"
+  },
+  {
+    "iso2": "49",
+    "name": "Švenčionys",
+    "native": "Švenčionys",
+    "latitude": "55.13368650",
+    "longitude": "26.16301460"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tauragė",
+    "native": "Tauragė",
+    "latitude": "55.30725860",
+    "longitude": "22.35729390"
+  },
+  {
+    "iso2": "50",
+    "name": "Tauragė",
+    "native": "Tauragė",
+    "latitude": "55.25036600",
+    "longitude": "22.29095000"
+  },
+  {
+    "iso2": "51",
+    "name": "Telšiai",
+    "native": "Telšiai",
+    "latitude": "55.98461350",
+    "longitude": "22.24907530"
+  },
+  {
+    "iso2": "TE",
+    "name": "Telšiai",
+    "native": "Telšiai",
+    "latitude": "55.98461350",
+    "longitude": "22.24907530"
+  },
+  {
+    "iso2": "52",
+    "name": "Trakai",
+    "native": "Trakai",
+    "latitude": "54.63791130",
+    "longitude": "24.93468940"
+  },
+  {
+    "iso2": "53",
+    "name": "Ukmergė",
+    "native": "Ukmergė",
+    "latitude": "55.24772930",
+    "longitude": "24.75997140"
+  },
+  {
+    "iso2": "54",
+    "name": "Utena",
+    "native": "Utena",
+    "latitude": "55.48718330",
+    "longitude": "25.63862210"
+  },
+  {
+    "iso2": "UT",
+    "name": "Utena",
+    "native": "Utena",
+    "latitude": "55.48718330",
+    "longitude": "25.63862210"
+  },
+  {
+    "iso2": "55",
+    "name": "Varėna",
+    "native": "Varėna",
+    "latitude": "54.21217640",
+    "longitude": "24.56737240"
+  },
+  {
+    "iso2": "56",
+    "name": "Vilkaviškis",
+    "native": "Vilkaviškis",
+    "latitude": "54.65194500",
+    "longitude": "23.03515500"
+  },
+  {
+    "iso2": "58",
+    "name": "Vilnius",
+    "native": "Vilnius",
+    "latitude": "54.68704580",
+    "longitude": "25.28291110"
+  },
+  {
+    "iso2": "57",
+    "name": "Vilnius",
+    "native": "Vilnius",
+    "latitude": "54.68704580",
+    "longitude": "25.28291110"
+  },
+  {
+    "iso2": "VL",
+    "name": "Vilnius",
+    "native": "Vilnius",
+    "latitude": "54.68704580",
+    "longitude": "25.28291110"
+  },
+  {
+    "iso2": "59",
+    "name": "Visaginas",
+    "native": "Visaginas",
+    "latitude": "55.59411800",
+    "longitude": "26.43079540"
+  },
+  {
+    "iso2": "60",
+    "name": "Zarasai",
+    "native": "Zarasai",
+    "latitude": "55.73096090",
+    "longitude": "26.24529500"
+  }
+]

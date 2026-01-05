@@ -1,0 +1,177 @@
+[
+  {
+    "iso2": "1",
+    "name": "Banteay Meanchey",
+    "native": "បន្ទាយមានជ័យ",
+    "latitude": "13.79891470",
+    "longitude": "102.88626660"
+  },
+  {
+    "iso2": "2",
+    "name": "Battambang",
+    "native": "បាត់ដំបង",
+    "latitude": "13.09985260",
+    "longitude": "103.19666590"
+  },
+  {
+    "iso2": "3",
+    "name": "Kampong Cham",
+    "native": "កំពង់ចាម",
+    "latitude": "12.11748570",
+    "longitude": "105.20800220"
+  },
+  {
+    "iso2": "4",
+    "name": "Kampong Chhnang",
+    "native": "កំពង់ឆ្នាំង",
+    "latitude": "12.25360260",
+    "longitude": "104.66583890"
+  },
+  {
+    "iso2": "5",
+    "name": "Kampong Speu",
+    "native": "ភូមិសែ",
+    "latitude": "11.57753680",
+    "longitude": "104.27140230"
+  },
+  {
+    "iso2": "6",
+    "name": "Kampong Thom",
+    "native": "កំពង់ធំ",
+    "latitude": "12.66879230",
+    "longitude": "104.88791970"
+  },
+  {
+    "iso2": "7",
+    "name": "Kampot",
+    "native": "កំពត",
+    "latitude": "10.61169060",
+    "longitude": "104.18275420"
+  },
+  {
+    "iso2": "8",
+    "name": "Kandal",
+    "native": "បេសបេល",
+    "latitude": "11.39626250",
+    "longitude": "105.02078690"
+  },
+  {
+    "iso2": "23",
+    "name": "Kep",
+    "native": "កែប",
+    "latitude": "10.48463910",
+    "longitude": "104.31440820"
+  },
+  {
+    "iso2": "9",
+    "name": "Koh Kong",
+    "native": "កោះកុង",
+    "latitude": "11.68134170",
+    "longitude": "103.02580430"
+  },
+  {
+    "iso2": "10",
+    "name": "Kratie",
+    "native": "ក្រចេះ",
+    "latitude": "12.67830170",
+    "longitude": "106.05817330"
+  },
+  {
+    "iso2": "11",
+    "name": "Mondulkiri",
+    "native": "មណ្ឌលគីរី",
+    "latitude": "12.73960750",
+    "longitude": "107.00879870"
+  },
+  {
+    "iso2": "22",
+    "name": "Oddar Meanchey",
+    "native": "ឧត្តរមានជ័យ",
+    "latitude": "14.15856310",
+    "longitude": "103.78279600"
+  },
+  {
+    "iso2": "24",
+    "name": "Pailin",
+    "native": "លំអី",
+    "latitude": "12.89053280",
+    "longitude": "102.62946040"
+  },
+  {
+    "iso2": "12",
+    "name": "Phnom Penh",
+    "native": "រាជធានី",
+    "latitude": "11.56827100",
+    "longitude": "104.92244260"
+  },
+  {
+    "iso2": "13",
+    "name": "Preah Vihear",
+    "native": "ព្រះវិហារ",
+    "latitude": "13.74629820",
+    "longitude": "104.97403000"
+  },
+  {
+    "iso2": "14",
+    "name": "Prey Veng",
+    "native": "បុរស",
+    "latitude": "11.36595970",
+    "longitude": "105.45572770"
+  },
+  {
+    "iso2": "15",
+    "name": "Pursat",
+    "native": "ឱកាស",
+    "latitude": "12.46625920",
+    "longitude": "103.74268300"
+  },
+  {
+    "iso2": "16",
+    "name": "Ratanakiri",
+    "native": "រតនគិរី",
+    "latitude": "13.93123990",
+    "longitude": "107.03910880"
+  },
+  {
+    "iso2": "17",
+    "name": "Siem Reap",
+    "native": "សៀមរាប",
+    "latitude": "13.36175620",
+    "longitude": "103.85903210"
+  },
+  {
+    "iso2": "18",
+    "name": "Sihanoukville",
+    "native": "ក្រុងព្រះសីហនុ",
+    "latitude": "10.73219890",
+    "longitude": "103.75958060"
+  },
+  {
+    "iso2": "19",
+    "name": "Stung Treng",
+    "native": "ត្រូវការស្ទឹង",
+    "latitude": "13.52712070",
+    "longitude": "105.96867270"
+  },
+  {
+    "iso2": "20",
+    "name": "Svay Rieng",
+    "native": "ស្វាយរៀង",
+    "latitude": "11.09161500",
+    "longitude": "105.80345770"
+  },
+  {
+    "iso2": "21",
+    "name": "Takeo",
+    "native": "តាកែវ",
+    "latitude": "10.93585470",
+    "longitude": "104.77964130"
+  },
+  {
+    "iso2": "25",
+    "name": "Tboung Khmum",
+    "native": "ត្បូងឃ្មុំ",
+    "latitude": "11.98333333",
+    "longitude": "105.45000000"
+  }
+]

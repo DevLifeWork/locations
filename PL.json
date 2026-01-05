@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "30",
+    "name": "Greater Poland",
+    "native": "Większa Polska",
+    "latitude": "52.14585060",
+    "longitude": "17.39767200"
+  },
+  {
+    "iso2": "26",
+    "name": "Holy Cross",
+    "native": "Święty krzyż",
+    "latitude": "50.75048940",
+    "longitude": "20.78291220"
+  },
+  {
+    "iso2": "04",
+    "name": "Kuyavia-Pomerania",
+    "native": "Kuyavia-Pomerania",
+    "latitude": "53.16483630",
+    "longitude": "18.48342240"
+  },
+  {
+    "iso2": "12",
+    "name": "Lesser Poland",
+    "native": "Mniejsza Polska",
+    "latitude": "49.79095200",
+    "longitude": "20.37935210"
+  },
+  {
+    "iso2": "02",
+    "name": "Lower Silesia",
+    "native": "Dolna Śląska",
+    "latitude": "50.92060280",
+    "longitude": "16.49463510"
+  },
+  {
+    "iso2": "06",
+    "name": "Lublin",
+    "native": "Lublin",
+    "latitude": "51.25055900",
+    "longitude": "22.57010220"
+  },
+  {
+    "iso2": "08",
+    "name": "Lubusz",
+    "native": "Lubus",
+    "latitude": "52.10017540",
+    "longitude": "15.36050750"
+  },
+  {
+    "iso2": "10",
+    "name": "Łódź",
+    "native": "Łódź",
+    "latitude": "51.76873230",
+    "longitude": "19.45699110"
+  },
+  {
+    "iso2": "14",
+    "name": "Mazovia",
+    "native": "Mazovia",
+    "latitude": "52.54619340",
+    "longitude": "21.20734040"
+  },
+  {
+    "iso2": "20",
+    "name": "Podlaskie",
+    "native": "Podlaskie",
+    "latitude": "53.26684550",
+    "longitude": "22.85257870"
+  },
+  {
+    "iso2": "22",
+    "name": "Pomerania",
+    "native": "Pomerania",
+    "latitude": "54.24556000",
+    "longitude": "18.10990000"
+  },
+  {
+    "iso2": "24",
+    "name": "Silesia",
+    "native": "Śląska",
+    "latitude": "50.56874220",
+    "longitude": "19.23439950"
+  },
+  {
+    "iso2": "18",
+    "name": "Subcarpathia",
+    "native": "Sub -Carpathia",
+    "latitude": "49.31134020",
+    "longitude": "22.43259070"
+  },
+  {
+    "iso2": "16",
+    "name": "Upper Silesia",
+    "native": "Upper Silesia",
+    "latitude": "50.24665260",
+    "longitude": "18.64536960"
+  },
+  {
+    "iso2": "28",
+    "name": "Warmia-Masuria",
+    "native": "Warmia-Masuria",
+    "latitude": "53.93118920",
+    "longitude": "21.12608080"
+  },
+  {
+    "iso2": "32",
+    "name": "West Pomerania",
+    "native": "West Pomerania",
+    "latitude": "53.54507930",
+    "longitude": "15.56615860"
+  }
+]

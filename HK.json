@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "HCW",
+    "name": "Central and Western",
+    "native": "Central and Western",
+    "latitude": "22.28666000",
+    "longitude": "114.15497000"
+  },
+  {
+    "iso2": "HEA",
+    "name": "Eastern",
+    "native": "Eastern",
+    "latitude": "22.28411000",
+    "longitude": "114.22414000"
+  },
+  {
+    "iso2": "NIS",
+    "name": "Islands",
+    "native": "Islands",
+    "latitude": "22.26114000",
+    "longitude": "113.94608000"
+  },
+  {
+    "iso2": "KKC",
+    "name": "Kowloon City",
+    "native": "Kowloon City",
+    "latitude": "22.32820000",
+    "longitude": "114.19155000"
+  },
+  {
+    "iso2": "NKT",
+    "name": "Kwai Tsing",
+    "native": "Kwai Tsing",
+    "latitude": "22.36343030",
+    "longitude": "114.12298250"
+  },
+  {
+    "iso2": "KKT",
+    "name": "Kwun Tong",
+    "native": "Kwun Tong",
+    "latitude": "22.31326000",
+    "longitude": "114.22581000"
+  },
+  {
+    "iso2": "NNO",
+    "name": "North",
+    "native": "North",
+    "latitude": "22.49471000",
+    "longitude": "114.13812000"
+  },
+  {
+    "iso2": "NSK",
+    "name": "Sai Kung",
+    "native": "Sai Kung",
+    "latitude": "21.67305190",
+    "longitude": "108.39543130"
+  },
+  {
+    "iso2": "NST",
+    "name": "Sha Tin",
+    "native": "Sha Tin",
+    "latitude": "22.38715000",
+    "longitude": "114.19534000"
+  },
+  {
+    "iso2": "KSS",
+    "name": "Sham Shui Po",
+    "native": "Sham Shui Po",
+    "latitude": "22.23573830",
+    "longitude": "114.16981620"
+  },
+  {
+    "iso2": "HSO",
+    "name": "Southern",
+    "native": "Southern",
+    "latitude": "22.24725000",
+    "longitude": "114.15884000"
+  },
+  {
+    "iso2": "NTP",
+    "name": "Tai Po",
+    "native": "Tai Po",
+    "latitude": "22.45085000",
+    "longitude": "114.16422000"
+  },
+  {
+    "iso2": "NTW",
+    "name": "Tsuen Wan",
+    "native": "Tsuen Wan",
+    "latitude": "22.36281000",
+    "longitude": "114.12907000"
+  },
+  {
+    "iso2": "NTM",
+    "name": "Tuen Mun",
+    "native": "Tuen Mun",
+    "latitude": "22.39163000",
+    "longitude": "113.97708850"
+  },
+  {
+    "iso2": "HWC",
+    "name": "Wan Chai",
+    "native": "Wan Chai",
+    "latitude": "22.26449900",
+    "longitude": "114.18982160"
+  },
+  {
+    "iso2": "KWT",
+    "name": "Wong Tai Sin",
+    "native": "Wong Tai Sin",
+    "latitude": "22.33353000",
+    "longitude": "114.19686000"
+  },
+  {
+    "iso2": "KYT",
+    "name": "Yau Tsim Mong",
+    "native": "Yau Tsim Mong",
+    "latitude": "22.32138000",
+    "longitude": "114.17260000"
+  },
+  {
+    "iso2": "NYL",
+    "name": "Yuen Long",
+    "native": "Yuen Long",
+    "latitude": "22.44870510",
+    "longitude": "114.09587040"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "iso2": "VAN",
+    "name": "Antwerp",
+    "native": "Antwerpen",
+    "latitude": "51.21944750",
+    "longitude": "4.40246430"
+  },
+  {
+    "iso2": "BRU",
+    "name": "Brussels-Capital ",
+    "native": "Brussel-kapitaal",
+    "latitude": "50.83879510",
+    "longitude": "4.37530410"
+  },
+  {
+    "iso2": "VOV",
+    "name": "East Flanders",
+    "native": "Oost -Vlaanderen",
+    "latitude": "51.03754230",
+    "longitude": "3.81178300"
+  },
+  {
+    "iso2": "VLG",
+    "name": "Flanders",
+    "native": "Vlaanderen",
+    "latitude": "51.09624620",
+    "longitude": "4.17862910"
+  },
+  {
+    "iso2": "VBR",
+    "name": "Flemish Brabant",
+    "native": "Vlaams Brabant",
+    "latitude": "50.86865160",
+    "longitude": "4.78862380"
+  },
+  {
+    "iso2": "WHT",
+    "name": "Hainaut",
+    "native": "Hainaut",
+    "latitude": "50.36192000",
+    "longitude": "4.12521700"
+  },
+  {
+    "iso2": "WLG",
+    "name": "Liège",
+    "native": "Aan het zeren",
+    "latitude": "50.64509440",
+    "longitude": "5.57361120"
+  },
+  {
+    "iso2": "VLI",
+    "name": "Limburg",
+    "native": "Limburg",
+    "latitude": "50.99779370",
+    "longitude": "5.44535750"
+  },
+  {
+    "iso2": "WLX",
+    "name": "Luxembourg",
+    "native": "Luxemburg",
+    "latitude": "49.96380050",
+    "longitude": "5.43980190"
+  },
+  {
+    "iso2": "WNA",
+    "name": "Namur",
+    "native": "Namur",
+    "latitude": "50.46738830",
+    "longitude": "4.87198540"
+  },
+  {
+    "iso2": "WAL",
+    "name": "Wallonia",
+    "native": "Wallonia",
+    "latitude": "50.15455230",
+    "longitude": "5.39921190"
+  },
+  {
+    "iso2": "WBR",
+    "name": "Walloon Brabant",
+    "native": "Walloon Brabant",
+    "latitude": "50.66631060",
+    "longitude": "4.55000740"
+  },
+  {
+    "iso2": "VWV",
+    "name": "West Flanders",
+    "native": "West Vlaanderen",
+    "latitude": "51.04047470",
+    "longitude": "2.99942130"
+  }
+]

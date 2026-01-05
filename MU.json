@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "AG",
+    "name": "Agalega Islands",
+    "native": "Agly Islands",
+    "latitude": "-10.38485780",
+    "longitude": "56.61235250"
+  },
+  {
+    "iso2": "BL",
+    "name": "Black River",
+    "native": "Black River",
+    "latitude": "-20.32647920",
+    "longitude": "57.41557850"
+  },
+  {
+    "iso2": "FL",
+    "name": "Flacq",
+    "native": "Flacq",
+    "latitude": "-20.22173120",
+    "longitude": "57.72232510"
+  },
+  {
+    "iso2": "GP",
+    "name": "Grand Port",
+    "native": "Grand Port",
+    "latitude": "-20.38972840",
+    "longitude": "57.61607620"
+  },
+  {
+    "iso2": "MO",
+    "name": "Moka",
+    "native": "Moka",
+    "latitude": "-20.25213920",
+    "longitude": "57.58722450"
+  },
+  {
+    "iso2": "PA",
+    "name": "Pamplemousses",
+    "native": "Pamplemousses",
+    "latitude": "-20.11360080",
+    "longitude": "57.57592600"
+  },
+  {
+    "iso2": "PW",
+    "name": "Plaines Wilhems",
+    "native": "Plaines Wilhems",
+    "latitude": "-20.30538960",
+    "longitude": "57.49596190"
+  },
+  {
+    "iso2": "PL",
+    "name": "Port Louis",
+    "native": "Port Louis",
+    "latitude": "-20.16089120",
+    "longitude": "57.50122220"
+  },
+  {
+    "iso2": "RR",
+    "name": "Rivière du Rempart",
+    "native": "Rampart river",
+    "latitude": "-20.06699430",
+    "longitude": "57.65063000"
+  },
+  {
+    "iso2": "RO",
+    "name": "Rodrigues Island",
+    "native": "Rodrigues Island",
+    "latitude": "-19.71951490",
+    "longitude": "63.41759380"
+  },
+  {
+    "iso2": "CC",
+    "name": "Saint Brandon Islands",
+    "native": "Saint Brandon Islands",
+    "latitude": "-16.58333300",
+    "longitude": "59.61666700"
+  },
+  {
+    "iso2": "SA",
+    "name": "Savanne",
+    "native": "Savanne",
+    "latitude": "-20.45838600",
+    "longitude": "57.48932970"
+  }
+]

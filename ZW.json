@@ -1,0 +1,72 @@
+[
+  {
+    "iso2": "BU",
+    "name": "Bulawayo",
+    "native": "Bulawayo",
+    "latitude": "-20.11111480",
+    "longitude": "28.53567810"
+  },
+  {
+    "iso2": "HA",
+    "name": "Harare",
+    "native": "Harare",
+    "latitude": "-17.83177300",
+    "longitude": "31.04568600"
+  },
+  {
+    "iso2": "MA",
+    "name": "Manicaland",
+    "native": "Manicaland",
+    "latitude": "-19.01884220",
+    "longitude": "32.36888900"
+  },
+  {
+    "iso2": "MC",
+    "name": "Mashonaland Central",
+    "native": "Mashonaland Central",
+    "latitude": "-16.74287200",
+    "longitude": "31.29520860"
+  },
+  {
+    "iso2": "ME",
+    "name": "Mashonaland East",
+    "native": "Mashonaland East",
+    "latitude": "-17.79273230",
+    "longitude": "31.76780440"
+  },
+  {
+    "iso2": "MW",
+    "name": "Mashonaland West",
+    "native": "Mashonaland West",
+    "latitude": "-17.48510290",
+    "longitude": "29.78892480"
+  },
+  {
+    "iso2": "MV",
+    "name": "Masvingo",
+    "native": "Masvingo",
+    "latitude": "-20.74539570",
+    "longitude": "31.33413800"
+  },
+  {
+    "iso2": "MN",
+    "name": "Matabeleland North",
+    "native": "Matabeleland North",
+    "latitude": "-18.92837150",
+    "longitude": "27.49922310"
+  },
+  {
+    "iso2": "MS",
+    "name": "Matabeleland South",
+    "native": "Matabeleland South",
+    "latitude": "-20.73648010",
+    "longitude": "28.93964950"
+  },
+  {
+    "iso2": "MI",
+    "name": "Midlands",
+    "native": "Midlands",
+    "latitude": "-19.27850430",
+    "longitude": "29.87908520"
+  }
+]

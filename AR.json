@@ -1,0 +1,170 @@
+[
+  {
+    "iso2": "C",
+    "name": "Autonomous City of Buenos Aires",
+    "native": "Ciudad autónoma de Buenos Aires",
+    "latitude": "-34.61612310",
+    "longitude": "-58.43562120"
+  },
+  {
+    "iso2": "B",
+    "name": "Buenos Aires",
+    "native": "Buenos Aires",
+    "latitude": "-37.14984030",
+    "longitude": "-60.13194560"
+  },
+  {
+    "iso2": "K",
+    "name": "Catamarca",
+    "native": "Catamarca",
+    "latitude": "-28.47158770",
+    "longitude": "-65.78772090"
+  },
+  {
+    "iso2": "H",
+    "name": "Chaco",
+    "native": "Chaco",
+    "latitude": "-26.38296470",
+    "longitude": "-60.88160920"
+  },
+  {
+    "iso2": "U",
+    "name": "Chubut",
+    "native": "Chubut",
+    "latitude": "-43.71283560",
+    "longitude": "-68.74618170"
+  },
+  {
+    "iso2": "X",
+    "name": "Córdoba",
+    "native": "Córdoba",
+    "latitude": "-31.41668670",
+    "longitude": "-64.18341930"
+  },
+  {
+    "iso2": "W",
+    "name": "Corrientes",
+    "native": "Corrientes",
+    "latitude": "-27.48186840",
+    "longitude": "-58.79558720"
+  },
+  {
+    "iso2": "E",
+    "name": "Entre Ríos",
+    "native": "Entre Ríos",
+    "latitude": "-31.62528420",
+    "longitude": "-59.35395780"
+  },
+  {
+    "iso2": "P",
+    "name": "Formosa",
+    "native": "Formosa",
+    "latitude": "-26.18529830",
+    "longitude": "-58.17449760"
+  },
+  {
+    "iso2": "Y",
+    "name": "Jujuy",
+    "native": "Jujuy",
+    "latitude": "-23.31614580",
+    "longitude": "-65.75952880"
+  },
+  {
+    "iso2": "L",
+    "name": "La Pampa",
+    "native": "La Pampa",
+    "latitude": "-37.23146430",
+    "longitude": "-65.39729480"
+  },
+  {
+    "iso2": "F",
+    "name": "La Rioja",
+    "native": "La Rioja",
+    "latitude": "-29.41937930",
+    "longitude": "-66.85599320"
+  },
+  {
+    "iso2": "M",
+    "name": "Mendoza",
+    "native": "Mendoza",
+    "latitude": "-32.88945870",
+    "longitude": "-68.84583860"
+  },
+  {
+    "iso2": "N",
+    "name": "Misiones",
+    "native": "Misiones",
+    "latitude": "-26.73722400",
+    "longitude": "-54.43152570"
+  },
+  {
+    "iso2": "Q",
+    "name": "Neuquén",
+    "native": "Neuquén",
+    "latitude": "-38.95196790",
+    "longitude": "-68.05917410"
+  },
+  {
+    "iso2": "R",
+    "name": "Río Negro",
+    "native": "Río Negro",
+    "latitude": "-39.72963210",
+    "longitude": "-65.34181890"
+  },
+  {
+    "iso2": "A",
+    "name": "Salta",
+    "native": "Salta",
+    "latitude": "-24.78929460",
+    "longitude": "-65.41031940"
+  },
+  {
+    "iso2": "J",
+    "name": "San Juan",
+    "native": "San Juan",
+    "latitude": "-31.53709090",
+    "longitude": "-68.52518020"
+  },
+  {
+    "iso2": "D",
+    "name": "San Luis",
+    "native": "San Luis",
+    "latitude": "-33.29620420",
+    "longitude": "-66.32949480"
+  },
+  {
+    "iso2": "Z",
+    "name": "Santa Cruz",
+    "native": "Santa Cruz",
+    "latitude": "-48.56933270",
+    "longitude": "-70.16067670"
+  },
+  {
+    "iso2": "S",
+    "name": "Santa Fe",
+    "native": "Santa Fe",
+    "latitude": "-31.61869510",
+    "longitude": "-60.70195610"
+  },
+  {
+    "iso2": "G",
+    "name": "Santiago del Estero",
+    "native": "Santiago del Estero",
+    "latitude": "-27.78335740",
+    "longitude": "-64.26416700"
+  },
+  {
+    "iso2": "V",
+    "name": "Tierra del Fuego",
+    "native": "Tierra del Fuego",
+    "latitude": "-54.40710640",
+    "longitude": "-67.89748950"
+  },
+  {
+    "iso2": "T",
+    "name": "Tucumán",
+    "native": "Tucumán",
+    "latitude": "-26.83037030",
+    "longitude": "-65.20381330"
+  }
+]

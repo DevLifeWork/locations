@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "B",
+    "name": "Banjul",
+    "native": "Banjul",
+    "latitude": "13.45487610",
+    "longitude": "-16.57903230"
+  },
+  {
+    "iso2": "M",
+    "name": "Central River",
+    "native": "Central River",
+    "latitude": "13.57507380",
+    "longitude": "-14.77971470"
+  },
+  {
+    "iso2": "L",
+    "name": "Lower River",
+    "native": "Lower River",
+    "latitude": "13.39783040",
+    "longitude": "-15.72633120"
+  },
+  {
+    "iso2": "N",
+    "name": "North Bank",
+    "native": "North Bank",
+    "latitude": "13.47312830",
+    "longitude": "-16.13343590"
+  },
+  {
+    "iso2": "U",
+    "name": "Upper River",
+    "native": "Upper River",
+    "latitude": "13.40499770",
+    "longitude": "-14.14955760"
+  },
+  {
+    "iso2": "W",
+    "name": "West Coast",
+    "native": "West Coast",
+    "latitude": "13.25851300",
+    "longitude": "-16.49990510"
+  }
+]

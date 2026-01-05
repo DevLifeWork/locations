@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "1",
+    "name": "Bocas del Toro",
+    "native": "Bocas del Toro",
+    "latitude": "9.34029640",
+    "longitude": "-82.24181690"
+  },
+  {
+    "iso2": "4",
+    "name": "Chiriquí Province",
+    "native": "Chiriquí Province",
+    "latitude": "9.02873510",
+    "longitude": "-79.62238690"
+  },
+  {
+    "iso2": "2",
+    "name": "Coclé",
+    "native": "Coclé",
+    "latitude": "8.57431370",
+    "longitude": "-80.44490590"
+  },
+  {
+    "iso2": "3",
+    "name": "Colón",
+    "native": "Colon",
+    "latitude": "9.23530850",
+    "longitude": "-80.25325260"
+  },
+  {
+    "iso2": "5",
+    "name": "Darién",
+    "native": "Darién",
+    "latitude": "8.21589910",
+    "longitude": "-78.01725510"
+  },
+  {
+    "iso2": "EM",
+    "name": "Emberá-Wounaan Comarca",
+    "native": "Emberá-Wounaan Comarca",
+    "latitude": "8.42107540",
+    "longitude": "-77.59226900"
+  },
+  {
+    "iso2": "KY",
+    "name": "Guna",
+    "native": "Guna",
+    "latitude": "9.15914090",
+    "longitude": "-78.45530830"
+  },
+  {
+    "iso2": "6",
+    "name": "Herrera",
+    "native": "Herrera",
+    "latitude": "7.85443800",
+    "longitude": "-80.74363130"
+  },
+  {
+    "iso2": "7",
+    "name": "Los Santos",
+    "native": "Los Santos",
+    "latitude": "7.87734710",
+    "longitude": "-80.42906170"
+  },
+  {
+    "iso2": "NT",
+    "name": "Naso Tjër Di",
+    "native": "Naso Tjër Di",
+    "latitude": "9.24440000",
+    "longitude": "-82.73530000"
+  },
+  {
+    "iso2": "NB",
+    "name": "Ngöbe-Buglé Comarca",
+    "native": "Ngöbe-Buglé Comarca",
+    "latitude": "8.79324400",
+    "longitude": "-81.76826940"
+  },
+  {
+    "iso2": "8",
+    "name": "Panamá",
+    "native": "Panamá",
+    "latitude": "8.97144930",
+    "longitude": "-79.53418020"
+  },
+  {
+    "iso2": "10",
+    "name": "Panamá Oeste",
+    "native": "Panamá Oeste",
+    "latitude": "8.73008700",
+    "longitude": "-79.87558170"
+  },
+  {
+    "iso2": "9",
+    "name": "Veraguas",
+    "native": "Veraguas",
+    "latitude": "8.24141310",
+    "longitude": "-81.09034640"
+  }
+]

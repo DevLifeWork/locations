@@ -1,0 +1,212 @@
+[
+  {
+    "iso2": "CW",
+    "name": "Carlow",
+    "native": "Carlow",
+    "latitude": "52.69078870",
+    "longitude": "-6.82514520"
+  },
+  {
+    "iso2": "CN",
+    "name": "Cavan",
+    "native": "Cavan",
+    "latitude": "53.99110420",
+    "longitude": "-7.36031190"
+  },
+  {
+    "iso2": "CE",
+    "name": "Clare",
+    "native": "Clare",
+    "latitude": "53.34549370",
+    "longitude": "-8.98605340"
+  },
+  {
+    "iso2": "C",
+    "name": "Connacht",
+    "native": "Connacht",
+    "latitude": "53.72102780",
+    "longitude": "-8.92525600"
+  },
+  {
+    "iso2": "CO",
+    "name": "Cork",
+    "native": "Cork",
+    "latitude": "51.89851430",
+    "longitude": "-8.47560350"
+  },
+  {
+    "iso2": "DL",
+    "name": "Donegal",
+    "native": "Donegal",
+    "latitude": "54.65489930",
+    "longitude": "-8.10409670"
+  },
+  {
+    "iso2": "D",
+    "name": "Dublin",
+    "native": "Dublin",
+    "latitude": "53.34980530",
+    "longitude": "-6.26030970"
+  },
+  {
+    "iso2": "G",
+    "name": "Galway",
+    "native": "Galway",
+    "latitude": "53.27441220",
+    "longitude": "-9.04906010"
+  },
+  {
+    "iso2": "KY",
+    "name": "Kerry",
+    "native": "Kerry",
+    "latitude": "52.14533450",
+    "longitude": "-9.51740110"
+  },
+  {
+    "iso2": "KE",
+    "name": "Kildare",
+    "native": "Kildare",
+    "latitude": "53.15436450",
+    "longitude": "-6.81844230"
+  },
+  {
+    "iso2": "KK",
+    "name": "Kilkenny",
+    "native": "Kilkenny",
+    "latitude": "52.56870980",
+    "longitude": "-7.18898310"
+  },
+  {
+    "iso2": "LS",
+    "name": "Laois",
+    "native": "Laois",
+    "latitude": "52.99845750",
+    "longitude": "-7.39803380"
+  },
+  {
+    "iso2": "L",
+    "name": "Leinster",
+    "native": "Leinster",
+    "latitude": "53.11846500",
+    "longitude": "-6.99181830"
+  },
+  {
+    "iso2": "LM",
+    "name": "Leitrim",
+    "native": "Leitrim",
+    "latitude": "54.14016220",
+    "longitude": "-8.05247820"
+  },
+  {
+    "iso2": "LK",
+    "name": "Limerick",
+    "native": "Limerick",
+    "latitude": "52.51883160",
+    "longitude": "-8.79583470"
+  },
+  {
+    "iso2": "LD",
+    "name": "Longford",
+    "native": "Longford",
+    "latitude": "53.72749820",
+    "longitude": "-7.79315270"
+  },
+  {
+    "iso2": "LH",
+    "name": "Louth",
+    "native": "Louth",
+    "latitude": "53.90628480",
+    "longitude": "-6.53205020"
+  },
+  {
+    "iso2": "MO",
+    "name": "Mayo",
+    "native": "Mayo",
+    "latitude": "53.90870560",
+    "longitude": "-9.29830490"
+  },
+  {
+    "iso2": "MH",
+    "name": "Meath",
+    "native": "Meath",
+    "latitude": "53.64975140",
+    "longitude": "-6.58842450"
+  },
+  {
+    "iso2": "MN",
+    "name": "Monaghan",
+    "native": "Monaghan",
+    "latitude": "54.24920460",
+    "longitude": "-6.96831320"
+  },
+  {
+    "iso2": "M",
+    "name": "Munster",
+    "native": "Munster",
+    "latitude": "52.30762160",
+    "longitude": "-8.57089730"
+  },
+  {
+    "iso2": "OY",
+    "name": "Offaly",
+    "native": "Offaly",
+    "latitude": "53.13617220",
+    "longitude": "-7.81034080"
+  },
+  {
+    "iso2": "RN",
+    "name": "Roscommon",
+    "native": "Roscommon",
+    "latitude": "53.69826950",
+    "longitude": "-8.21825080"
+  },
+  {
+    "iso2": "SO",
+    "name": "Sligo",
+    "native": "Sligo",
+    "latitude": "54.19298610",
+    "longitude": "-8.73054270"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tipperary",
+    "native": "Tipperary",
+    "latitude": "52.47378940",
+    "longitude": "-8.16185140"
+  },
+  {
+    "iso2": "U",
+    "name": "Ulster",
+    "native": "Ulster",
+    "latitude": "54.09346590",
+    "longitude": "-7.19897940"
+  },
+  {
+    "iso2": "WD",
+    "name": "Waterford",
+    "native": "Waterford",
+    "latitude": "52.15091310",
+    "longitude": "-7.65779820"
+  },
+  {
+    "iso2": "WH",
+    "name": "Westmeath",
+    "native": "Westmeath",
+    "latitude": "53.55779020",
+    "longitude": "-7.34785580"
+  },
+  {
+    "iso2": "WX",
+    "name": "Wexford",
+    "native": "Wexford",
+    "latitude": "52.46018740",
+    "longitude": "-6.60651550"
+  },
+  {
+    "iso2": "WW",
+    "name": "Wicklow",
+    "native": "Wicklow",
+    "latitude": "52.95820990",
+    "longitude": "-6.38142080"
+  }
+]

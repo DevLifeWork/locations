@@ -1,0 +1,191 @@
+[
+  {
+    "iso2": "43",
+    "name": "Autonomous Republic of Crimea",
+    "native": "Автономна Республіка Криму",
+    "latitude": "45.68569520",
+    "longitude": "33.93294110"
+  },
+  {
+    "iso2": "71",
+    "name": "Cherkaska",
+    "native": "Черкаска",
+    "latitude": "48.92509700",
+    "longitude": "37.37598320"
+  },
+  {
+    "iso2": "74",
+    "name": "Chernihivska",
+    "native": "Chernihivska",
+    "latitude": "50.45989030",
+    "longitude": "30.63031190"
+  },
+  {
+    "iso2": "77",
+    "name": "Chernivetska",
+    "native": "Chernivetska",
+    "latitude": "49.83728730",
+    "longitude": "24.00078660"
+  },
+  {
+    "iso2": "12",
+    "name": "Dnipropetrovska",
+    "native": "Дніпропетровська",
+    "latitude": "48.66258900",
+    "longitude": "34.95017150"
+  },
+  {
+    "iso2": "14",
+    "name": "Donetska",
+    "native": "Donetska",
+    "latitude": "50.42561380",
+    "longitude": "30.45640970"
+  },
+  {
+    "iso2": "26",
+    "name": "Ivano-Frankivska",
+    "native": "Ivano-Frankivska",
+    "latitude": "48.86722170",
+    "longitude": "24.70490000"
+  },
+  {
+    "iso2": "63",
+    "name": "Kharkivska",
+    "native": "Kharkivska",
+    "latitude": "49.82995820",
+    "longitude": "36.37889570"
+  },
+  {
+    "iso2": "65",
+    "name": "Khersonska",
+    "native": "Херсонська",
+    "latitude": "46.63541700",
+    "longitude": "32.61686700"
+  },
+  {
+    "iso2": "68",
+    "name": "Khmelnytska",
+    "native": "Кхмельняцька",
+    "latitude": "50.46331920",
+    "longitude": "30.38310660"
+  },
+  {
+    "iso2": "35",
+    "name": "Kirovohradska",
+    "native": "Kirovohradska",
+    "latitude": "48.19167740",
+    "longitude": "31.69029530"
+  },
+  {
+    "iso2": "30",
+    "name": "Kyiv",
+    "native": "Києв",
+    "latitude": "50.45010000",
+    "longitude": "30.52340000"
+  },
+  {
+    "iso2": "32",
+    "name": "Kyivska",
+    "native": "Київська",
+    "latitude": "50.17859500",
+    "longitude": "30.49248840"
+  },
+  {
+    "iso2": "09",
+    "name": "Luhanska",
+    "native": "Luhanska",
+    "latitude": "48.57404100",
+    "longitude": "39.30781500"
+  },
+  {
+    "iso2": "46",
+    "name": "Lvivska",
+    "native": "Lvivska",
+    "latitude": "49.65122340",
+    "longitude": "23.82669480"
+  },
+  {
+    "iso2": "48",
+    "name": "Mykolaivska",
+    "native": "Mykolaivska",
+    "latitude": "47.05606180",
+    "longitude": "31.95666140"
+  },
+  {
+    "iso2": "51",
+    "name": "Odeska",
+    "native": "Odeska",
+    "latitude": "46.11472260",
+    "longitude": "29.95671930"
+  },
+  {
+    "iso2": "53",
+    "name": "Poltavska",
+    "native": "Poltavska",
+    "latitude": "49.86078090",
+    "longitude": "33.74987870"
+  },
+  {
+    "iso2": "56",
+    "name": "Rivnenska",
+    "native": "Рівненська",
+    "latitude": "50.59736670",
+    "longitude": "26.26467460"
+  },
+  {
+    "iso2": "40",
+    "name": "Sevastopol",
+    "native": "Севастополь",
+    "latitude": "44.60544340",
+    "longitude": "33.52208420"
+  },
+  {
+    "iso2": "59",
+    "name": "Sumska",
+    "native": "Підозра",
+    "latitude": "50.76965180",
+    "longitude": "34.32893050"
+  },
+  {
+    "iso2": "61",
+    "name": "Ternopilska",
+    "native": "Ternopilska",
+    "latitude": "49.64092890",
+    "longitude": "25.49427240"
+  },
+  {
+    "iso2": "05",
+    "name": "Vinnytska",
+    "native": "Вінникка",
+    "latitude": "50.41958930",
+    "longitude": "30.44809460"
+  },
+  {
+    "iso2": "07",
+    "name": "Volynska",
+    "native": "Волонська",
+    "latitude": "51.54511670",
+    "longitude": "24.66278930"
+  },
+  {
+    "iso2": "21",
+    "name": "Zakarpatska",
+    "native": "Закарпака",
+    "latitude": "48.29536640",
+    "longitude": "23.44660920"
+  },
+  {
+    "iso2": "23",
+    "name": "Zaporizka",
+    "native": "Zaporizka",
+    "latitude": "47.85355860",
+    "longitude": "35.16998770"
+  },
+  {
+    "iso2": "18",
+    "name": "Zhytomyrska",
+    "native": "Чжітоміка",
+    "latitude": "50.45611520",
+    "longitude": "30.36588290"
+  }
+]

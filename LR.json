@@ -1,0 +1,107 @@
+[
+  {
+    "iso2": "BM",
+    "name": "Bomi",
+    "native": "Bomi",
+    "latitude": "6.71778560",
+    "longitude": "-10.78817660"
+  },
+  {
+    "iso2": "BG",
+    "name": "Bong",
+    "native": "Bong",
+    "latitude": "6.96221950",
+    "longitude": "-9.71344590"
+  },
+  {
+    "iso2": "GP",
+    "name": "Gbarpolu",
+    "native": "Gbarpolu",
+    "latitude": "7.26815640",
+    "longitude": "-10.38147710"
+  },
+  {
+    "iso2": "GB",
+    "name": "Grand Bassa",
+    "native": "Grand Bassa",
+    "latitude": "6.16406210",
+    "longitude": "-9.89566900"
+  },
+  {
+    "iso2": "CM",
+    "name": "Grand Cape Mount",
+    "native": "Grand Cape Mount",
+    "latitude": "7.04962060",
+    "longitude": "-11.12984300"
+  },
+  {
+    "iso2": "GG",
+    "name": "Grand Gedeh",
+    "native": "Grand Gedeh",
+    "latitude": "5.81615330",
+    "longitude": "-8.09955370"
+  },
+  {
+    "iso2": "GK",
+    "name": "Grand Kru",
+    "native": "Grand crew",
+    "latitude": "4.84932000",
+    "longitude": "-8.33088450"
+  },
+  {
+    "iso2": "LO",
+    "name": "Lofa",
+    "native": "Applaud",
+    "latitude": "7.88240460",
+    "longitude": "-9.97602970"
+  },
+  {
+    "iso2": "MG",
+    "name": "Margibi",
+    "native": "Margibi",
+    "latitude": "6.60536760",
+    "longitude": "-10.17584290"
+  },
+  {
+    "iso2": "MY",
+    "name": "Maryland",
+    "native": "Maryland",
+    "latitude": "4.63553760",
+    "longitude": "-7.72816690"
+  },
+  {
+    "iso2": "MO",
+    "name": "Montserrado",
+    "native": "Montserrado",
+    "latitude": "6.40955370",
+    "longitude": "-10.60594030"
+  },
+  {
+    "iso2": "NI",
+    "name": "Nimba",
+    "native": "If",
+    "latitude": "6.80888130",
+    "longitude": "-8.74614480"
+  },
+  {
+    "iso2": "RI",
+    "name": "River Cess",
+    "native": "River Cess",
+    "latitude": "5.90873310",
+    "longitude": "-9.39382670"
+  },
+  {
+    "iso2": "RG",
+    "name": "River Gee",
+    "native": "River Gee",
+    "latitude": "5.26539030",
+    "longitude": "-7.88562030"
+  },
+  {
+    "iso2": "SI",
+    "name": "Sinoe",
+    "native": "SINOIE",
+    "latitude": "5.32326930",
+    "longitude": "-8.84359550"
+  }
+]

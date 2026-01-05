@@ -1,0 +1,240 @@
+[
+  {
+    "iso2": "AH",
+    "name": "Anhui",
+    "native": "Anhui",
+    "latitude": "32.00000000",
+    "longitude": "117.00000000"
+  },
+  {
+    "iso2": "BJ",
+    "name": "Beijing",
+    "native": "Beijing",
+    "latitude": "39.90571360",
+    "longitude": "116.39129720"
+  },
+  {
+    "iso2": "CQ",
+    "name": "Chongqing",
+    "native": "Chongqing",
+    "latitude": "30.05518000",
+    "longitude": "107.87487120"
+  },
+  {
+    "iso2": "FJ",
+    "name": "Fujian",
+    "native": "Fujian",
+    "latitude": "26.19321800",
+    "longitude": "118.22087210"
+  },
+  {
+    "iso2": "GS",
+    "name": "Gansu",
+    "native": "Gansu",
+    "latitude": "38.00000010",
+    "longitude": "101.99999990"
+  },
+  {
+    "iso2": "GD",
+    "name": "Guangdong",
+    "native": "Guangdong",
+    "latitude": "23.13576940",
+    "longitude": "113.19826880"
+  },
+  {
+    "iso2": "GX",
+    "name": "Guangxi",
+    "native": "Guangxi Zhuang",
+    "latitude": "24.00000000",
+    "longitude": "109.00000000"
+  },
+  {
+    "iso2": "GZ",
+    "name": "Guizhou",
+    "native": "Guizhou",
+    "latitude": "27.00000000",
+    "longitude": "107.00000000"
+  },
+  {
+    "iso2": "HI",
+    "name": "Hainan",
+    "native": "Hainan",
+    "latitude": "19.20000010",
+    "longitude": "109.59999990"
+  },
+  {
+    "iso2": "HE",
+    "name": "Hebei",
+    "native": "Hebei",
+    "latitude": "39.00000010",
+    "longitude": "116.00000000"
+  },
+  {
+    "iso2": "HL",
+    "name": "Heilongjiang",
+    "native": "Heilongjiang",
+    "latitude": "48.00000470",
+    "longitude": "127.99999200"
+  },
+  {
+    "iso2": "HA",
+    "name": "Henan",
+    "native": "Henan",
+    "latitude": "34.00000010",
+    "longitude": "113.99999990"
+  },
+  {
+    "iso2": "HK",
+    "name": "Hong Kong SAR",
+    "native": "Hong Kong SAR",
+    "latitude": "22.35062700",
+    "longitude": "114.18491610"
+  },
+  {
+    "iso2": "HB",
+    "name": "Hubei",
+    "native": "Hubei",
+    "latitude": "31.00000000",
+    "longitude": "112.00000000"
+  },
+  {
+    "iso2": "HN",
+    "name": "Hunan",
+    "native": "Hunan",
+    "latitude": "27.66620870",
+    "longitude": "111.74870630"
+  },
+  {
+    "iso2": "NM",
+    "name": "Inner Mongolia",
+    "native": "Inner Mongolia",
+    "latitude": "43.24432420",
+    "longitude": "114.32516640"
+  },
+  {
+    "iso2": "JS",
+    "name": "Jiangsu",
+    "native": "Jiangsu",
+    "latitude": "33.00000010",
+    "longitude": "119.99999990"
+  },
+  {
+    "iso2": "JX",
+    "name": "Jiangxi",
+    "native": "Jiangxi",
+    "latitude": "28.00000000",
+    "longitude": "116.00000000"
+  },
+  {
+    "iso2": "JL",
+    "name": "Jilin",
+    "native": "Jilin",
+    "latitude": "43.83788300",
+    "longitude": "126.54957200"
+  },
+  {
+    "iso2": "LN",
+    "name": "Liaoning",
+    "native": "Liaoning",
+    "latitude": "41.23741060",
+    "longitude": "122.99554690"
+  },
+  {
+    "iso2": "MO",
+    "name": "Macau SAR",
+    "native": "Macau SAR",
+    "latitude": "22.31452850",
+    "longitude": "113.94724460"
+  },
+  {
+    "iso2": "NX",
+    "name": "Ningxia",
+    "native": "Ningxia Huizu",
+    "latitude": "37.00000010",
+    "longitude": "105.99999990"
+  },
+  {
+    "iso2": "QH",
+    "name": "Qinghai",
+    "native": "Qinghai",
+    "latitude": "36.00000000",
+    "longitude": "96.00000000"
+  },
+  {
+    "iso2": "SN",
+    "name": "Shaanxi",
+    "native": "Shaanxi",
+    "latitude": "35.58959590",
+    "longitude": "109.30131070"
+  },
+  {
+    "iso2": "SD",
+    "name": "Shandong",
+    "native": "Shandong",
+    "latitude": "36.39898700",
+    "longitude": "118.50556910"
+  },
+  {
+    "iso2": "SH",
+    "name": "Shanghai",
+    "native": "Shanghai",
+    "latitude": "31.23041600",
+    "longitude": "121.47370100"
+  },
+  {
+    "iso2": "SX",
+    "name": "Shanxi",
+    "native": "Shanxi",
+    "latitude": "37.00000000",
+    "longitude": "112.00000000"
+  },
+  {
+    "iso2": "SC",
+    "name": "Sichuan",
+    "native": "Sichuan",
+    "latitude": "30.50000010",
+    "longitude": "102.49999990"
+  },
+  {
+    "iso2": "TW",
+    "name": "Taiwan",
+    "native": "Taiwan",
+    "latitude": "23.97393740",
+    "longitude": "120.98201790"
+  },
+  {
+    "iso2": "TJ",
+    "name": "Tianjin",
+    "native": "Tianjin",
+    "latitude": "39.08448970",
+    "longitude": "117.19567240"
+  },
+  {
+    "iso2": "XZ",
+    "name": "Tibet",
+    "native": "Xizang",
+    "latitude": "29.85564430",
+    "longitude": "90.87498070"
+  },
+  {
+    "iso2": "XJ",
+    "name": "Xinjiang",
+    "native": "Xinjiang",
+    "latitude": "42.48049530",
+    "longitude": "85.46334640"
+  },
+  {
+    "iso2": "YN",
+    "name": "Yunnan",
+    "native": "Yunnan",
+    "latitude": "25.00000000",
+    "longitude": "102.00000000"
+  },
+  {
+    "iso2": "ZJ",
+    "name": "Zhejiang",
+    "native": "Zhejiang",
+    "latitude": "29.00000010",
+    "longitude": "119.99999990"
+  }
+]

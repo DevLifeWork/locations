@@ -1,0 +1,65 @@
+[
+  {
+    "iso2": "EC",
+    "name": "Eastern Cape",
+    "native": "Eastern Cape",
+    "latitude": "-32.21718310",
+    "longitude": "26.63864010"
+  },
+  {
+    "iso2": "FS",
+    "name": "Free State",
+    "native": "Free State",
+    "latitude": "-28.78536180",
+    "longitude": "26.49789330"
+  },
+  {
+    "iso2": "GP",
+    "name": "Gauteng",
+    "native": "Gauteng",
+    "latitude": "-25.93634390",
+    "longitude": "28.08131050"
+  },
+  {
+    "iso2": "KZN",
+    "name": "KwaZulu-Natal",
+    "native": "KwaZulu-Natal",
+    "latitude": "-28.50383300",
+    "longitude": "30.88750090"
+  },
+  {
+    "iso2": "LP",
+    "name": "Limpopo",
+    "native": "Limpopo",
+    "latitude": "-23.47352880",
+    "longitude": "29.39591990"
+  },
+  {
+    "iso2": "MP",
+    "name": "Mpumalanga",
+    "native": "East",
+    "latitude": "-26.27684900",
+    "longitude": "30.15001530"
+  },
+  {
+    "iso2": "NW",
+    "name": "North West",
+    "native": "North West",
+    "latitude": "-26.13478190",
+    "longitude": "25.65467290"
+  },
+  {
+    "iso2": "NC",
+    "name": "Northern Cape",
+    "native": "Northern Cape",
+    "latitude": "-29.57340200",
+    "longitude": "21.20513610"
+  },
+  {
+    "iso2": "WC",
+    "name": "Western Cape",
+    "native": "Western Cape",
+    "latitude": "-33.54697700",
+    "longitude": "20.72753000"
+  }
+]

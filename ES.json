@@ -1,0 +1,485 @@
+[
+  {
+    "iso2": "C",
+    "name": "A Coruña",
+    "native": "A Coruña",
+    "latitude": "43.37097030",
+    "longitude": "-8.39594250"
+  },
+  {
+    "iso2": "AB",
+    "name": "Albacete",
+    "native": "Albacete",
+    "latitude": "38.99509210",
+    "longitude": "-1.85591540"
+  },
+  {
+    "iso2": "A",
+    "name": "Alicante",
+    "native": "Alicante",
+    "latitude": "38.34363650",
+    "longitude": "-0.48817080"
+  },
+  {
+    "iso2": "AL",
+    "name": "Almeria",
+    "native": "Almeria",
+    "latitude": "36.84141970",
+    "longitude": "-2.46281350"
+  },
+  {
+    "iso2": "AN",
+    "name": "Andalusia",
+    "native": "Andalucía",
+    "latitude": "37.33999640",
+    "longitude": "-4.58116140"
+  },
+  {
+    "iso2": "VI",
+    "name": "Araba",
+    "native": "Auto",
+    "latitude": "42.84407220",
+    "longitude": "-2.68208290"
+  },
+  {
+    "iso2": "AR",
+    "name": "Aragon",
+    "native": "Aragón",
+    "latitude": "41.37872910",
+    "longitude": "-0.76393730"
+  },
+  {
+    "iso2": "O",
+    "name": "Asturias",
+    "native": "Asturias",
+    "latitude": "43.31338680",
+    "longitude": "-5.94192000"
+  },
+  {
+    "iso2": "AS",
+    "name": "Asturias, Principality of",
+    "native": "Principado de Asturias",
+    "latitude": "43.36138889",
+    "longitude": "-5.84777778"
+  },
+  {
+    "iso2": "AV",
+    "name": "Ávila",
+    "native": "Ávila",
+    "latitude": "40.62327680",
+    "longitude": "-4.83542020"
+  },
+  {
+    "iso2": "BA",
+    "name": "Badajoz",
+    "native": "Badajoz",
+    "latitude": "38.87818700",
+    "longitude": "-6.97011150"
+  },
+  {
+    "iso2": "IB",
+    "name": "Balearic Islands",
+    "native": "Islas Baleares",
+    "latitude": "39.61343200",
+    "longitude": "2.88291850"
+  },
+  {
+    "iso2": "B",
+    "name": "Barcelona",
+    "native": "Barcelona",
+    "latitude": "41.38258020",
+    "longitude": "2.17707300"
+  },
+  {
+    "iso2": "PV",
+    "name": "Basque Country",
+    "native": "País vasco",
+    "latitude": "42.99118160",
+    "longitude": "-2.55430230"
+  },
+  {
+    "iso2": "BI",
+    "name": "Bizkaia",
+    "native": "Bizkaia",
+    "latitude": "43.23848200",
+    "longitude": "-2.85163160"
+  },
+  {
+    "iso2": "BU",
+    "name": "Burgos",
+    "native": "Burgos",
+    "latitude": "42.32471420",
+    "longitude": "-3.67653890"
+  },
+  {
+    "iso2": "CC",
+    "name": "Caceres",
+    "native": "Cáceres",
+    "latitude": "39.47451750",
+    "longitude": "-6.37167610"
+  },
+  {
+    "iso2": "CA",
+    "name": "Cádiz",
+    "native": "Cádiz",
+    "latitude": "36.52974380",
+    "longitude": "-6.29289760"
+  },
+  {
+    "iso2": "CN",
+    "name": "Canary Islands",
+    "native": "Canarias",
+    "latitude": "28.29357850",
+    "longitude": "-16.62144710"
+  },
+  {
+    "iso2": "S",
+    "name": "Cantabria",
+    "native": "Furtivo",
+    "latitude": "43.15956640",
+    "longitude": "-4.08783820"
+  },
+  {
+    "iso2": "CB",
+    "name": "Cantabria",
+    "native": "Cantabria",
+    "latitude": "43.33333333",
+    "longitude": "-4.00000000"
+  },
+  {
+    "iso2": "CS",
+    "name": "Castellón",
+    "native": "Castellón",
+    "latitude": "40.25185680",
+    "longitude": "-0.06150520"
+  },
+  {
+    "iso2": "CL",
+    "name": "Castile and Leon",
+    "native": "Castile and Leon",
+    "latitude": "41.55005000",
+    "longitude": "-5.13874010"
+  },
+  {
+    "iso2": "CM",
+    "name": "Castilla-La Mancha",
+    "native": "Castilla-La Mancha",
+    "latitude": "39.41779020",
+    "longitude": "-2.62323320"
+  },
+  {
+    "iso2": "CT",
+    "name": "Catalonia",
+    "native": "Cataluña",
+    "latitude": "41.85230940",
+    "longitude": "1.57450430"
+  },
+  {
+    "iso2": "CE",
+    "name": "Ceuta",
+    "native": "Ceuta",
+    "latitude": "35.88836100",
+    "longitude": "-5.30413800"
+  },
+  {
+    "iso2": "CR",
+    "name": "Ciudad Real",
+    "native": "Ciudad Real",
+    "latitude": "38.98542010",
+    "longitude": "-3.92851380"
+  },
+  {
+    "iso2": "MD",
+    "name": "Community of Madrid",
+    "native": "Comunidad de Madrid",
+    "latitude": "40.52483190",
+    "longitude": "-3.77156280"
+  },
+  {
+    "iso2": "CO",
+    "name": "Córdoba",
+    "native": "Córdoba",
+    "latitude": "37.95671160",
+    "longitude": "-4.84772410"
+  },
+  {
+    "iso2": "CU",
+    "name": "Cuenca",
+    "native": "Cuenca",
+    "latitude": "40.06610310",
+    "longitude": "-2.13135280"
+  },
+  {
+    "iso2": "EX",
+    "name": "Estremadura",
+    "native": "Extremo",
+    "latitude": "39.17484260",
+    "longitude": "-6.15298910"
+  },
+  {
+    "iso2": "GA",
+    "name": "Galicia",
+    "native": "Galicia",
+    "latitude": "42.61946000",
+    "longitude": "-7.86311200"
+  },
+  {
+    "iso2": "SS",
+    "name": "Gipuzkoa",
+    "native": "Gipuzkoa",
+    "latitude": "43.14452780",
+    "longitude": "-2.20379550"
+  },
+  {
+    "iso2": "GI",
+    "name": "Girona",
+    "native": "Girona",
+    "latitude": "41.97930060",
+    "longitude": "2.81994390"
+  },
+  {
+    "iso2": "GR",
+    "name": "Granada",
+    "native": "Granada",
+    "latitude": "37.17349950",
+    "longitude": "-3.59953370"
+  },
+  {
+    "iso2": "GU",
+    "name": "Guadalajara",
+    "native": "Guadalajara",
+    "latitude": "40.63269790",
+    "longitude": "-3.16460670"
+  },
+  {
+    "iso2": "H",
+    "name": "Huelva",
+    "native": "Huelva",
+    "latitude": "37.25758740",
+    "longitude": "-6.94849450"
+  },
+  {
+    "iso2": "HU",
+    "name": "Huesca",
+    "native": "Huesca",
+    "latitude": "42.13637860",
+    "longitude": "-0.43658370"
+  },
+  {
+    "iso2": "PM",
+    "name": "Islas Baleares",
+    "native": "Islas Baleares",
+    "latitude": "39.61343200",
+    "longitude": "2.88291850"
+  },
+  {
+    "iso2": "J",
+    "name": "Jaén",
+    "native": "Jaén",
+    "latitude": "37.77288580",
+    "longitude": "-3.78832890"
+  },
+  {
+    "iso2": "RI",
+    "name": "La Rioja",
+    "native": "La Rioja",
+    "latitude": "42.25000000",
+    "longitude": "-2.50000000"
+  },
+  {
+    "iso2": "LO",
+    "name": "La Rioja",
+    "native": "La Rioja",
+    "latitude": "42.28146420",
+    "longitude": "-2.48280500"
+  },
+  {
+    "iso2": "GC",
+    "name": "Las Palmas",
+    "native": "Las Palmas",
+    "latitude": "27.95800040",
+    "longitude": "-15.60623050"
+  },
+  {
+    "iso2": "LE",
+    "name": "León",
+    "native": "León",
+    "latitude": "42.59870410",
+    "longitude": "-5.56708390"
+  },
+  {
+    "iso2": "L",
+    "name": "Lleida",
+    "native": "Lleida",
+    "latitude": "41.61476050",
+    "longitude": "0.62678420"
+  },
+  {
+    "iso2": "LU",
+    "name": "Lugo",
+    "native": "Lugo",
+    "latitude": "43.01184370",
+    "longitude": "-7.55657490"
+  },
+  {
+    "iso2": "M",
+    "name": "Madrid",
+    "native": "Madrid",
+    "latitude": "40.41675150",
+    "longitude": "-3.70383220"
+  },
+  {
+    "iso2": "MA",
+    "name": "Málaga",
+    "native": "Málaga",
+    "latitude": "36.72130280",
+    "longitude": "-4.42163660"
+  },
+  {
+    "iso2": "ML",
+    "name": "Melilla",
+    "native": "Melilla",
+    "latitude": "35.29370000",
+    "longitude": "-2.93830000"
+  },
+  {
+    "iso2": "MU",
+    "name": "Murcia",
+    "native": "Murcia",
+    "latitude": "37.99237950",
+    "longitude": "-1.13054310"
+  },
+  {
+    "iso2": "NA",
+    "name": "Navarra",
+    "native": "Navarra",
+    "latitude": "42.61254880",
+    "longitude": "-1.83078770"
+  },
+  {
+    "iso2": "NC",
+    "name": "Navarre",
+    "native": "Navarra",
+    "latitude": "42.61254880",
+    "longitude": "-1.83078770"
+  },
+  {
+    "iso2": "OR",
+    "name": "Ourense",
+    "native": "Nuestro",
+    "latitude": "42.34389320",
+    "longitude": "-7.85717920"
+  },
+  {
+    "iso2": "P",
+    "name": "Palencia",
+    "native": "Palencia",
+    "latitude": "42.00968320",
+    "longitude": "-4.52879490"
+  },
+  {
+    "iso2": "PO",
+    "name": "Pontevedra",
+    "native": "Pontevedra",
+    "latitude": "42.43188760",
+    "longitude": "-8.64315920"
+  },
+  {
+    "iso2": "MC",
+    "name": "Region of Murcia",
+    "native": "Región de Murcia",
+    "latitude": "38.06401230",
+    "longitude": "-1.67193770"
+  },
+  {
+    "iso2": "SA",
+    "name": "Salamanca",
+    "native": "Salamanca",
+    "latitude": "40.76655820",
+    "longitude": "-6.02176500"
+  },
+  {
+    "iso2": "TF",
+    "name": "Santa Cruz de Tenerife",
+    "native": "Santa Cruz de Tenerife",
+    "latitude": "28.46717800",
+    "longitude": "-16.25078430"
+  },
+  {
+    "iso2": "SG",
+    "name": "Segovia",
+    "native": "Segovia",
+    "latitude": "40.94292960",
+    "longitude": "-4.10889420"
+  },
+  {
+    "iso2": "SE",
+    "name": "Sevilla",
+    "native": "Sevilla",
+    "latitude": "37.38863030",
+    "longitude": "-5.99534030"
+  },
+  {
+    "iso2": "SO",
+    "name": "Soria",
+    "native": "Soria",
+    "latitude": "41.76338420",
+    "longitude": "-2.46420410"
+  },
+  {
+    "iso2": "T",
+    "name": "Tarragona",
+    "native": "Tarragona",
+    "latitude": "41.11723640",
+    "longitude": "1.25460570"
+  },
+  {
+    "iso2": "TE",
+    "name": "Teruel",
+    "native": "Teruel",
+    "latitude": "40.34504100",
+    "longitude": "-1.11847440"
+  },
+  {
+    "iso2": "TO",
+    "name": "Toledo",
+    "native": "Toledo",
+    "latitude": "39.85606790",
+    "longitude": "-4.02395680"
+  },
+  {
+    "iso2": "V",
+    "name": "Valencia",
+    "native": "Valencia",
+    "latitude": "39.33420580",
+    "longitude": "-0.79734740"
+  },
+  {
+    "iso2": "VC",
+    "name": "Valencian Community",
+    "native": "Comunidad valenciana",
+    "latitude": "39.68195910",
+    "longitude": "-0.76544060"
+  },
+  {
+    "iso2": "VA",
+    "name": "Valladolid",
+    "native": "Valladolid",
+    "latitude": "41.65173750",
+    "longitude": "-4.72449500"
+  },
+  {
+    "iso2": "ZA",
+    "name": "Zamora",
+    "native": "Zamora",
+    "latitude": "41.68576930",
+    "longitude": "-5.94231500"
+  },
+  {
+    "iso2": "Z",
+    "name": "Zaragoza",
+    "native": "Zaragoza",
+    "latitude": "41.65213420",
+    "longitude": "-0.88094280"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "iso2": "37",
+    "name": "Amnat Charoen",
+    "native": "อำนาจเจริญ",
+    "latitude": "15.86567830",
+    "longitude": "104.62577740"
+  },
+  {
+    "iso2": "15",
+    "name": "Ang Thong",
+    "native": "อ่างทอง",
+    "latitude": "14.58960540",
+    "longitude": "100.45505200"
+  },
+  {
+    "iso2": "10",
+    "name": "Bangkok",
+    "native": "กรุงเทพฯ",
+    "latitude": "13.75633090",
+    "longitude": "100.50176510"
+  },
+  {
+    "iso2": "38",
+    "name": "Bueng Kan",
+    "native": "บึงกาฬ",
+    "latitude": "18.36091040",
+    "longitude": "103.64644630"
+  },
+  {
+    "iso2": "31",
+    "name": "Buri Ram",
+    "native": "บุรีรัมย์",
+    "latitude": "14.99510030",
+    "longitude": "103.11159150"
+  },
+  {
+    "iso2": "24",
+    "name": "Chachoengsao",
+    "native": "ฉะเชิงเทรา",
+    "latitude": "13.69041940",
+    "longitude": "101.07795960"
+  },
+  {
+    "iso2": "18",
+    "name": "Chai Nat",
+    "native": "ชัยนาท",
+    "latitude": "15.18519710",
+    "longitude": "100.12512500"
+  },
+  {
+    "iso2": "36",
+    "name": "Chaiyaphum",
+    "native": "ชัยภูมิ",
+    "latitude": "16.27203490",
+    "longitude": "101.71538240"
+  },
+  {
+    "iso2": "22",
+    "name": "Chanthaburi",
+    "native": "จันทบุรี",
+    "latitude": "12.61124850",
+    "longitude": "102.10378060"
+  },
+  {
+    "iso2": "50",
+    "name": "Chiang Mai",
+    "native": "เชียงใหม่",
+    "latitude": "18.78834390",
+    "longitude": "98.98530080"
+  },
+  {
+    "iso2": "57",
+    "name": "Chiang Rai",
+    "native": "เชียงราย",
+    "latitude": "19.91047980",
+    "longitude": "99.84057600"
+  },
+  {
+    "iso2": "20",
+    "name": "Chon Buri",
+    "native": "ชลบุรี",
+    "latitude": "13.18571170",
+    "longitude": "101.12107770"
+  },
+  {
+    "iso2": "86",
+    "name": "Chumphon",
+    "native": "ชุมพร",
+    "latitude": "10.49304960",
+    "longitude": "99.18001990"
+  },
+  {
+    "iso2": "46",
+    "name": "Kalasin",
+    "native": "กาฬสินธุ์",
+    "latitude": "16.43850800",
+    "longitude": "103.50609940"
+  },
+  {
+    "iso2": "62",
+    "name": "Kamphaeng Phet",
+    "native": "กำแพงเพชร",
+    "latitude": "16.47480450",
+    "longitude": "99.52800720"
+  },
+  {
+    "iso2": "71",
+    "name": "Kanchanaburi",
+    "native": "กาญจนบุรี",
+    "latitude": "14.03420660",
+    "longitude": "99.52561130"
+  },
+  {
+    "iso2": "40",
+    "name": "Khon Kaen",
+    "native": "ขอนแก่น",
+    "latitude": "16.43039160",
+    "longitude": "102.83559040"
+  },
+  {
+    "iso2": "81",
+    "name": "Krabi",
+    "native": "กระบี่",
+    "latitude": "8.06346370",
+    "longitude": "98.91623450"
+  },
+  {
+    "iso2": "52",
+    "name": "Lampang",
+    "native": "ลำปาง",
+    "latitude": "18.28994890",
+    "longitude": "99.49585260"
+  },
+  {
+    "iso2": "51",
+    "name": "Lamphun",
+    "native": "ลำพูน",
+    "latitude": "18.57446060",
+    "longitude": "99.00872210"
+  },
+  {
+    "iso2": "42",
+    "name": "Loei",
+    "native": "เลย",
+    "latitude": "17.48602320",
+    "longitude": "101.72230020"
+  },
+  {
+    "iso2": "16",
+    "name": "Lop Buri",
+    "native": "ลพบุรี",
+    "latitude": "14.80232890",
+    "longitude": "100.61468580"
+  },
+  {
+    "iso2": "58",
+    "name": "Mae Hong Son",
+    "native": "แม่ฮ่องสอน",
+    "latitude": "19.30202960",
+    "longitude": "97.96543680"
+  },
+  {
+    "iso2": "44",
+    "name": "Maha Sarakham",
+    "native": "มหาสารคาม",
+    "latitude": "15.90414480",
+    "longitude": "103.08406380"
+  },
+  {
+    "iso2": "49",
+    "name": "Mukdahan",
+    "native": "มุกดาหาร",
+    "latitude": "16.54140650",
+    "longitude": "104.72906990"
+  },
+  {
+    "iso2": "26",
+    "name": "Nakhon Nayok",
+    "native": "นครนายก",
+    "latitude": "14.20694660",
+    "longitude": "101.21305110"
+  },
+  {
+    "iso2": "73",
+    "name": "Nakhon Pathom",
+    "native": "นครปฐม",
+    "latitude": "13.83414760",
+    "longitude": "100.05027750"
+  },
+  {
+    "iso2": "48",
+    "name": "Nakhon Phanom",
+    "native": "นครพนม",
+    "latitude": "17.40323260",
+    "longitude": "104.78530980"
+  },
+  {
+    "iso2": "30",
+    "name": "Nakhon Ratchasima",
+    "native": "นครราชสีมา",
+    "latitude": "14.97473390",
+    "longitude": "102.09811610"
+  },
+  {
+    "iso2": "60",
+    "name": "Nakhon Sawan",
+    "native": "นครสวรรค์",
+    "latitude": "15.70578300",
+    "longitude": "100.13300460"
+  },
+  {
+    "iso2": "80",
+    "name": "Nakhon Si Thammarat",
+    "native": "นครศรีธรรมราช",
+    "latitude": "8.43248310",
+    "longitude": "99.95990330"
+  },
+  {
+    "iso2": "55",
+    "name": "Nan",
+    "native": "แนน",
+    "latitude": "18.77788740",
+    "longitude": "100.77373200"
+  },
+  {
+    "iso2": "96",
+    "name": "Narathiwat",
+    "native": "นราธิวาส",
+    "latitude": "6.43503520",
+    "longitude": "101.82289230"
+  },
+  {
+    "iso2": "39",
+    "name": "Nong Bua Lam Phu",
+    "native": "หนองบัวลำภู",
+    "latitude": "17.20222520",
+    "longitude": "102.44070200"
+  },
+  {
+    "iso2": "43",
+    "name": "Nong Khai",
+    "native": "หนองคาย",
+    "latitude": "17.87828030",
+    "longitude": "102.74126380"
+  },
+  {
+    "iso2": "12",
+    "name": "Nonthaburi",
+    "native": "นนทบุรี",
+    "latitude": "13.84289620",
+    "longitude": "100.49378860"
+  },
+  {
+    "iso2": "13",
+    "name": "Pathum Thani",
+    "native": "ปทุมธานี",
+    "latitude": "14.02083910",
+    "longitude": "100.52502760"
+  },
+  {
+    "iso2": "94",
+    "name": "Pattani",
+    "native": "ปัตตานี",
+    "latitude": "6.69974430",
+    "longitude": "101.39899170"
+  },
+  {
+    "iso2": "S",
+    "name": "Pattaya",
+    "native": "พัทยา",
+    "latitude": "12.93669240",
+    "longitude": "100.88650020"
+  },
+  {
+    "iso2": "82",
+    "name": "Phangnga",
+    "native": "พังงา",
+    "latitude": "8.50109440",
+    "longitude": "98.50680540"
+  },
+  {
+    "iso2": "93",
+    "name": "Phatthalung",
+    "native": "พัทลุง",
+    "latitude": "7.61668230",
+    "longitude": "100.07402310"
+  },
+  {
+    "iso2": "56",
+    "name": "Phayao",
+    "native": "พะเยา",
+    "latitude": "19.34167300",
+    "longitude": "100.18545390"
+  },
+  {
+    "iso2": "67",
+    "name": "Phetchabun",
+    "native": "เพชรบูรณ์",
+    "latitude": "16.41802700",
+    "longitude": "101.15568250"
+  },
+  {
+    "iso2": "76",
+    "name": "Phetchaburi",
+    "native": "เพชรบุรี",
+    "latitude": "13.06928690",
+    "longitude": "99.60443760"
+  },
+  {
+    "iso2": "66",
+    "name": "Phichit",
+    "native": "พิจิตร",
+    "latitude": "16.44280850",
+    "longitude": "100.34382280"
+  },
+  {
+    "iso2": "65",
+    "name": "Phitsanulok",
+    "native": "พิษณุโลก",
+    "latitude": "16.82112380",
+    "longitude": "100.26585160"
+  },
+  {
+    "iso2": "14",
+    "name": "Phra Nakhon Si Ayutthaya",
+    "native": "พระนครศรีอยุธยา",
+    "latitude": "14.35354270",
+    "longitude": "100.56456840"
+  },
+  {
+    "iso2": "54",
+    "name": "Phrae",
+    "native": "แพร่",
+    "latitude": "18.14457740",
+    "longitude": "100.14028310"
+  },
+  {
+    "iso2": "83",
+    "name": "Phuket",
+    "native": "ภูเก็ต",
+    "latitude": "7.88044790",
+    "longitude": "98.39225040"
+  },
+  {
+    "iso2": "25",
+    "name": "Prachin Buri",
+    "native": "ปราจีนบุรี",
+    "latitude": "14.15420550",
+    "longitude": "101.55478230"
+  },
+  {
+    "iso2": "77",
+    "name": "Prachuap Khiri Khan",
+    "native": "ประจวบคีรีขันธ์",
+    "latitude": "11.80576880",
+    "longitude": "99.79672710"
+  },
+  {
+    "iso2": "85",
+    "name": "Ranong",
+    "native": "ระนอง",
+    "latitude": "9.96412800",
+    "longitude": "98.63400380"
+  },
+  {
+    "iso2": "70",
+    "name": "Ratchaburi",
+    "native": "ราชบุรี",
+    "latitude": "13.53906700",
+    "longitude": "99.81970350"
+  },
+  {
+    "iso2": "21",
+    "name": "Rayong",
+    "native": "ระยอง",
+    "latitude": "12.68139570",
+    "longitude": "101.28162610"
+  },
+  {
+    "iso2": "45",
+    "name": "Roi Et",
+    "native": "ร้อยเอ็ด",
+    "latitude": "16.05381960",
+    "longitude": "103.65200360"
+  },
+  {
+    "iso2": "27",
+    "name": "Sa Kaeo",
+    "native": "สระแก้ว",
+    "latitude": "13.82403800",
+    "longitude": "102.06458390"
+  },
+  {
+    "iso2": "47",
+    "name": "Sakon Nakhon",
+    "native": "สกลนคร",
+    "latitude": "17.16642110",
+    "longitude": "104.14860550"
+  },
+  {
+    "iso2": "11",
+    "name": "Samut Prakan",
+    "native": "สมุทรปราการ",
+    "latitude": "13.65316510",
+    "longitude": "100.81825780"
+  },
+  {
+    "iso2": "74",
+    "name": "Samut Sakhon",
+    "native": "สมุทรสาคร",
+    "latitude": "13.54752160",
+    "longitude": "100.27439560"
+  },
+  {
+    "iso2": "75",
+    "name": "Samut Songkhram",
+    "native": "สมุทรสงคราม",
+    "latitude": "13.40982170",
+    "longitude": "100.00226450"
+  },
+  {
+    "iso2": "19",
+    "name": "Saraburi",
+    "native": "สระบุรี",
+    "latitude": "14.52891540",
+    "longitude": "100.91014210"
+  },
+  {
+    "iso2": "91",
+    "name": "Satun",
+    "native": "สตูล",
+    "latitude": "6.62381580",
+    "longitude": "100.06737440"
+  },
+  {
+    "iso2": "33",
+    "name": "Si Sa Ket",
+    "native": "ศรีสะเกษ",
+    "latitude": "15.11860090",
+    "longitude": "104.32200950"
+  },
+  {
+    "iso2": "17",
+    "name": "Sing Buri",
+    "native": "สิงห์บุรี",
+    "latitude": "14.89362530",
+    "longitude": "100.39673140"
+  },
+  {
+    "iso2": "90",
+    "name": "Songkhla",
+    "native": "สงขลา",
+    "latitude": "7.18976590",
+    "longitude": "100.59538130"
+  },
+  {
+    "iso2": "64",
+    "name": "Sukhothai",
+    "native": "สุโขทัย",
+    "latitude": "17.14469850",
+    "longitude": "99.43758450"
+  },
+  {
+    "iso2": "72",
+    "name": "Suphan Buri",
+    "native": "สุพรรณบุรี",
+    "latitude": "14.47448920",
+    "longitude": "100.11771280"
+  },
+  {
+    "iso2": "84",
+    "name": "Surat Thani",
+    "native": "สุราษฎร์ธานี",
+    "latitude": "9.14041360",
+    "longitude": "99.32413470"
+  },
+  {
+    "iso2": "32",
+    "name": "Surin",
+    "native": "สุรินทร์",
+    "latitude": "15.06101420",
+    "longitude": "103.76131230"
+  },
+  {
+    "iso2": "63",
+    "name": "Tak",
+    "native": "ตาก",
+    "latitude": "17.10535680",
+    "longitude": "98.99539430"
+  },
+  {
+    "iso2": "92",
+    "name": "Trang",
+    "native": "ตรัง",
+    "latitude": "7.55577780",
+    "longitude": "99.60765020"
+  },
+  {
+    "iso2": "23",
+    "name": "Trat",
+    "native": "ตราด",
+    "latitude": "12.24275630",
+    "longitude": "102.51747340"
+  },
+  {
+    "iso2": "34",
+    "name": "Ubon Ratchathani",
+    "native": "อุบลราชธานี",
+    "latitude": "15.22742350",
+    "longitude": "104.85894620"
+  },
+  {
+    "iso2": "41",
+    "name": "Udon Thani",
+    "native": "อุดรธานี",
+    "latitude": "17.39073640",
+    "longitude": "102.77735820"
+  },
+  {
+    "iso2": "61",
+    "name": "Uthai Thani",
+    "native": "อุทัยธานี",
+    "latitude": "15.38350010",
+    "longitude": "100.02455270"
+  },
+  {
+    "iso2": "53",
+    "name": "Uttaradit",
+    "native": "อุตรดิตถ์",
+    "latitude": "17.62008860",
+    "longitude": "100.09929420"
+  },
+  {
+    "iso2": "95",
+    "name": "Yala",
+    "native": "ยะลา",
+    "latitude": "6.55672450",
+    "longitude": "101.29025170"
+  },
+  {
+    "iso2": "35",
+    "name": "Yasothon",
+    "native": "ยโสธร",
+    "latitude": "15.79264100",
+    "longitude": "104.14528270"
+  }
+]

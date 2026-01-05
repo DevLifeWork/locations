@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "01",
+    "name": "Água Grande",
+    "native": "Água Grande",
+    "latitude": "0.33019240",
+    "longitude": "6.73334300"
+  },
+  {
+    "iso2": "02",
+    "name": "Cantagalo",
+    "native": "Cantagalo",
+    "latitude": "0.21667000",
+    "longitude": "6.70000000"
+  },
+  {
+    "iso2": "03",
+    "name": "Caué",
+    "native": "Caué",
+    "latitude": "0.13415000",
+    "longitude": "6.63825000"
+  },
+  {
+    "iso2": "04",
+    "name": "Lemba",
+    "native": "Lemba",
+    "latitude": "0.22000000",
+    "longitude": "6.58000000"
+  },
+  {
+    "iso2": "05",
+    "name": "Lobata",
+    "native": "Lobata",
+    "latitude": "0.41000000",
+    "longitude": "6.61000000"
+  },
+  {
+    "iso2": "06",
+    "name": "Mé-Zóchi",
+    "native": "Mé-Zóchi",
+    "latitude": "0.30000000",
+    "longitude": "6.60000000"
+  },
+  {
+    "iso2": "P",
+    "name": "Príncipe",
+    "native": "Príncipe",
+    "latitude": "1.61393810",
+    "longitude": "7.40569280"
+  }
+]

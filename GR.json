@@ -1,0 +1,107 @@
+[
+  {
+    "iso2": "13",
+    "name": "Achaea",
+    "native": "Αχαΐα",
+    "latitude": "38.06927480",
+    "longitude": "21.87273040"
+  },
+  {
+    "iso2": "I",
+    "name": "Attica",
+    "native": "Αττική",
+    "latitude": "37.75618030",
+    "longitude": "23.66690060"
+  },
+  {
+    "iso2": "H",
+    "name": "Central Greece",
+    "native": "Κεντρική Ελλάδα",
+    "latitude": "38.56245950",
+    "longitude": "23.16185280"
+  },
+  {
+    "iso2": "B",
+    "name": "Central Macedonia",
+    "native": "Κεντρική Μακεδονία",
+    "latitude": "40.61864820",
+    "longitude": "22.91795360"
+  },
+  {
+    "iso2": "M",
+    "name": "Crete",
+    "native": "Κρήτη",
+    "latitude": "35.28008260",
+    "longitude": "24.63884400"
+  },
+  {
+    "iso2": "A2",
+    "name": "East Attica",
+    "native": "Ανατολική Αττική",
+    "latitude": "37.97158270",
+    "longitude": "23.97678540"
+  },
+  {
+    "iso2": "A",
+    "name": "East Macedonia and Thrace",
+    "native": "Ανατολική Μακεδονία και Θράκη",
+    "latitude": "40.85337590",
+    "longitude": "25.80304990"
+  },
+  {
+    "iso2": "D",
+    "name": "Epirus",
+    "native": "Ήπειρος",
+    "latitude": "39.65019170",
+    "longitude": "20.69084560"
+  },
+  {
+    "iso2": "F",
+    "name": "Ionian Islands",
+    "native": "Επτάνησα",
+    "latitude": "37.78913840",
+    "longitude": "20.79008960"
+  },
+  {
+    "iso2": "K",
+    "name": "North Aegean",
+    "native": "Βόρειο Αιγαίο",
+    "latitude": "38.76453610",
+    "longitude": "24.70113280"
+  },
+  {
+    "iso2": "J",
+    "name": "Peloponnese",
+    "native": "Πελοπόννησος",
+    "latitude": "37.36337200",
+    "longitude": "22.23949840"
+  },
+  {
+    "iso2": "L",
+    "name": "South Aegean",
+    "native": "Νότιο Αιγαίο",
+    "latitude": "37.15010310",
+    "longitude": "25.45507680"
+  },
+  {
+    "iso2": "E",
+    "name": "Thessaly",
+    "native": "Θεσσαλία",
+    "latitude": "39.57758450",
+    "longitude": "21.40783680"
+  },
+  {
+    "iso2": "G",
+    "name": "West Greece",
+    "native": "Δυτική Ελλάδα",
+    "latitude": "38.25294730",
+    "longitude": "21.71176250"
+  },
+  {
+    "iso2": "C",
+    "name": "West Macedonia",
+    "native": "Δυτική Μακεδονία",
+    "latitude": "40.38709190",
+    "longitude": "21.44124450"
+  }
+]

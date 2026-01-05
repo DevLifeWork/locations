@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "AW",
+    "name": "Awdal",
+    "native": "Awdal",
+    "latitude": "10.69511520",
+    "longitude": "43.49049630"
+  },
+  {
+    "iso2": "BK",
+    "name": "Bakool",
+    "native": "Bakool",
+    "latitude": "4.35143870",
+    "longitude": "43.71861020"
+  },
+  {
+    "iso2": "BN",
+    "name": "Banaadir",
+    "native": "Banaadir",
+    "latitude": "2.07833510",
+    "longitude": "45.28054210"
+  },
+  {
+    "iso2": "BR",
+    "name": "Bari",
+    "native": "Bari",
+    "latitude": "10.19035090",
+    "longitude": "50.12980440"
+  },
+  {
+    "iso2": "BY",
+    "name": "Bay",
+    "native": "Gacan biyo badda",
+    "latitude": "2.99999460",
+    "longitude": "43.50017700"
+  },
+  {
+    "iso2": "GA",
+    "name": "Galguduud",
+    "native": "Galguduud",
+    "latitude": "5.07550140",
+    "longitude": "46.88033630"
+  },
+  {
+    "iso2": "GE",
+    "name": "Gedo",
+    "native": "Gedo",
+    "latitude": "3.00000000",
+    "longitude": "42.00000000"
+  },
+  {
+    "iso2": "HI",
+    "name": "Hiran",
+    "native": "Hiraan",
+    "latitude": "4.36169580",
+    "longitude": "45.53331020"
+  },
+  {
+    "iso2": "JH",
+    "name": "Lower Juba",
+    "native": "Jubbada Hoose",
+    "latitude": "-0.00010190",
+    "longitude": "41.99996240"
+  },
+  {
+    "iso2": "SH",
+    "name": "Lower Shebelle",
+    "native": "Hoose Shebelle",
+    "latitude": "1.84275390",
+    "longitude": "44.59372390"
+  },
+  {
+    "iso2": "JD",
+    "name": "Middle Juba",
+    "native": "Jubbada Dhexe",
+    "latitude": "1.43259370",
+    "longitude": "42.65599390"
+  },
+  {
+    "iso2": "SD",
+    "name": "Middle Shebelle",
+    "native": "Dhexe ee Shebelle",
+    "latitude": "3.00000000",
+    "longitude": "46.00000000"
+  },
+  {
+    "iso2": "MU",
+    "name": "Mudug",
+    "native": "Mudug",
+    "latitude": "6.65072790",
+    "longitude": "48.30099450"
+  },
+  {
+    "iso2": "NU",
+    "name": "Nugal",
+    "native": "Nugal",
+    "latitude": "8.16698000",
+    "longitude": "48.99789710"
+  },
+  {
+    "iso2": "SA",
+    "name": "Sanaag",
+    "native": "Sanaag",
+    "latitude": "10.43868990",
+    "longitude": "47.59240850"
+  },
+  {
+    "iso2": "SO",
+    "name": "Sool",
+    "native": "Sool",
+    "latitude": "8.39611111",
+    "longitude": "47.69138889"
+  },
+  {
+    "iso2": "TO",
+    "name": "Togdheer",
+    "native": "Togdheer",
+    "latitude": "9.30294530",
+    "longitude": "45.48612130"
+  },
+  {
+    "iso2": "WO",
+    "name": "Woqooyi Galbeed",
+    "native": "Maroodi Jeex",
+    "latitude": "9.56305556",
+    "longitude": "44.06750000"
+  }
+]

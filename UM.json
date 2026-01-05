@@ -1,0 +1,65 @@
+[
+  {
+    "iso2": "81",
+    "name": "Baker Island",
+    "native": "Baker Island",
+    "latitude": "0.19362660",
+    "longitude": "-176.47690800"
+  },
+  {
+    "iso2": "84",
+    "name": "Howland Island",
+    "native": "Howland Island",
+    "latitude": "0.81132190",
+    "longitude": "-176.61827360"
+  },
+  {
+    "iso2": "86",
+    "name": "Jarvis Island",
+    "native": "Jarvis Island",
+    "latitude": "-0.37435030",
+    "longitude": "-159.99672060"
+  },
+  {
+    "iso2": "67",
+    "name": "Johnston Atoll",
+    "native": "Johnston Atoll",
+    "latitude": "16.72950350",
+    "longitude": "-169.53364770"
+  },
+  {
+    "iso2": "89",
+    "name": "Kingman Reef",
+    "native": "Kingman Reef",
+    "latitude": "6.38333300",
+    "longitude": "-162.41666700"
+  },
+  {
+    "iso2": "71",
+    "name": "Midway Islands",
+    "native": "Midway Islands",
+    "latitude": "28.20721680",
+    "longitude": "-177.37349260"
+  },
+  {
+    "iso2": "76",
+    "name": "Navassa Island",
+    "native": "Navassa Island",
+    "latitude": "18.41006890",
+    "longitude": "-75.01146120"
+  },
+  {
+    "iso2": "95",
+    "name": "Palmyra Atoll",
+    "native": "Palmyra atoll",
+    "latitude": "5.88850260",
+    "longitude": "-162.07866560"
+  },
+  {
+    "iso2": "79",
+    "name": "Wake Island",
+    "native": "Wake Island",
+    "latitude": "19.27961900",
+    "longitude": "166.64993480"
+  }
+]

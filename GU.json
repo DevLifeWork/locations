@@ -1,0 +1,135 @@
+[
+  {
+    "iso2": "01",
+    "name": "Agana Heights",
+    "native": "Agana Heights",
+    "latitude": "13.46554410",
+    "longitude": "144.74657140"
+  },
+  {
+    "iso2": "02",
+    "name": "Asan-Maina",
+    "native": "Asan-Maina",
+    "latitude": "13.47764720",
+    "longitude": "144.73085880"
+  },
+  {
+    "iso2": "03",
+    "name": "Barrigada",
+    "native": "Barrigada",
+    "latitude": "13.46940920",
+    "longitude": "144.80106000"
+  },
+  {
+    "iso2": "04",
+    "name": "Chalan Pago-Ordot",
+    "native": "Boy Pago-Cordot",
+    "latitude": "13.44137200",
+    "longitude": "144.76702410"
+  },
+  {
+    "iso2": "05",
+    "name": "Dededo",
+    "native": "Dededo",
+    "latitude": "13.51905400",
+    "longitude": "144.83783880"
+  },
+  {
+    "iso2": "06",
+    "name": "Hågat",
+    "native": "Hågat",
+    "latitude": "13.38476100",
+    "longitude": "144.65807140"
+  },
+  {
+    "iso2": "12",
+    "name": "Hagåtña",
+    "native": "snail",
+    "latitude": "13.47481480",
+    "longitude": "144.75161910"
+  },
+  {
+    "iso2": "08",
+    "name": "Inarajan (Inalåhan)",
+    "native": "Inrajan (Inalåhan)",
+    "latitude": "13.27976640",
+    "longitude": "144.74322660"
+  },
+  {
+    "iso2": "10",
+    "name": "Mangilao",
+    "native": "Mangilao",
+    "latitude": "13.44399150",
+    "longitude": "144.80505280"
+  },
+  {
+    "iso2": "09",
+    "name": "Merizo (Malesso)",
+    "native": "Merizo (Malesso)",
+    "latitude": "13.26829750",
+    "longitude": "144.67261060"
+  },
+  {
+    "iso2": "11",
+    "name": "Mongmong-Toto-Maite",
+    "native": "Mongmong-Toto-Maite",
+    "latitude": "13.46743180",
+    "longitude": "144.76802820"
+  },
+  {
+    "iso2": "13",
+    "name": "Piti",
+    "native": "Kept",
+    "latitude": "13.46474460",
+    "longitude": "144.68769820"
+  },
+  {
+    "iso2": "14",
+    "name": "Santa Rita (Sånta Rita-Sumai)",
+    "native": "Santa Rita (Sånta Rita-Sumai)",
+    "latitude": "13.38678740",
+    "longitude": "144.66642270"
+  },
+  {
+    "iso2": "15",
+    "name": "Sinajana",
+    "native": "Sinajana",
+    "latitude": "13.46094860",
+    "longitude": "144.74612080"
+  },
+  {
+    "iso2": "16",
+    "name": "Talofofo (Talo'fo'fo)",
+    "native": "Tapeable (Shots'fos)",
+    "latitude": "13.35390400",
+    "longitude": "144.75329320"
+  },
+  {
+    "iso2": "17",
+    "name": "Tamuning",
+    "native": "Tamuning",
+    "latitude": "13.49447620",
+    "longitude": "144.78045820"
+  },
+  {
+    "iso2": "07",
+    "name": "Umatac (Humåtak)",
+    "native": "Umatac (Humåtak)",
+    "latitude": "13.29457770",
+    "longitude": "144.65382830"
+  },
+  {
+    "iso2": "18",
+    "name": "Yigo",
+    "native": "Yigo",
+    "latitude": "13.53794240",
+    "longitude": "144.89849550"
+  },
+  {
+    "iso2": "19",
+    "name": "Yona",
+    "native": "Yona",
+    "latitude": "13.41376000",
+    "longitude": "144.77441300"
+  }
+]

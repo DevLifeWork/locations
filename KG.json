@@ -1,0 +1,65 @@
+[
+  {
+    "iso2": "B",
+    "name": "Batken",
+    "native": "Баткен",
+    "latitude": "40.06118520",
+    "longitude": "70.82009640"
+  },
+  {
+    "iso2": "GB",
+    "name": "Bishkek",
+    "native": "Бишкек",
+    "latitude": "42.87614240",
+    "longitude": "74.60367240"
+  },
+  {
+    "iso2": "C",
+    "name": "Chuy",
+    "native": "Чүй",
+    "latitude": "42.55502360",
+    "longitude": "74.62199100"
+  },
+  {
+    "iso2": "Y",
+    "name": "Issyk-Kul",
+    "native": "Ыссык Көл",
+    "latitude": "42.46203980",
+    "longitude": "77.07898620"
+  },
+  {
+    "iso2": "J",
+    "name": "Jalal-Abad",
+    "native": "Жалал Абад",
+    "latitude": "40.92981820",
+    "longitude": "73.00119000"
+  },
+  {
+    "iso2": "N",
+    "name": "Naryn",
+    "native": "Нарын",
+    "latitude": "41.36706580",
+    "longitude": "75.99318380"
+  },
+  {
+    "iso2": "GO",
+    "name": "Osh",
+    "native": "Ош",
+    "latitude": "40.51726780",
+    "longitude": "72.80498940"
+  },
+  {
+    "iso2": "O",
+    "name": "Osh",
+    "native": "Ош",
+    "latitude": "40.51726780",
+    "longitude": "72.80498940"
+  },
+  {
+    "iso2": "T",
+    "name": "Talas",
+    "native": "Талас",
+    "latitude": "42.52199500",
+    "longitude": "72.24769300"
+  }
+]

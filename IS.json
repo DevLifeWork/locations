@@ -1,0 +1,506 @@
+[
+  {
+    "iso2": "AKN",
+    "name": "Akranes",
+    "native": "Akraneskaupstaður",
+    "latitude": "64.32000000",
+    "longitude": "-22.08000000"
+  },
+  {
+    "iso2": "AKU",
+    "name": "Akureyri",
+    "native": "Akureyrarkaupstaður",
+    "latitude": "65.68000000",
+    "longitude": "-18.10000000"
+  },
+  {
+    "iso2": "SFA",
+    "name": "Árborg",
+    "native": "Sveitarfélagið Árborg",
+    "latitude": "63.90000000",
+    "longitude": "-20.88000000"
+  },
+  {
+    "iso2": "ARN",
+    "name": "Árneshreppur",
+    "native": "Árneshreppur",
+    "latitude": "66.08000000",
+    "longitude": "-21.50000000"
+  },
+  {
+    "iso2": "ASA",
+    "name": "Ásahreppur",
+    "native": "Ásahreppur",
+    "latitude": "63.95000000",
+    "longitude": "-21.50000000"
+  },
+  {
+    "iso2": "BLA",
+    "name": "Bláskógabyggð",
+    "native": "Bláskógabyggð",
+    "latitude": "64.23000000",
+    "longitude": "-20.27000000"
+  },
+  {
+    "iso2": "BOL",
+    "name": "Bolungarvík",
+    "native": "Bolungarvíkurkaupstaður",
+    "latitude": "66.15000000",
+    "longitude": "-23.26000000"
+  },
+  {
+    "iso2": "BOG",
+    "name": "Borgarbyggð",
+    "native": "Borgarbyggð",
+    "latitude": "64.75000000",
+    "longitude": "-21.67000000"
+  },
+  {
+    "iso2": "1",
+    "name": "Capital",
+    "native": "Höfuðborg",
+    "latitude": "64.17271370",
+    "longitude": "-21.56675750"
+  },
+  {
+    "iso2": "DAB",
+    "name": "Dalabyggð",
+    "native": "Dalabyggð",
+    "latitude": "65.25000000",
+    "longitude": "-21.83000000"
+  },
+  {
+    "iso2": "DAV",
+    "name": "Dalvíkurbyggð",
+    "native": "Dalvíkurbyggð",
+    "latitude": "65.97000000",
+    "longitude": "-18.53000000"
+  },
+  {
+    "iso2": "7",
+    "name": "Eastern",
+    "native": "Austur",
+    "latitude": "65.19406680",
+    "longitude": "-15.09242090"
+  },
+  {
+    "iso2": "EOM",
+    "name": "Eyja- og Miklaholtshreppur",
+    "native": "Eyja- og Miklaholtshreppur",
+    "latitude": "64.72000000",
+    "longitude": "-22.65000000"
+  },
+  {
+    "iso2": "EYF",
+    "name": "Eyjafjarðarsveit",
+    "native": "Eyjafjarðarsveit",
+    "latitude": "65.63000000",
+    "longitude": "-18.25000000"
+  },
+  {
+    "iso2": "FJL",
+    "name": "Fjallabyggð",
+    "native": "Fjallabyggð",
+    "latitude": "66.05000000",
+    "longitude": "-18.90000000"
+  },
+  {
+    "iso2": "FJD",
+    "name": "Fjarðabyggð",
+    "native": "Fjarðabyggð",
+    "latitude": "64.93000000",
+    "longitude": "-14.30000000"
+  },
+  {
+    "iso2": "FLR",
+    "name": "Fljótsdalshreppur",
+    "native": "Fljótsdalshreppur",
+    "latitude": "65.25000000",
+    "longitude": "-14.83000000"
+  },
+  {
+    "iso2": "FLA",
+    "name": "Flóahreppur",
+    "native": "Flóahreppur",
+    "latitude": "63.93000000",
+    "longitude": "-20.68000000"
+  },
+  {
+    "iso2": "GAR",
+    "name": "Garðabær",
+    "native": "Garðabær",
+    "latitude": "64.09000000",
+    "longitude": "-21.93000000"
+  },
+  {
+    "iso2": "GOG",
+    "name": "Grímsnes- og Grafningshreppur",
+    "native": "Grímsnes- og Grafningshreppur",
+    "latitude": "64.07000000",
+    "longitude": "-20.88000000"
+  },
+  {
+    "iso2": "GRN",
+    "name": "Grindavík",
+    "native": "Grindavíkurbær",
+    "latitude": "63.84000000",
+    "longitude": "-22.43000000"
+  },
+  {
+    "iso2": "GRU",
+    "name": "Grundarfjörður",
+    "native": "Grundarfjarðarbær",
+    "latitude": "64.93000000",
+    "longitude": "-23.25000000"
+  },
+  {
+    "iso2": "GRY",
+    "name": "Grýtubakkahreppur",
+    "native": "Grýtubakkahreppur",
+    "latitude": "65.72000000",
+    "longitude": "-17.57000000"
+  },
+  {
+    "iso2": "HAF",
+    "name": "Hafnarfjörður",
+    "native": "Hafnarfjarðarkaupstaður",
+    "latitude": "64.07000000",
+    "longitude": "-21.95000000"
+  },
+  {
+    "iso2": "HRG",
+    "name": "Hörðarsveit",
+    "native": "Hörðarsveit",
+    "latitude": "64.60000000",
+    "longitude": "-21.15000000"
+  },
+  {
+    "iso2": "SHF",
+    "name": "Hornafjörður",
+    "native": "Sveitarfélagið Hornafjörður",
+    "latitude": "64.25000000",
+    "longitude": "-15.20000000"
+  },
+  {
+    "iso2": "HRU",
+    "name": "Hrunamannahreppur",
+    "native": "Hrunamannahreppur",
+    "latitude": "64.07000000",
+    "longitude": "-20.35000000"
+  },
+  {
+    "iso2": "HUG",
+    "name": "Húnabyggð",
+    "native": "Húnabyggð",
+    "latitude": "65.75000000",
+    "longitude": "-20.83000000"
+  },
+  {
+    "iso2": "HUV",
+    "name": "Húnaþing vestra",
+    "native": "Húnaþing vestra",
+    "latitude": "65.60000000",
+    "longitude": "-21.25000000"
+  },
+  {
+    "iso2": "HVA",
+    "name": "Hvalfjarðarsveit",
+    "native": "Hvalfjarðarsveit",
+    "latitude": "64.40000000",
+    "longitude": "-21.45000000"
+  },
+  {
+    "iso2": "HVE",
+    "name": "Hveragerði",
+    "native": "Hveragerbisbær",
+    "latitude": "64.00000000",
+    "longitude": "-21.18000000"
+  },
+  {
+    "iso2": "ISA",
+    "name": "Ísafjörður",
+    "native": "Ísafjarðarbær",
+    "latitude": "66.07000000",
+    "longitude": "-23.13000000"
+  },
+  {
+    "iso2": "KAL",
+    "name": "Kaldrananeshreppur",
+    "native": "Kaldrananeshreppur",
+    "latitude": "65.97000000",
+    "longitude": "-23.48000000"
+  },
+  {
+    "iso2": "KJO",
+    "name": "Kjósarhreppur",
+    "native": "Kjósarhreppur",
+    "latitude": "64.23000000",
+    "longitude": "-21.47000000"
+  },
+  {
+    "iso2": "KOP",
+    "name": "Kópavogur",
+    "native": "Kópavogsbær",
+    "latitude": "64.11000000",
+    "longitude": "-21.91000000"
+  },
+  {
+    "iso2": "LAN",
+    "name": "Langanesbyggð",
+    "native": "Langanesbyggð",
+    "latitude": "66.30000000",
+    "longitude": "-14.95000000"
+  },
+  {
+    "iso2": "MOS",
+    "name": "Mosfellsbær",
+    "native": "Mosfellsbær",
+    "latitude": "64.17000000",
+    "longitude": "-21.40000000"
+  },
+  {
+    "iso2": "MUL",
+    "name": "Múlaþing",
+    "native": "Múlaþing",
+    "latitude": "65.25000000",
+    "longitude": "-14.55000000"
+  },
+  {
+    "iso2": "MYR",
+    "name": "Mýrdalshreppur",
+    "native": "Mýrdalshreppur",
+    "latitude": "63.47000000",
+    "longitude": "-18.87000000"
+  },
+  {
+    "iso2": "NOR",
+    "name": "Norðurþing",
+    "native": "Norðurþing",
+    "latitude": "66.05000000",
+    "longitude": "-17.35000000"
+  },
+  {
+    "iso2": "6",
+    "name": "Northeastern",
+    "native": "Norðaustur",
+    "latitude": "65.47359970",
+    "longitude": "-17.44333390"
+  },
+  {
+    "iso2": "5",
+    "name": "Northwestern",
+    "native": "Norðvestur",
+    "latitude": "65.46221890",
+    "longitude": "-19.84710160"
+  },
+  {
+    "iso2": "SOL",
+    "name": "Ölfus",
+    "native": "Sveitarfélagið Ölfus",
+    "latitude": "63.93000000",
+    "longitude": "-21.07000000"
+  },
+  {
+    "iso2": "RGE",
+    "name": "Rangárþing eystra",
+    "native": "Rangárþing eystra",
+    "latitude": "63.88000000",
+    "longitude": "-20.05000000"
+  },
+  {
+    "iso2": "RGY",
+    "name": "Rangárþing ytra",
+    "native": "Rangárþing ytra",
+    "latitude": "63.82000000",
+    "longitude": "-20.42000000"
+  },
+  {
+    "iso2": "RHH",
+    "name": "Reykhólahreppur",
+    "native": "Reykhólahreppur",
+    "latitude": "65.45000000",
+    "longitude": "-22.18000000"
+  },
+  {
+    "iso2": "RKN",
+    "name": "Reykjanesbær",
+    "native": "Reykjanesbær",
+    "latitude": "63.98000000",
+    "longitude": "-22.55000000"
+  },
+  {
+    "iso2": "RKV",
+    "name": "Reykjavík",
+    "native": "Reykjavíkurborg",
+    "latitude": "64.13000000",
+    "longitude": "-21.90000000"
+  },
+  {
+    "iso2": "SEL",
+    "name": "Seltjarnarnes",
+    "native": "Seltjarnarnesbær",
+    "latitude": "64.16000000",
+    "longitude": "-22.01000000"
+  },
+  {
+    "iso2": "SKF",
+    "name": "Skaftárhreppur",
+    "native": "Skaftárhreppur",
+    "latitude": "63.87000000",
+    "longitude": "-18.07000000"
+  },
+  {
+    "iso2": "SKG",
+    "name": "Skagabyggð",
+    "native": "Skagabyggð",
+    "latitude": "65.85000000",
+    "longitude": "-20.50000000"
+  },
+  {
+    "iso2": "SKR",
+    "name": "Skagafjörður",
+    "native": "Skagafjörður",
+    "latitude": "65.73000000",
+    "longitude": "-19.50000000"
+  },
+  {
+    "iso2": "SSS",
+    "name": "Skagaströnd",
+    "native": "Sveitarfélagið Skagaströnd",
+    "latitude": "65.83000000",
+    "longitude": "-20.30000000"
+  },
+  {
+    "iso2": "SOG",
+    "name": "Skeiða- og Gnúpverjahreppur",
+    "native": "Skeiða- og Gnúpverjahreppur",
+    "latitude": "64.03000000",
+    "longitude": "-20.50000000"
+  },
+  {
+    "iso2": "SKO",
+    "name": "Skorradalshreppur",
+    "native": "Skorradalshreppur",
+    "latitude": "64.70000000",
+    "longitude": "-21.35000000"
+  },
+  {
+    "iso2": "SNF",
+    "name": "Snæfellsbær",
+    "native": "Snæfellsbær",
+    "latitude": "64.88000000",
+    "longitude": "-23.73000000"
+  },
+  {
+    "iso2": "8",
+    "name": "Southern",
+    "native": "Suður",
+    "latitude": "63.94150140",
+    "longitude": "-22.20186270"
+  },
+  {
+    "iso2": "2",
+    "name": "Southern Peninsula",
+    "native": "Suður -skaginn",
+    "latitude": "63.94150140",
+    "longitude": "-22.20186270"
+  },
+  {
+    "iso2": "STR",
+    "name": "Strandabyggð",
+    "native": "Strandabyggð",
+    "latitude": "65.58000000",
+    "longitude": "-21.63000000"
+  },
+  {
+    "iso2": "STY",
+    "name": "Stykkishólmur",
+    "native": "Stykkishólmsbær",
+    "latitude": "65.08000000",
+    "longitude": "-22.73000000"
+  },
+  {
+    "iso2": "SDV",
+    "name": "Súðavík",
+    "native": "Súðavíkurhreppur",
+    "latitude": "66.05000000",
+    "longitude": "-23.13000000"
+  },
+  {
+    "iso2": "SDN",
+    "name": "Suðurnesjabær",
+    "native": "Suðurnesjabær",
+    "latitude": "63.87000000",
+    "longitude": "-22.08000000"
+  },
+  {
+    "iso2": "SBT",
+    "name": "Svalbardsstrandarhreppur",
+    "native": "Svalbardsstrandarhreppur",
+    "latitude": "65.27000000",
+    "longitude": "-21.17000000"
+  },
+  {
+    "iso2": "TAL",
+    "name": "Tálknafjarðarhreppur",
+    "native": "Tálknafjarðarhreppur",
+    "latitude": "65.63000000",
+    "longitude": "-23.78000000"
+  },
+  {
+    "iso2": "TJO",
+    "name": "Tjörneshreppur",
+    "native": "Tjörneshreppur",
+    "latitude": "66.20000000",
+    "longitude": "-17.05000000"
+  },
+  {
+    "iso2": "VEM",
+    "name": "Vestmannaeyjar",
+    "native": "Vestmannaeyjabaer",
+    "latitude": "63.44000000",
+    "longitude": "-20.27000000"
+  },
+  {
+    "iso2": "VER",
+    "name": "Vesturbyggð",
+    "native": "Vesturbyggð",
+    "latitude": "65.52000000",
+    "longitude": "-24.02000000"
+  },
+  {
+    "iso2": "SVG",
+    "name": "Vogar",
+    "native": "Sveitarfélagið Vogar",
+    "latitude": "63.98000000",
+    "longitude": "-22.38000000"
+  },
+  {
+    "iso2": "VOP",
+    "name": "Vopnafjarðarhreppur",
+    "native": "Vopnafjarðarhreppur",
+    "latitude": "65.75000000",
+    "longitude": "-14.83000000"
+  },
+  {
+    "iso2": "3",
+    "name": "Western",
+    "native": "Western",
+    "latitude": "52.62414960",
+    "longitude": "-1.15375600"
+  },
+  {
+    "iso2": "4",
+    "name": "Westfjords",
+    "native": "Westfjords",
+    "latitude": "65.90820490",
+    "longitude": "-21.80788830"
+  },
+  {
+    "iso2": "THG",
+    "name": "Þingeyjarsveit",
+    "native": "Þingeyjarsveit",
+    "latitude": "65.87000000",
+    "longitude": "-17.08000000"
+  }
+]

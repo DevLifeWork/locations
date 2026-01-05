@@ -1,0 +1,219 @@
+[
+  {
+    "iso2": "01",
+    "name": "Arusha",
+    "native": "Arusha",
+    "latitude": "-3.36968270",
+    "longitude": "36.68807940"
+  },
+  {
+    "iso2": "02",
+    "name": "Dar es Salaam",
+    "native": "Dar ni salaam",
+    "latitude": "-6.81608370",
+    "longitude": "39.28035830"
+  },
+  {
+    "iso2": "03",
+    "name": "Dodoma",
+    "native": "Dodoma",
+    "latitude": "-6.17911810",
+    "longitude": "35.74681740"
+  },
+  {
+    "iso2": "27",
+    "name": "Geita",
+    "native": "Geita",
+    "latitude": "-2.87075730",
+    "longitude": "32.23408310"
+  },
+  {
+    "iso2": "04",
+    "name": "Iringa",
+    "native": "Iringa",
+    "latitude": "-7.77427180",
+    "longitude": "35.48263390"
+  },
+  {
+    "iso2": "05",
+    "name": "Kagera",
+    "native": "Kagera",
+    "latitude": "-1.58253150",
+    "longitude": "31.47980310"
+  },
+  {
+    "iso2": "28",
+    "name": "Katavi",
+    "native": "Katavi",
+    "latitude": "-6.30154930",
+    "longitude": "30.92782740"
+  },
+  {
+    "iso2": "08",
+    "name": "Kigoma",
+    "native": "Kigoma",
+    "latitude": "-4.87786200",
+    "longitude": "29.62963190"
+  },
+  {
+    "iso2": "09",
+    "name": "Kilimanjaro",
+    "native": "Kilimanjaro",
+    "latitude": "-3.47627900",
+    "longitude": "37.38726480"
+  },
+  {
+    "iso2": "12",
+    "name": "Lindi",
+    "native": "Lindi",
+    "latitude": "-9.39850980",
+    "longitude": "37.89974670"
+  },
+  {
+    "iso2": "26",
+    "name": "Manyara",
+    "native": "Manyara",
+    "latitude": "-4.07275100",
+    "longitude": "35.85217350"
+  },
+  {
+    "iso2": "13",
+    "name": "Mara",
+    "native": "Mara",
+    "latitude": "-1.64095270",
+    "longitude": "33.84216080"
+  },
+  {
+    "iso2": "14",
+    "name": "Mbeya",
+    "native": "Mbeya",
+    "latitude": "-8.61312280",
+    "longitude": "33.33419570"
+  },
+  {
+    "iso2": "16",
+    "name": "Morogoro",
+    "native": "Morogoro",
+    "latitude": "-7.08429310",
+    "longitude": "37.42326860"
+  },
+  {
+    "iso2": "17",
+    "name": "Mtwara",
+    "native": "Mtwara",
+    "latitude": "-10.28381460",
+    "longitude": "40.17891360"
+  },
+  {
+    "iso2": "18",
+    "name": "Mwanza",
+    "native": "Mwanza",
+    "latitude": "-2.51969150",
+    "longitude": "32.90144170"
+  },
+  {
+    "iso2": "29",
+    "name": "Njombe",
+    "native": "Njombe",
+    "latitude": "-9.28614870",
+    "longitude": "35.15750970"
+  },
+  {
+    "iso2": "06",
+    "name": "Pemba North",
+    "native": "Pemba North",
+    "latitude": "-5.01531010",
+    "longitude": "39.73138640"
+  },
+  {
+    "iso2": "10",
+    "name": "Pemba South",
+    "native": "Pemba Kusini",
+    "latitude": "-5.28502140",
+    "longitude": "39.71310870"
+  },
+  {
+    "iso2": "19",
+    "name": "Pwani",
+    "native": "Pwani",
+    "latitude": "-7.11608740",
+    "longitude": "38.73001110"
+  },
+  {
+    "iso2": "20",
+    "name": "Rukwa",
+    "native": "Rukwa",
+    "latitude": "-7.75113210",
+    "longitude": "30.94879020"
+  },
+  {
+    "iso2": "21",
+    "name": "Ruvuma",
+    "native": "Ruvuma",
+    "latitude": "-10.74972100",
+    "longitude": "35.66169340"
+  },
+  {
+    "iso2": "22",
+    "name": "Shinyanga",
+    "native": "Shinyanga",
+    "latitude": "-3.65620490",
+    "longitude": "33.42711530"
+  },
+  {
+    "iso2": "30",
+    "name": "Simiyu",
+    "native": "Simiyu",
+    "latitude": "-3.13283470",
+    "longitude": "34.18379460"
+  },
+  {
+    "iso2": "23",
+    "name": "Singida",
+    "native": "Singida",
+    "latitude": "-5.29021480",
+    "longitude": "34.63674440"
+  },
+  {
+    "iso2": "31",
+    "name": "Songwe",
+    "native": "Songwe",
+    "latitude": "-7.82694750",
+    "longitude": "32.61939370"
+  },
+  {
+    "iso2": "24",
+    "name": "Tabora",
+    "native": "Tabora",
+    "latitude": "-5.02024310",
+    "longitude": "32.80977240"
+  },
+  {
+    "iso2": "25",
+    "name": "Tanga",
+    "native": "Tanga",
+    "latitude": "-5.20213400",
+    "longitude": "38.22755480"
+  },
+  {
+    "iso2": "07",
+    "name": "Zanzibar North",
+    "native": "Zanzibar Kaskazini",
+    "latitude": "-5.93950930",
+    "longitude": "39.27910110"
+  },
+  {
+    "iso2": "11",
+    "name": "Zanzibar South",
+    "native": "Zanzibar Kusini",
+    "latitude": "-6.20837520",
+    "longitude": "39.35796340"
+  },
+  {
+    "iso2": "15",
+    "name": "Zanzibar West",
+    "native": "Zanzibar West",
+    "latitude": "-6.16538540",
+    "longitude": "39.23869510"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "DR",
+    "name": "Drenthe",
+    "native": "Drenthe",
+    "latitude": "52.90679220",
+    "longitude": "6.63684230"
+  },
+  {
+    "iso2": "FL",
+    "name": "Flevoland",
+    "native": "Flevoland",
+    "latitude": "52.44843750",
+    "longitude": "5.42353970"
+  },
+  {
+    "iso2": "FR",
+    "name": "Friesland",
+    "native": "Frieland",
+    "latitude": "53.09236890",
+    "longitude": "5.77704300"
+  },
+  {
+    "iso2": "GE",
+    "name": "Gelderland",
+    "native": "Gelderland",
+    "latitude": "52.10140410",
+    "longitude": "5.95157010"
+  },
+  {
+    "iso2": "GR",
+    "name": "Groningen",
+    "native": "Groningen",
+    "latitude": "53.21938350",
+    "longitude": "6.56650170"
+  },
+  {
+    "iso2": "LI",
+    "name": "Limburg",
+    "native": "Limburg",
+    "latitude": "51.20151960",
+    "longitude": "5.90463020"
+  },
+  {
+    "iso2": "NB",
+    "name": "North Brabant",
+    "native": "Noord-Brabant",
+    "latitude": "51.60177230",
+    "longitude": "5.44413910"
+  },
+  {
+    "iso2": "NH",
+    "name": "North Holland",
+    "native": "Noord-Holland",
+    "latitude": "52.72128250",
+    "longitude": "4.82066500"
+  },
+  {
+    "iso2": "OV",
+    "name": "Overijssel",
+    "native": "Overijssel",
+    "latitude": "52.42541430",
+    "longitude": "6.46106110"
+  },
+  {
+    "iso2": "ZH",
+    "name": "South Holland",
+    "native": "Zuid -Holland",
+    "latitude": "51.99667920",
+    "longitude": "4.55973970"
+  },
+  {
+    "iso2": "UT",
+    "name": "Utrecht",
+    "native": "Utrecht",
+    "latitude": "52.09073740",
+    "longitude": "5.12142010"
+  },
+  {
+    "iso2": "ZE",
+    "name": "Zeeland",
+    "native": "Zeeland",
+    "latitude": "51.41629750",
+    "longitude": "3.70280610"
+  }
+]

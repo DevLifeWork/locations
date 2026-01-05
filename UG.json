@@ -1,0 +1,975 @@
+[
+  {
+    "iso2": "314",
+    "name": "Abim",
+    "native": "Abim",
+    "latitude": "2.80475030",
+    "longitude": "33.75097700"
+  },
+  {
+    "iso2": "301",
+    "name": "Adjumani",
+    "native": "Adjumani",
+    "latitude": "3.23712800",
+    "longitude": "31.78582460"
+  },
+  {
+    "iso2": "322",
+    "name": "Agago",
+    "native": "Agago",
+    "latitude": "2.94765980",
+    "longitude": "33.38610570"
+  },
+  {
+    "iso2": "323",
+    "name": "Alebtong",
+    "native": "Alebtong",
+    "latitude": "2.26740650",
+    "longitude": "33.32002260"
+  },
+  {
+    "iso2": "315",
+    "name": "Amolatar",
+    "native": "Amolatar",
+    "latitude": "1.63745960",
+    "longitude": "32.63282290"
+  },
+  {
+    "iso2": "324",
+    "name": "Amudat",
+    "native": "Amudat",
+    "latitude": "1.82619580",
+    "longitude": "34.93126980"
+  },
+  {
+    "iso2": "216",
+    "name": "Amuria",
+    "native": "Briefly",
+    "latitude": "1.98190770",
+    "longitude": "33.65747190"
+  },
+  {
+    "iso2": "316",
+    "name": "Amuru",
+    "native": "Birth",
+    "latitude": "3.12886550",
+    "longitude": "32.10248330"
+  },
+  {
+    "iso2": "302",
+    "name": "Apac",
+    "native": "Apac",
+    "latitude": "1.93372580",
+    "longitude": "32.50180280"
+  },
+  {
+    "iso2": "303",
+    "name": "Arua",
+    "native": "Arua",
+    "latitude": "3.00140960",
+    "longitude": "31.00935270"
+  },
+  {
+    "iso2": "217",
+    "name": "Budaka",
+    "native": "Budak",
+    "latitude": "1.06581900",
+    "longitude": "34.02089310"
+  },
+  {
+    "iso2": "218",
+    "name": "Bududa",
+    "native": "Bududa",
+    "latitude": "1.02718130",
+    "longitude": "34.39078450"
+  },
+  {
+    "iso2": "201",
+    "name": "Bugiri",
+    "native": "Bugiri",
+    "latitude": "0.52072100",
+    "longitude": "33.77506980"
+  },
+  {
+    "iso2": "235",
+    "name": "Bugweri",
+    "native": "Bugwy",
+    "latitude": "0.62425640",
+    "longitude": "33.61543830"
+  },
+  {
+    "iso2": "420",
+    "name": "Buhweju",
+    "native": "Buhwe",
+    "latitude": "-0.32032120",
+    "longitude": "30.31620540"
+  },
+  {
+    "iso2": "117",
+    "name": "Buikwe",
+    "native": "It has been given",
+    "latitude": "0.34057740",
+    "longitude": "33.01077280"
+  },
+  {
+    "iso2": "219",
+    "name": "Bukedea",
+    "native": "Boule",
+    "latitude": "1.37070480",
+    "longitude": "34.14247620"
+  },
+  {
+    "iso2": "118",
+    "name": "Bukomansimbi",
+    "native": "Bukomansimbi",
+    "latitude": "-0.12687030",
+    "longitude": "31.62259520"
+  },
+  {
+    "iso2": "220",
+    "name": "Bukwo",
+    "native": "Bukyo",
+    "latitude": "1.25498480",
+    "longitude": "34.69243240"
+  },
+  {
+    "iso2": "225",
+    "name": "Bulambuli",
+    "native": "Ram",
+    "latitude": "1.34949890",
+    "longitude": "34.27609490"
+  },
+  {
+    "iso2": "416",
+    "name": "Buliisa",
+    "native": "Belies",
+    "latitude": "1.92285630",
+    "longitude": "31.39175650"
+  },
+  {
+    "iso2": "401",
+    "name": "Bundibugyo",
+    "native": "Bundibugyo",
+    "latitude": "0.66059360",
+    "longitude": "30.04310080"
+  },
+  {
+    "iso2": "430",
+    "name": "Bunyangabu",
+    "native": "Bunyangabu",
+    "latitude": "0.48709180",
+    "longitude": "30.20510960"
+  },
+  {
+    "iso2": "402",
+    "name": "Bushenyi",
+    "native": "Bushenyi",
+    "latitude": "-0.48181320",
+    "longitude": "30.16868510"
+  },
+  {
+    "iso2": "202",
+    "name": "Busia",
+    "native": "Busia",
+    "latitude": "0.39171030",
+    "longitude": "34.01601350"
+  },
+  {
+    "iso2": "221",
+    "name": "Butaleja",
+    "native": "Business",
+    "latitude": "0.86124770",
+    "longitude": "33.87796370"
+  },
+  {
+    "iso2": "119",
+    "name": "Butambala",
+    "native": "Get the",
+    "latitude": "0.16426530",
+    "longitude": "32.13523710"
+  },
+  {
+    "iso2": "233",
+    "name": "Butebo",
+    "native": "Butebo",
+    "latitude": "1.19238610",
+    "longitude": "33.89040920"
+  },
+  {
+    "iso2": "120",
+    "name": "Buvuma",
+    "native": "Buvuma",
+    "latitude": "-0.31139270",
+    "longitude": "33.19780600"
+  },
+  {
+    "iso2": "226",
+    "name": "Buyende",
+    "native": "Ring",
+    "latitude": "1.23523800",
+    "longitude": "33.17035330"
+  },
+  {
+    "iso2": "C",
+    "name": "Central",
+    "native": "Central",
+    "latitude": "2.23387120",
+    "longitude": "32.90421390"
+  },
+  {
+    "iso2": "317",
+    "name": "Dokolo",
+    "native": "DOCTORY",
+    "latitude": "1.91008220",
+    "longitude": "33.07963350"
+  },
+  {
+    "iso2": "E",
+    "name": "Eastern",
+    "native": "Eastern",
+    "latitude": "0.42323000",
+    "longitude": "33.17126510"
+  },
+  {
+    "iso2": "121",
+    "name": "Gomba",
+    "native": "Mushroom",
+    "latitude": "0.20426630",
+    "longitude": "31.72917720"
+  },
+  {
+    "iso2": "304",
+    "name": "Gulu",
+    "native": "Cavalry",
+    "latitude": "2.77023900",
+    "longitude": "32.30442730"
+  },
+  {
+    "iso2": "403",
+    "name": "Hoima",
+    "native": "Hoima",
+    "latitude": "1.56619270",
+    "longitude": "31.14809680"
+  },
+  {
+    "iso2": "417",
+    "name": "Ibanda",
+    "native": "Ibanda",
+    "latitude": "-0.06121830",
+    "longitude": "30.49161600"
+  },
+  {
+    "iso2": "203",
+    "name": "Iganga",
+    "native": "Iganga",
+    "latitude": "0.72219110",
+    "longitude": "33.50169350"
+  },
+  {
+    "iso2": "418",
+    "name": "Isingiro",
+    "native": "Isingiro",
+    "latitude": "-0.83886950",
+    "longitude": "30.93565590"
+  },
+  {
+    "iso2": "204",
+    "name": "Jinja",
+    "native": "Jinja",
+    "latitude": "0.57515670",
+    "longitude": "33.28052990"
+  },
+  {
+    "iso2": "318",
+    "name": "Kaabong",
+    "native": "Kaabong",
+    "latitude": "3.65820610",
+    "longitude": "34.21112340"
+  },
+  {
+    "iso2": "404",
+    "name": "Kabale",
+    "native": "Cabal",
+    "latitude": "-1.33596670",
+    "longitude": "30.03688600"
+  },
+  {
+    "iso2": "405",
+    "name": "Kabarole",
+    "native": "Kabarole",
+    "latitude": "0.62124920",
+    "longitude": "30.35254470"
+  },
+  {
+    "iso2": "213",
+    "name": "Kaberamaido",
+    "native": "Kaberamaido",
+    "latitude": "1.68796740",
+    "longitude": "33.11748880"
+  },
+  {
+    "iso2": "427",
+    "name": "Kagadi",
+    "native": "Kagadi",
+    "latitude": "1.02297720",
+    "longitude": "30.83308910"
+  },
+  {
+    "iso2": "428",
+    "name": "Kakumiro",
+    "native": "Kakumiro",
+    "latitude": "0.96249320",
+    "longitude": "31.29037890"
+  },
+  {
+    "iso2": "237",
+    "name": "Kalaki",
+    "native": "Kalaki",
+    "latitude": "1.83271640",
+    "longitude": "33.35404480"
+  },
+  {
+    "iso2": "101",
+    "name": "Kalangala",
+    "native": "Kalangala",
+    "latitude": "-0.61419080",
+    "longitude": "32.37556500"
+  },
+  {
+    "iso2": "222",
+    "name": "Kaliro",
+    "native": "Kaliro",
+    "latitude": "1.08336770",
+    "longitude": "33.48221710"
+  },
+  {
+    "iso2": "122",
+    "name": "Kalungu",
+    "native": "Kalungu",
+    "latitude": "-0.09131310",
+    "longitude": "31.81064650"
+  },
+  {
+    "iso2": "102",
+    "name": "Kampala",
+    "native": "Kampala",
+    "latitude": "0.31771370",
+    "longitude": "32.58135390"
+  },
+  {
+    "iso2": "205",
+    "name": "Kamuli",
+    "native": "Kamuli",
+    "latitude": "0.94224740",
+    "longitude": "33.12630040"
+  },
+  {
+    "iso2": "413",
+    "name": "Kamwenge",
+    "native": "Kamwenge",
+    "latitude": "0.33733170",
+    "longitude": "30.61505550"
+  },
+  {
+    "iso2": "414",
+    "name": "Kanungu",
+    "native": "Kanungu",
+    "latitude": "-0.70639140",
+    "longitude": "29.71429070"
+  },
+  {
+    "iso2": "206",
+    "name": "Kapchorwa",
+    "native": "Kapchorwa",
+    "latitude": "1.33502050",
+    "longitude": "34.39763560"
+  },
+  {
+    "iso2": "236",
+    "name": "Kapelebyong",
+    "native": "Kapelebong",
+    "latitude": "2.19708200",
+    "longitude": "33.77726330"
+  },
+  {
+    "iso2": "335",
+    "name": "Karenga",
+    "native": "Karenga",
+    "latitude": "3.70956830",
+    "longitude": "33.77168320"
+  },
+  {
+    "iso2": "126",
+    "name": "Kasanda",
+    "native": "Kasanda",
+    "latitude": "0.55666700",
+    "longitude": "31.80222200"
+  },
+  {
+    "iso2": "406",
+    "name": "Kasese",
+    "native": "Kasese",
+    "latitude": "0.13104120",
+    "longitude": "30.00479680"
+  },
+  {
+    "iso2": "207",
+    "name": "Katakwi",
+    "native": "Katakwi",
+    "latitude": "1.97310300",
+    "longitude": "34.06414190"
+  },
+  {
+    "iso2": "112",
+    "name": "Kayunga",
+    "native": "Kayunga",
+    "latitude": "0.98601820",
+    "longitude": "32.85357550"
+  },
+  {
+    "iso2": "433",
+    "name": "Kazo",
+    "native": "A tree",
+    "latitude": "0.02560550",
+    "longitude": "30.77762000"
+  },
+  {
+    "iso2": "407",
+    "name": "Kibaale",
+    "native": "Kibaale",
+    "latitude": "0.79083300",
+    "longitude": "31.06333300"
+  },
+  {
+    "iso2": "103",
+    "name": "Kiboga",
+    "native": "Kiboga",
+    "latitude": "0.91485180",
+    "longitude": "31.75089580"
+  },
+  {
+    "iso2": "227",
+    "name": "Kibuku",
+    "native": "Kibuku",
+    "latitude": "1.05737540",
+    "longitude": "33.80561520"
+  },
+  {
+    "iso2": "432",
+    "name": "Kikuube",
+    "native": "It's 100%",
+    "latitude": "1.31028750",
+    "longitude": "31.00017240"
+  },
+  {
+    "iso2": "419",
+    "name": "Kiruhura",
+    "native": "KirUhura",
+    "latitude": "-0.32509080",
+    "longitude": "30.87345990"
+  },
+  {
+    "iso2": "421",
+    "name": "Kiryandongo",
+    "native": "Kiryandongo",
+    "latitude": "1.99357990",
+    "longitude": "32.04981790"
+  },
+  {
+    "iso2": "408",
+    "name": "Kisoro",
+    "native": "Kisoro",
+    "latitude": "-1.19896120",
+    "longitude": "29.67169750"
+  },
+  {
+    "iso2": "434",
+    "name": "Kitagwenda",
+    "native": "Kitagwenda",
+    "latitude": "0.01366530",
+    "longitude": "30.32179080"
+  },
+  {
+    "iso2": "305",
+    "name": "Kitgum",
+    "native": "Kitgum",
+    "latitude": "3.44388450",
+    "longitude": "33.48411720"
+  },
+  {
+    "iso2": "319",
+    "name": "Koboko",
+    "native": "Koboko",
+    "latitude": "3.53511140",
+    "longitude": "30.98482070"
+  },
+  {
+    "iso2": "325",
+    "name": "Kole",
+    "native": "Kole",
+    "latitude": "2.29881580",
+    "longitude": "32.73595220"
+  },
+  {
+    "iso2": "306",
+    "name": "Kotido",
+    "native": "Cotido",
+    "latitude": "2.99518390",
+    "longitude": "34.03421280"
+  },
+  {
+    "iso2": "208",
+    "name": "Kumi",
+    "native": "Kumi",
+    "latitude": "1.45654010",
+    "longitude": "33.92191270"
+  },
+  {
+    "iso2": "333",
+    "name": "Kwania",
+    "native": "For",
+    "latitude": "1.90055310",
+    "longitude": "32.77419860"
+  },
+  {
+    "iso2": "228",
+    "name": "Kween",
+    "native": "Kween",
+    "latitude": "1.35166490",
+    "longitude": "34.56358070"
+  },
+  {
+    "iso2": "123",
+    "name": "Kyankwanzi",
+    "native": "Clean",
+    "latitude": "1.09334700",
+    "longitude": "31.68139240"
+  },
+  {
+    "iso2": "422",
+    "name": "Kyegegwa",
+    "native": "Kyegegwa",
+    "latitude": "0.48221320",
+    "longitude": "31.00020480"
+  },
+  {
+    "iso2": "415",
+    "name": "Kyenjojo",
+    "native": "KYANJOJO",
+    "latitude": "0.64409780",
+    "longitude": "30.65651180"
+  },
+  {
+    "iso2": "125",
+    "name": "Kyotera",
+    "native": "Kyotera",
+    "latitude": "-0.71447020",
+    "longitude": "31.62221370"
+  },
+  {
+    "iso2": "326",
+    "name": "Lamwo",
+    "native": "Lamwo",
+    "latitude": "3.52481250",
+    "longitude": "32.65762730"
+  },
+  {
+    "iso2": "307",
+    "name": "Lira",
+    "native": "Lira",
+    "latitude": "2.24569180",
+    "longitude": "32.89624400"
+  },
+  {
+    "iso2": "229",
+    "name": "Luuka",
+    "native": "Bone",
+    "latitude": "0.81993410",
+    "longitude": "33.32689410"
+  },
+  {
+    "iso2": "104",
+    "name": "Luwero",
+    "native": "Seaweed",
+    "latitude": "0.84093560",
+    "longitude": "32.49352730"
+  },
+  {
+    "iso2": "124",
+    "name": "Lwengo",
+    "native": "Lwengo",
+    "latitude": "-0.44411810",
+    "longitude": "31.39901870"
+  },
+  {
+    "iso2": "114",
+    "name": "Lyantonde",
+    "native": "Lyantonde",
+    "latitude": "-0.25959830",
+    "longitude": "31.18363760"
+  },
+  {
+    "iso2": "336",
+    "name": "Madi-Okollo",
+    "native": "Madi-Ooklo",
+    "latitude": "2.86745110",
+    "longitude": "31.23830880"
+  },
+  {
+    "iso2": "223",
+    "name": "Manafwa",
+    "native": "Inhanish",
+    "latitude": "0.88134680",
+    "longitude": "34.26955070"
+  },
+  {
+    "iso2": "320",
+    "name": "Maracha",
+    "native": "Maracha",
+    "latitude": "3.24784170",
+    "longitude": "30.92791480"
+  },
+  {
+    "iso2": "105",
+    "name": "Masaka",
+    "native": "Masaka",
+    "latitude": "-0.48314200",
+    "longitude": "31.83188950"
+  },
+  {
+    "iso2": "409",
+    "name": "Masindi",
+    "native": "Masindi",
+    "latitude": "1.69175340",
+    "longitude": "31.77375240"
+  },
+  {
+    "iso2": "214",
+    "name": "Mayuge",
+    "native": "Mayuge",
+    "latitude": "-0.20582930",
+    "longitude": "33.58943760"
+  },
+  {
+    "iso2": "209",
+    "name": "Mbale",
+    "native": "Dish",
+    "latitude": "0.97657050",
+    "longitude": "34.20218690"
+  },
+  {
+    "iso2": "410",
+    "name": "Mbarara",
+    "native": "Robbery",
+    "latitude": "-0.60715960",
+    "longitude": "30.65450220"
+  },
+  {
+    "iso2": "423",
+    "name": "Mitooma",
+    "native": "Micooma",
+    "latitude": "-0.60594640",
+    "longitude": "30.00773450"
+  },
+  {
+    "iso2": "115",
+    "name": "Mityana",
+    "native": "Mityana",
+    "latitude": "0.45606860",
+    "longitude": "32.07680240"
+  },
+  {
+    "iso2": "308",
+    "name": "Moroto",
+    "native": "Moroto",
+    "latitude": "2.61564540",
+    "longitude": "34.63998170"
+  },
+  {
+    "iso2": "309",
+    "name": "Moyo",
+    "native": "Moyo",
+    "latitude": "3.66646650",
+    "longitude": "31.75795110"
+  },
+  {
+    "iso2": "106",
+    "name": "Mpigi",
+    "native": "Mpigi",
+    "latitude": "0.12739550",
+    "longitude": "32.25275170"
+  },
+  {
+    "iso2": "107",
+    "name": "Mubende",
+    "native": "The Valley",
+    "latitude": "0.51542790",
+    "longitude": "31.40954760"
+  },
+  {
+    "iso2": "108",
+    "name": "Mukono",
+    "native": "Mukono",
+    "latitude": "0.36089910",
+    "longitude": "32.74465990"
+  },
+  {
+    "iso2": "334",
+    "name": "Nabilatuk",
+    "native": "Nabilatuk",
+    "latitude": "2.03836660",
+    "longitude": "34.58471250"
+  },
+  {
+    "iso2": "311",
+    "name": "Nakapiripirit",
+    "native": "Nakapiripirit Nakapiripirit",
+    "latitude": "1.84899130",
+    "longitude": "34.64254780"
+  },
+  {
+    "iso2": "116",
+    "name": "Nakaseke",
+    "native": "Nakaseke",
+    "latitude": "1.00223730",
+    "longitude": "32.17580870"
+  },
+  {
+    "iso2": "109",
+    "name": "Nakasongola",
+    "native": "Nakasongola",
+    "latitude": "1.32043580",
+    "longitude": "32.48943470"
+  },
+  {
+    "iso2": "230",
+    "name": "Namayingo",
+    "native": "Namayingo",
+    "latitude": "-0.24787870",
+    "longitude": "33.81148020"
+  },
+  {
+    "iso2": "234",
+    "name": "Namisindwa",
+    "native": "Namisindwa",
+    "latitude": "0.86783960",
+    "longitude": "34.38314070"
+  },
+  {
+    "iso2": "224",
+    "name": "Namutumba",
+    "native": "Namutumba",
+    "latitude": "0.88698520",
+    "longitude": "33.66534940"
+  },
+  {
+    "iso2": "327",
+    "name": "Napak",
+    "native": "Mistakes",
+    "latitude": "2.39817270",
+    "longitude": "34.17187850"
+  },
+  {
+    "iso2": "310",
+    "name": "Nebbi",
+    "native": "Nebbi",
+    "latitude": "2.43294060",
+    "longitude": "31.16198880"
+  },
+  {
+    "iso2": "231",
+    "name": "Ngora",
+    "native": "Ngora",
+    "latitude": "1.49888370",
+    "longitude": "33.77292980"
+  },
+  {
+    "iso2": "N",
+    "name": "Northern",
+    "native": "Northern",
+    "latitude": "2.79719800",
+    "longitude": "32.26439490"
+  },
+  {
+    "iso2": "424",
+    "name": "Ntoroko",
+    "native": "Nghoroko",
+    "latitude": "0.99157400",
+    "longitude": "30.38495720"
+  },
+  {
+    "iso2": "411",
+    "name": "Ntungamo",
+    "native": "Ntungamo",
+    "latitude": "-0.95509300",
+    "longitude": "30.30239280"
+  },
+  {
+    "iso2": "328",
+    "name": "Nwoya",
+    "native": "Nwoya",
+    "latitude": "2.52762480",
+    "longitude": "31.87003560"
+  },
+  {
+    "iso2": "337",
+    "name": "Obongi",
+    "native": "You are right",
+    "latitude": "3.36355940",
+    "longitude": "31.53682640"
+  },
+  {
+    "iso2": "331",
+    "name": "Omoro",
+    "native": "Omoro",
+    "latitude": "2.64434480",
+    "longitude": "32.49753420"
+  },
+  {
+    "iso2": "329",
+    "name": "Otuke",
+    "native": "Otuke",
+    "latitude": "2.47843340",
+    "longitude": "33.39335630"
+  },
+  {
+    "iso2": "321",
+    "name": "Oyam",
+    "native": "Oyam",
+    "latitude": "2.34893450",
+    "longitude": "32.42338600"
+  },
+  {
+    "iso2": "312",
+    "name": "Pader",
+    "native": "Wall",
+    "latitude": "2.88760240",
+    "longitude": "32.89628560"
+  },
+  {
+    "iso2": "332",
+    "name": "Pakwach",
+    "native": "Pakwach",
+    "latitude": "2.46071410",
+    "longitude": "31.49417380"
+  },
+  {
+    "iso2": "210",
+    "name": "Pallisa",
+    "native": "Pallisa",
+    "latitude": "1.22007240",
+    "longitude": "33.69148700"
+  },
+  {
+    "iso2": "110",
+    "name": "Rakai",
+    "native": "Rakai",
+    "latitude": "-0.72641630",
+    "longitude": "31.34008350"
+  },
+  {
+    "iso2": "429",
+    "name": "Rubanda",
+    "native": "Public",
+    "latitude": "-1.17320210",
+    "longitude": "29.90033800"
+  },
+  {
+    "iso2": "425",
+    "name": "Rubirizi",
+    "native": "Rubirizi",
+    "latitude": "-0.25579130",
+    "longitude": "29.93650000"
+  },
+  {
+    "iso2": "431",
+    "name": "Rukiga",
+    "native": "Rukiga",
+    "latitude": "-1.14548070",
+    "longitude": "30.05248500"
+  },
+  {
+    "iso2": "412",
+    "name": "Rukungiri",
+    "native": "Rukungiri",
+    "latitude": "-0.69740300",
+    "longitude": "29.89173640"
+  },
+  {
+    "iso2": "435",
+    "name": "Rwampara",
+    "native": "Rwampara",
+    "latitude": "-0.73503090",
+    "longitude": "30.46091310"
+  },
+  {
+    "iso2": "111",
+    "name": "Sembabule",
+    "native": "Sembabule",
+    "latitude": "-0.05367920",
+    "longitude": "31.41014590"
+  },
+  {
+    "iso2": "232",
+    "name": "Serere",
+    "native": "Serene",
+    "latitude": "1.49169890",
+    "longitude": "33.35683680"
+  },
+  {
+    "iso2": "426",
+    "name": "Sheema",
+    "native": "Sheema",
+    "latitude": "-0.59187200",
+    "longitude": "30.37404170"
+  },
+  {
+    "iso2": "215",
+    "name": "Sironko",
+    "native": "Sironko",
+    "latitude": "1.18855350",
+    "longitude": "34.29506740"
+  },
+  {
+    "iso2": "211",
+    "name": "Soroti",
+    "native": "Soroti",
+    "latitude": "1.78790590",
+    "longitude": "33.50073140"
+  },
+  {
+    "iso2": "212",
+    "name": "Tororo",
+    "native": "Tororo",
+    "latitude": "0.74074210",
+    "longitude": "34.10268620"
+  },
+  {
+    "iso2": "113",
+    "name": "Wakiso",
+    "native": "Wakiso",
+    "latitude": "0.37609280",
+    "longitude": "32.45612650"
+  },
+  {
+    "iso2": "W",
+    "name": "Western",
+    "native": "Western",
+    "latitude": "-0.35615210",
+    "longitude": "31.55025600"
+  },
+  {
+    "iso2": "313",
+    "name": "Yumbe",
+    "native": "Hello",
+    "latitude": "3.49141060",
+    "longitude": "31.28591490"
+  },
+  {
+    "iso2": "330",
+    "name": "Zombo",
+    "native": "Vertical",
+    "latitude": "2.52511640",
+    "longitude": "30.88973230"
+  }
+]

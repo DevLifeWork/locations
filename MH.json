@@ -1,0 +1,184 @@
+[
+  {
+    "iso2": "ALL",
+    "name": "Ailinglaplap",
+    "native": "Ailinglaplap",
+    "latitude": "7.50000000",
+    "longitude": "168.73333333"
+  },
+  {
+    "iso2": "ALK",
+    "name": "Ailuk",
+    "native": "Ailuk",
+    "latitude": "10.31666667",
+    "longitude": "169.93333333"
+  },
+  {
+    "iso2": "ARN",
+    "name": "Arno",
+    "native": "Arno",
+    "latitude": "7.08333333",
+    "longitude": "171.70000000"
+  },
+  {
+    "iso2": "AUR",
+    "name": "Aur",
+    "native": "Aur",
+    "latitude": "8.20000000",
+    "longitude": "171.10000000"
+  },
+  {
+    "iso2": "KIL",
+    "name": "Bikini & Kili",
+    "native": "Bikini & Kili",
+    "latitude": "11.60000000",
+    "longitude": "165.40000000"
+  },
+  {
+    "iso2": "EBO",
+    "name": "Ebon",
+    "native": "Ebon",
+    "latitude": "4.63333333",
+    "longitude": "168.71666667"
+  },
+  {
+    "iso2": "ENI",
+    "name": "Enewetak & Ujelang",
+    "native": "Enewetak & Ujelang",
+    "latitude": "11.50000000",
+    "longitude": "162.33333333"
+  },
+  {
+    "iso2": "JAB",
+    "name": "Jabat",
+    "native": "Jabat",
+    "latitude": "7.75000000",
+    "longitude": "168.96666667"
+  },
+  {
+    "iso2": "JAL",
+    "name": "Jaluit",
+    "native": "Jaluit",
+    "latitude": "6.00000000",
+    "longitude": "169.56666667"
+  },
+  {
+    "iso2": "KWA",
+    "name": "Kwajalein",
+    "native": "Kwajalein",
+    "latitude": "8.71666667",
+    "longitude": "167.73333333"
+  },
+  {
+    "iso2": "LAE",
+    "name": "Lae",
+    "native": "Lae",
+    "latitude": "8.93611111",
+    "longitude": "166.23750000"
+  },
+  {
+    "iso2": "LIB",
+    "name": "Lib",
+    "native": "Lib",
+    "latitude": "8.31305556",
+    "longitude": "167.37777778"
+  },
+  {
+    "iso2": "LIK",
+    "name": "Likiep",
+    "native": "Likiep",
+    "latitude": "9.88498000",
+    "longitude": "169.14345000"
+  },
+  {
+    "iso2": "MAJ",
+    "name": "Majuro",
+    "native": "Majuro",
+    "latitude": "7.09180000",
+    "longitude": "171.38020000"
+  },
+  {
+    "iso2": "MAL",
+    "name": "Maloelap",
+    "native": "Maloelap",
+    "latitude": "8.75343611",
+    "longitude": "171.04888889"
+  },
+  {
+    "iso2": "MEJ",
+    "name": "Mejit",
+    "native": "Mejit",
+    "latitude": "10.28333333",
+    "longitude": "170.88333333"
+  },
+  {
+    "iso2": "MIL",
+    "name": "Mili",
+    "native": "Mili",
+    "latitude": "6.12621667",
+    "longitude": "171.97998056"
+  },
+  {
+    "iso2": "NMK",
+    "name": "Namdrik",
+    "native": "Namdrik",
+    "latitude": "5.61666667",
+    "longitude": "168.11666667"
+  },
+  {
+    "iso2": "NMU",
+    "name": "Namu",
+    "native": "Namu",
+    "latitude": "7.98333333",
+    "longitude": "168.17361111"
+  },
+  {
+    "iso2": "L",
+    "name": "Ralik",
+    "native": "Titled",
+    "latitude": "8.23081700",
+    "longitude": "167.79532240"
+  },
+  {
+    "iso2": "T",
+    "name": "Ratak",
+    "native": "Ratak",
+    "latitude": "8.61505500",
+    "longitude": "170.82055470"
+  },
+  {
+    "iso2": "RON",
+    "name": "Rongelap",
+    "native": "Rongelap",
+    "latitude": "11.31666667",
+    "longitude": "166.78333333"
+  },
+  {
+    "iso2": "UJA",
+    "name": "Ujae",
+    "native": "Ujae",
+    "latitude": "9.05000000",
+    "longitude": "165.65000000"
+  },
+  {
+    "iso2": "UTI",
+    "name": "Utrik",
+    "native": "Utrik",
+    "latitude": "11.26730556",
+    "longitude": "169.78426111"
+  },
+  {
+    "iso2": "WTH",
+    "name": "Wotho",
+    "native": "Wotho",
+    "latitude": "10.10000000",
+    "longitude": "165.96666667"
+  },
+  {
+    "iso2": "WTJ",
+    "name": "Wotje",
+    "native": "Wotje",
+    "latitude": "9.43333333",
+    "longitude": "170.01666667"
+  }
+]

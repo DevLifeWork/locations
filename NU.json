@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "14",
+    "name": "Alofi North",
+    "native": "Mightyly",
+    "latitude": "-19.04889770",
+    "longitude": "-169.91909050"
+  },
+  {
+    "iso2": "13",
+    "name": "Alofi South",
+    "native": "Alofa south",
+    "latitude": "-19.05483600",
+    "longitude": "-169.91988460"
+  },
+  {
+    "iso2": "11",
+    "name": "Avatele",
+    "native": "Avatele",
+    "latitude": "-19.12373020",
+    "longitude": "-169.91656780"
+  },
+  {
+    "iso2": "09",
+    "name": "Hakupu",
+    "native": "Afflass",
+    "latitude": "-19.12872750",
+    "longitude": "-169.84921230"
+  },
+  {
+    "iso2": "04",
+    "name": "Hikutavake",
+    "native": "Hikuvake",
+    "latitude": "-18.96563260",
+    "longitude": "-169.88063600"
+  },
+  {
+    "iso2": "07",
+    "name": "Lakepa",
+    "native": "Lake coffee",
+    "latitude": "-19.00964250",
+    "longitude": "-169.81200460"
+  },
+  {
+    "iso2": "08",
+    "name": "Liku",
+    "native": "Liku",
+    "latitude": "-19.05369070",
+    "longitude": "-169.79425910"
+  },
+  {
+    "iso2": "01",
+    "name": "Makefu",
+    "native": "Makeffi",
+    "latitude": "-19.00326180",
+    "longitude": "-169.92047320"
+  },
+  {
+    "iso2": "06",
+    "name": "Mutalau",
+    "native": "Mutalau",
+    "latitude": "-18.96393850",
+    "longitude": "-169.83278630"
+  },
+  {
+    "iso2": "03",
+    "name": "Namukulu",
+    "native": "The hospital",
+    "latitude": "-18.98122750",
+    "longitude": "-169.90294220"
+  },
+  {
+    "iso2": "12",
+    "name": "Tamakautoga",
+    "native": "Tamakautoga",
+    "latitude": "-19.10452400",
+    "longitude": "-169.91738200"
+  },
+  {
+    "iso2": "05",
+    "name": "Toi",
+    "native": "Toi",
+    "latitude": "-18.97376000",
+    "longitude": "-169.86297740"
+  },
+  {
+    "iso2": "02",
+    "name": "Tuapa",
+    "native": "Backplaces",
+    "latitude": "-18.99125070",
+    "longitude": "-169.90920780"
+  },
+  {
+    "iso2": "10",
+    "name": "Vaiea",
+    "native": "Woe",
+    "latitude": "-19.13083580",
+    "longitude": "-169.89380120"
+  }
+]

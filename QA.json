@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "ZA",
+    "name": "Al Daayen",
+    "native": "دايين",
+    "latitude": "25.50974190",
+    "longitude": "51.44226990"
+  },
+  {
+    "iso2": "KH",
+    "name": "Al Khor",
+    "native": "Al Khor",
+    "latitude": "25.68040780",
+    "longitude": "51.49685020"
+  },
+  {
+    "iso2": "RA",
+    "name": "Al Rayyan",
+    "native": "Al Rayyan",
+    "latitude": "24.93047410",
+    "longitude": "50.97768880"
+  },
+  {
+    "iso2": "WA",
+    "name": "Al Wakrah",
+    "native": "واكرا",
+    "latitude": "25.15666230",
+    "longitude": "51.60132120"
+  },
+  {
+    "iso2": "SH",
+    "name": "Al-Shahaniya",
+    "native": "الشهانية",
+    "latitude": "25.37174210",
+    "longitude": "51.22710900"
+  },
+  {
+    "iso2": "DA",
+    "name": "Doha",
+    "native": "الدوحة",
+    "latitude": "25.28544730",
+    "longitude": "51.53103980"
+  },
+  {
+    "iso2": "MS",
+    "name": "Madinat ash Shamal",
+    "native": "مينات آش شوال",
+    "latitude": "26.11827430",
+    "longitude": "51.21572650"
+  },
+  {
+    "iso2": "US",
+    "name": "Umm Salal",
+    "native": "قاعدة أم",
+    "latitude": "25.46476540",
+    "longitude": "51.33839960"
+  }
+]

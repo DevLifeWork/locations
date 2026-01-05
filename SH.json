@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "01",
+    "name": "Alarm Forest",
+    "native": "Alarm Forest",
+    "latitude": "-15.94850430",
+    "longitude": "-5.70281940"
+  },
+  {
+    "iso2": "02",
+    "name": "Blue Hill",
+    "native": "Blue Hill",
+    "latitude": "-15.98013030",
+    "longitude": "-5.74898560"
+  },
+  {
+    "iso2": "03",
+    "name": "Half Tree Hollow",
+    "native": "Half Tree Hollow",
+    "latitude": "-15.93463280",
+    "longitude": "-5.71947320"
+  },
+  {
+    "iso2": "04",
+    "name": "Jamestown",
+    "native": "Jamestown",
+    "latitude": "-15.92883080",
+    "longitude": "-5.72033380"
+  },
+  {
+    "iso2": "05",
+    "name": "Levelwood",
+    "native": "Levelwood",
+    "latitude": "-15.97431290",
+    "longitude": "-5.68057850"
+  },
+  {
+    "iso2": "06",
+    "name": "Longwood",
+    "native": "Longwood",
+    "latitude": "-15.94932880",
+    "longitude": "-5.68586050"
+  },
+  {
+    "iso2": "08",
+    "name": "Saint Paul's",
+    "native": "Saint Paul's",
+    "latitude": "-15.98512670",
+    "longitude": "-5.73809860"
+  },
+  {
+    "iso2": "07",
+    "name": "Sandy Bay",
+    "native": "Sandy Bay",
+    "latitude": "-16.00606010",
+    "longitude": "-5.71270750"
+  }
+]

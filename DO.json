@@ -1,0 +1,296 @@
+[
+  {
+    "iso2": "02",
+    "name": "Azua",
+    "native": "Azua",
+    "latitude": "18.45527090",
+    "longitude": "-70.73809280"
+  },
+  {
+    "iso2": "03",
+    "name": "Baoruco",
+    "native": "Baoruco",
+    "latitude": "18.51402390",
+    "longitude": "-71.33033930"
+  },
+  {
+    "iso2": "04",
+    "name": "Barahona",
+    "native": "Barahona",
+    "latitude": "18.21390660",
+    "longitude": "-71.10437590"
+  },
+  {
+    "iso2": "33",
+    "name": "Cibao Nordeste",
+    "native": "Cibao Nordeste",
+    "latitude": "19.40000000",
+    "longitude": "-69.90000000"
+  },
+  {
+    "iso2": "34",
+    "name": "Cibao Noroeste",
+    "native": "Cibao Noroeste",
+    "latitude": "19.60000000",
+    "longitude": "-71.00000000"
+  },
+  {
+    "iso2": "35",
+    "name": "Cibao Norte",
+    "native": "Cibao Norte",
+    "latitude": "19.50000000",
+    "longitude": "-70.70000000"
+  },
+  {
+    "iso2": "36",
+    "name": "Cibao Sur",
+    "native": "Cibao Sur",
+    "latitude": "19.20000000",
+    "longitude": "-70.50000000"
+  },
+  {
+    "iso2": "05",
+    "name": "Dajabón",
+    "native": "Dajabón",
+    "latitude": "19.54992410",
+    "longitude": "-71.70865140"
+  },
+  {
+    "iso2": "01",
+    "name": "Distrito Nacional",
+    "native": "Distrito Nacional",
+    "latitude": "18.48605750",
+    "longitude": "-69.93121170"
+  },
+  {
+    "iso2": "06",
+    "name": "Duarte",
+    "native": "Duarte",
+    "latitude": "19.28331630",
+    "longitude": "-70.18800550"
+  },
+  {
+    "iso2": "08",
+    "name": "El Seibo",
+    "native": "El Seibo",
+    "latitude": "18.76584960",
+    "longitude": "-69.04066800"
+  },
+  {
+    "iso2": "37",
+    "name": "El Valle",
+    "native": "El Valle",
+    "latitude": "18.80000000",
+    "longitude": "-71.20000000"
+  },
+  {
+    "iso2": "07",
+    "name": "Elías Piña",
+    "native": "Elías Piña",
+    "latitude": "19.03333000",
+    "longitude": "-71.68333000"
+  },
+  {
+    "iso2": "38",
+    "name": "Enriquillo",
+    "native": "Enriquillo",
+    "latitude": "18.20000000",
+    "longitude": "-71.30000000"
+  },
+  {
+    "iso2": "09",
+    "name": "Espaillat",
+    "native": "Espaillat",
+    "latitude": "19.51081260",
+    "longitude": "-70.49188030"
+  },
+  {
+    "iso2": "30",
+    "name": "Hato Mayor",
+    "native": "Hato Mayor",
+    "latitude": "18.70895240",
+    "longitude": "-69.32565240"
+  },
+  {
+    "iso2": "19",
+    "name": "Hermanas Mirabal",
+    "native": "Hermanas Mirabal",
+    "latitude": "19.39576990",
+    "longitude": "-70.38405780"
+  },
+  {
+    "iso2": "39",
+    "name": "Higuamo",
+    "native": "Higuamo",
+    "latitude": "18.70000000",
+    "longitude": "-69.20000000"
+  },
+  {
+    "iso2": "10",
+    "name": "Independencia",
+    "native": "Independencia",
+    "latitude": "18.41558610",
+    "longitude": "-71.63573960"
+  },
+  {
+    "iso2": "11",
+    "name": "La Altagracia",
+    "native": "La Altagracia",
+    "latitude": "18.58808860",
+    "longitude": "-68.60531040"
+  },
+  {
+    "iso2": "12",
+    "name": "La Romana",
+    "native": "La Romana",
+    "latitude": "18.42301370",
+    "longitude": "-68.96611040"
+  },
+  {
+    "iso2": "13",
+    "name": "La Vega",
+    "native": "La Vega",
+    "latitude": "19.22115540",
+    "longitude": "-70.52887530"
+  },
+  {
+    "iso2": "14",
+    "name": "María Trinidad Sánchez",
+    "native": "María Trinidad Sánchez",
+    "latitude": "19.44333040",
+    "longitude": "-69.99908210"
+  },
+  {
+    "iso2": "28",
+    "name": "Monseñor Nouel",
+    "native": "Monseñor Nouel",
+    "latitude": "18.92348010",
+    "longitude": "-70.41572650"
+  },
+  {
+    "iso2": "15",
+    "name": "Monte Cristi",
+    "native": "Monte Cristi",
+    "latitude": "19.71777180",
+    "longitude": "-71.44481130"
+  },
+  {
+    "iso2": "29",
+    "name": "Monte Plata",
+    "native": "Monte Plata",
+    "latitude": "18.80808780",
+    "longitude": "-69.78691460"
+  },
+  {
+    "iso2": "40",
+    "name": "Ozama",
+    "native": "Ozama",
+    "latitude": "18.50000000",
+    "longitude": "-69.90000000"
+  },
+  {
+    "iso2": "16",
+    "name": "Pedernales",
+    "native": "Pedernales",
+    "latitude": "18.09079180",
+    "longitude": "-71.55952470"
+  },
+  {
+    "iso2": "17",
+    "name": "Peravia",
+    "native": "Peravia",
+    "latitude": "18.33095750",
+    "longitude": "-70.37123490"
+  },
+  {
+    "iso2": "18",
+    "name": "Puerto Plata",
+    "native": "Puerto Plata",
+    "latitude": "19.72252340",
+    "longitude": "-70.72083380"
+  },
+  {
+    "iso2": "20",
+    "name": "Samaná",
+    "native": "Samaná",
+    "latitude": "19.20583710",
+    "longitude": "-69.33629490"
+  },
+  {
+    "iso2": "21",
+    "name": "San Cristóbal",
+    "native": "San Cristóbal",
+    "latitude": "18.41804140",
+    "longitude": "-70.10658490"
+  },
+  {
+    "iso2": "31",
+    "name": "San José de Ocoa",
+    "native": "San José de Ocoa",
+    "latitude": "18.54385800",
+    "longitude": "-70.50418160"
+  },
+  {
+    "iso2": "22",
+    "name": "San Juan",
+    "native": "San Juan",
+    "latitude": "18.87967000",
+    "longitude": "-71.28627060"
+  },
+  {
+    "iso2": "23",
+    "name": "San Pedro de Macorís",
+    "native": "San Pedro de Macorís",
+    "latitude": "18.46266000",
+    "longitude": "-69.30512340"
+  },
+  {
+    "iso2": "24",
+    "name": "Sánchez Ramírez",
+    "native": "Sánchez Ramírez",
+    "latitude": "19.01761470",
+    "longitude": "-70.14483510"
+  },
+  {
+    "iso2": "25",
+    "name": "Santiago",
+    "native": "Santiago",
+    "latitude": "19.33638900",
+    "longitude": "-70.95212770"
+  },
+  {
+    "iso2": "26",
+    "name": "Santiago Rodríguez",
+    "native": "Santiago Rodríguez",
+    "latitude": "19.36907290",
+    "longitude": "-71.35238080"
+  },
+  {
+    "iso2": "32",
+    "name": "Santo Domingo",
+    "native": "Santo Domingo",
+    "latitude": "18.56385430",
+    "longitude": "-69.85316920"
+  },
+  {
+    "iso2": "41",
+    "name": "Valdesia",
+    "native": "Valdesia",
+    "latitude": "18.40000000",
+    "longitude": "-70.30000000"
+  },
+  {
+    "iso2": "27",
+    "name": "Valverde",
+    "native": "Valverde",
+    "latitude": "19.59556620",
+    "longitude": "-71.03039740"
+  },
+  {
+    "iso2": "42",
+    "name": "Yuma",
+    "native": "Yuma",
+    "latitude": "18.60000000",
+    "longitude": "-68.70000000"
+  }
+]

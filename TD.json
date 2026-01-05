@@ -1,0 +1,163 @@
+[
+  {
+    "iso2": "BG",
+    "name": "Bahr el Gazel",
+    "native": "Bahr El Gazel",
+    "latitude": "14.46824680",
+    "longitude": "16.94168360"
+  },
+  {
+    "iso2": "BA",
+    "name": "Batha",
+    "native": "Batha",
+    "latitude": "13.83677310",
+    "longitude": "18.96498060"
+  },
+  {
+    "iso2": "BO",
+    "name": "Borkou",
+    "native": "Borkou",
+    "latitude": "17.26581290",
+    "longitude": "18.36952880"
+  },
+  {
+    "iso2": "CB",
+    "name": "Chari-Baguirmi",
+    "native": "Chari-baguirmi",
+    "latitude": "11.33453480",
+    "longitude": "16.28843110"
+  },
+  {
+    "iso2": "EE",
+    "name": "Ennedi-Est",
+    "native": "Ennedi-Est",
+    "latitude": "17.62197370",
+    "longitude": "23.31336760"
+  },
+  {
+    "iso2": "EO",
+    "name": "Ennedi-Ouest",
+    "native": "Ennedi-Ouest",
+    "latitude": "18.16368030",
+    "longitude": "21.50827090"
+  },
+  {
+    "iso2": "GR",
+    "name": "Guéra",
+    "native": "Guéra",
+    "latitude": "11.67538170",
+    "longitude": "18.49100310"
+  },
+  {
+    "iso2": "HL",
+    "name": "Hadjer-Lamis",
+    "native": "Hadjer-lamis",
+    "latitude": "12.69039060",
+    "longitude": "16.33526480"
+  },
+  {
+    "iso2": "KA",
+    "name": "Kanem",
+    "native": "Kanem",
+    "latitude": "15.22643980",
+    "longitude": "15.31511910"
+  },
+  {
+    "iso2": "LC",
+    "name": "Lac",
+    "native": "Lac",
+    "latitude": "13.58208270",
+    "longitude": "14.37883290"
+  },
+  {
+    "iso2": "LO",
+    "name": "Logone Occidental",
+    "native": "Logone Occidental",
+    "latitude": "8.77956370",
+    "longitude": "15.91267490"
+  },
+  {
+    "iso2": "LR",
+    "name": "Logone Oriental",
+    "native": "Logone Oriental",
+    "latitude": "8.20471520",
+    "longitude": "16.47018100"
+  },
+  {
+    "iso2": "MA",
+    "name": "Mandoul",
+    "native": "Mandall",
+    "latitude": "8.72751000",
+    "longitude": "17.58417710"
+  },
+  {
+    "iso2": "ME",
+    "name": "Mayo-Kebbi Est",
+    "native": "Micha-cube EST",
+    "latitude": "10.12661800",
+    "longitude": "15.81834500"
+  },
+  {
+    "iso2": "MO",
+    "name": "Mayo-Kebbi Ouest",
+    "native": "Mayo-kebbi Oust",
+    "latitude": "9.26403830",
+    "longitude": "14.71515980"
+  },
+  {
+    "iso2": "MC",
+    "name": "Moyen-Chari",
+    "native": "Moyen-Chari",
+    "latitude": "9.44077680",
+    "longitude": "18.81609270"
+  },
+  {
+    "iso2": "ND",
+    "name": "N'Djamena",
+    "native": "N'Djamena",
+    "latitude": "12.11915430",
+    "longitude": "15.05027580"
+  },
+  {
+    "iso2": "OD",
+    "name": "Ouaddaï",
+    "native": "Ouaddaï",
+    "latitude": "13.46135690",
+    "longitude": "21.28844500"
+  },
+  {
+    "iso2": "SA",
+    "name": "Salamat",
+    "native": "Merci",
+    "latitude": "10.75755960",
+    "longitude": "20.69341160"
+  },
+  {
+    "iso2": "SI",
+    "name": "Sila",
+    "native": "Ils sont",
+    "latitude": "12.11786000",
+    "longitude": "21.44588480"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tandjilé",
+    "native": "Dentaire",
+    "latitude": "9.57130510",
+    "longitude": "16.52949560"
+  },
+  {
+    "iso2": "TI",
+    "name": "Tibesti",
+    "native": "Tibesti",
+    "latitude": "21.40073910",
+    "longitude": "17.47427630"
+  },
+  {
+    "iso2": "WF",
+    "name": "Wadi Fira",
+    "native": "Wadi Fira",
+    "latitude": "15.01914490",
+    "longitude": "21.46731900"
+  }
+]

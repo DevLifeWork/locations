@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "C",
+    "name": "Centrale",
+    "native": "Central",
+    "latitude": "8.60711300",
+    "longitude": "1.04585540"
+  },
+  {
+    "iso2": "K",
+    "name": "Kara",
+    "native": "Kara",
+    "latitude": "9.54111100",
+    "longitude": "0.78760180"
+  },
+  {
+    "iso2": "M",
+    "name": "Maritime",
+    "native": "Maritime",
+    "latitude": "6.51751770",
+    "longitude": "1.20458050"
+  },
+  {
+    "iso2": "P",
+    "name": "Plateaux",
+    "native": "Plateaux",
+    "latitude": "7.45050100",
+    "longitude": "1.08927020"
+  },
+  {
+    "iso2": "S",
+    "name": "Savanes",
+    "native": "Savanes",
+    "latitude": "10.51155900",
+    "longitude": "0.46537510"
+  }
+]

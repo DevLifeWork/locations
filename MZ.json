@@ -1,0 +1,79 @@
+[
+  {
+    "iso2": "P",
+    "name": "Cabo Delgado",
+    "native": "Cabo Delgado",
+    "latitude": "-12.42549420",
+    "longitude": "39.41687430"
+  },
+  {
+    "iso2": "G",
+    "name": "Gaza",
+    "native": "Gaza",
+    "latitude": "-23.32839800",
+    "longitude": "32.80660570"
+  },
+  {
+    "iso2": "I",
+    "name": "Inhambane",
+    "native": "Inhambane",
+    "latitude": "-22.77911600",
+    "longitude": "34.56617410"
+  },
+  {
+    "iso2": "B",
+    "name": "Manica",
+    "native": "Manga",
+    "latitude": "-19.04009950",
+    "longitude": "33.43181370"
+  },
+  {
+    "iso2": "L",
+    "name": "Maputo",
+    "native": "Maputo",
+    "latitude": "-25.54451670",
+    "longitude": "32.45787530"
+  },
+  {
+    "iso2": "MPM",
+    "name": "Maputo",
+    "native": "Maputo",
+    "latitude": "-25.54451670",
+    "longitude": "32.45787530"
+  },
+  {
+    "iso2": "N",
+    "name": "Nampula",
+    "native": "Nampula",
+    "latitude": "-14.96696900",
+    "longitude": "39.27077520"
+  },
+  {
+    "iso2": "A",
+    "name": "Niassa",
+    "native": "Niassa",
+    "latitude": "-13.06385770",
+    "longitude": "36.46699640"
+  },
+  {
+    "iso2": "S",
+    "name": "Sofala",
+    "native": "Sofala",
+    "latitude": "-19.07716660",
+    "longitude": "34.71648040"
+  },
+  {
+    "iso2": "T",
+    "name": "Tete",
+    "native": "Tete",
+    "latitude": "-15.52051930",
+    "longitude": "32.76827420"
+  },
+  {
+    "iso2": "Q",
+    "name": "Zambezia",
+    "native": "Zambeze",
+    "latitude": "-16.64601780",
+    "longitude": "36.99193200"
+  }
+]

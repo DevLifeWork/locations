@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "AB",
+    "name": "Abidjan",
+    "native": "Abidjan",
+    "latitude": "5.35995170",
+    "longitude": "-4.00825630"
+  },
+  {
+    "iso2": "BS",
+    "name": "Bas-Sassandra",
+    "native": "Bas-Sassandra",
+    "latitude": "5.27983560",
+    "longitude": "-6.15269850"
+  },
+  {
+    "iso2": "CM",
+    "name": "Comoé",
+    "native": "Comoé",
+    "latitude": "6.22190790",
+    "longitude": "-4.60727990"
+  },
+  {
+    "iso2": "DN",
+    "name": "Denguélé",
+    "native": "Denguélé",
+    "latitude": "48.07077630",
+    "longitude": "-68.56093410"
+  },
+  {
+    "iso2": "GD",
+    "name": "Gôh-Djiboua",
+    "native": "Gôh-Djiboua",
+    "latitude": "5.87113930",
+    "longitude": "-5.56172790"
+  },
+  {
+    "iso2": "LC",
+    "name": "Lacs",
+    "native": "Lacs",
+    "latitude": "48.19801690",
+    "longitude": "-80.45644120"
+  },
+  {
+    "iso2": "LG",
+    "name": "Lagunes",
+    "native": "Tombé en panne",
+    "latitude": "5.88273340",
+    "longitude": "-4.23333550"
+  },
+  {
+    "iso2": "MG",
+    "name": "Montagnes",
+    "native": "Montagnes",
+    "latitude": "6.88716640",
+    "longitude": "-9.10706440"
+  },
+  {
+    "iso2": "SM",
+    "name": "Sassandra-Marahoué",
+    "native": "Sassandra-Marahoué",
+    "latitude": "6.88033480",
+    "longitude": "-6.23759470"
+  },
+  {
+    "iso2": "SV",
+    "name": "Savanes",
+    "native": "Savanes",
+    "latitude": "9.63735270",
+    "longitude": "-6.70071860"
+  },
+  {
+    "iso2": "VB",
+    "name": "Vallée du Bandama",
+    "native": "Vallée du Bandama",
+    "latitude": "8.27897800",
+    "longitude": "-4.89356270"
+  },
+  {
+    "iso2": "WR",
+    "name": "Woroba",
+    "native": "Ver",
+    "latitude": "8.24913720",
+    "longitude": "-6.92091350"
+  },
+  {
+    "iso2": "YM",
+    "name": "Yamoussoukro",
+    "native": "Yamoussoukro",
+    "latitude": "6.82762280",
+    "longitude": "-5.28934330"
+  },
+  {
+    "iso2": "ZZ",
+    "name": "Zanzan",
+    "native": "Zanzan",
+    "latitude": "8.82079040",
+    "longitude": "-3.41955270"
+  }
+]

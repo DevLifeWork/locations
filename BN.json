@@ -1,0 +1,30 @@
+[
+  {
+    "iso2": "BE",
+    "name": "Belait",
+    "native": "Belait",
+    "latitude": "4.43499380",
+    "longitude": "114.49465240"
+  },
+  {
+    "iso2": "BM",
+    "name": "Brunei-Muara",
+    "native": "Brunei-Muara",
+    "latitude": "4.97520980",
+    "longitude": "114.93676630"
+  },
+  {
+    "iso2": "TE",
+    "name": "Temburong",
+    "native": "Temburong",
+    "latitude": "4.62918400",
+    "longitude": "115.16344080"
+  },
+  {
+    "iso2": "TU",
+    "name": "Tutong",
+    "native": "Tutong",
+    "latitude": "4.68268100",
+    "longitude": "114.65627060"
+  }
+]

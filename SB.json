@@ -1,0 +1,72 @@
+[
+  {
+    "iso2": "CE",
+    "name": "Central",
+    "native": "Central",
+    "latitude": "-8.98333350",
+    "longitude": "159.75000000"
+  },
+  {
+    "iso2": "CH",
+    "name": "Choiseul",
+    "native": "Choiseul",
+    "latitude": "-7.00917560",
+    "longitude": "156.92395320"
+  },
+  {
+    "iso2": "GU",
+    "name": "Guadalcanal",
+    "native": "Guadalcanal",
+    "latitude": "-9.59842090",
+    "longitude": "160.14851170"
+  },
+  {
+    "iso2": "CT",
+    "name": "Honiara",
+    "native": "Honeycomb",
+    "latitude": "-9.43779750",
+    "longitude": "159.96241750"
+  },
+  {
+    "iso2": "IS",
+    "name": "Isabel",
+    "native": "Isabel",
+    "latitude": "-7.99999990",
+    "longitude": "158.99999990"
+  },
+  {
+    "iso2": "MK",
+    "name": "Makira-Ulawa",
+    "native": "Missing up",
+    "latitude": "-10.28352570",
+    "longitude": "161.72807310"
+  },
+  {
+    "iso2": "ML",
+    "name": "Malaita",
+    "native": "Malaita",
+    "latitude": "-8.95516870",
+    "longitude": "160.95144130"
+  },
+  {
+    "iso2": "RB",
+    "name": "Rennell and Bellona",
+    "native": "Rennell and Bellona",
+    "latitude": "-12.11342660",
+    "longitude": "160.31705230"
+  },
+  {
+    "iso2": "TE",
+    "name": "Temotu",
+    "native": "Temotu",
+    "latitude": "-10.88913220",
+    "longitude": "166.23103500"
+  },
+  {
+    "iso2": "WE",
+    "name": "Western",
+    "native": "Western",
+    "latitude": "-7.81666670",
+    "longitude": "156.68398800"
+  }
+]

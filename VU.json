@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "MAP",
+    "name": "Malampa",
+    "native": "Malampa",
+    "latitude": "-16.29750000",
+    "longitude": "167.81037160"
+  },
+  {
+    "iso2": "PAM",
+    "name": "Penama",
+    "native": "Penama",
+    "latitude": "-15.21166660",
+    "longitude": "167.93603190"
+  },
+  {
+    "iso2": "SAM",
+    "name": "Sanma",
+    "native": "Sanma",
+    "latitude": "-15.15813400",
+    "longitude": "166.93938650"
+  },
+  {
+    "iso2": "SEE",
+    "name": "Shefa",
+    "native": "Shefa",
+    "latitude": "-17.32839670",
+    "longitude": "168.25473160"
+  },
+  {
+    "iso2": "TAE",
+    "name": "Tafea",
+    "native": "Tafea",
+    "latitude": "-19.37060340",
+    "longitude": "169.67524280"
+  },
+  {
+    "iso2": "TOB",
+    "name": "Torba",
+    "native": "Torba",
+    "latitude": "-13.66441350",
+    "longitude": "167.17416360"
+  }
+]

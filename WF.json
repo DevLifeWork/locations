@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "AL",
+    "name": "Alo",
+    "native": "Alo",
+    "latitude": "-14.30938056",
+    "longitude": "-178.12355000"
+  },
+  {
+    "iso2": "SG",
+    "name": "Sigave",
+    "native": "Sigavé",
+    "latitude": "-14.29610000",
+    "longitude": "-178.15850000"
+  },
+  {
+    "iso2": "UV",
+    "name": "Uvea",
+    "native": "ʻUvea",
+    "latitude": "-13.28333333",
+    "longitude": "-176.20000000"
+  }
+]

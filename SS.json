@@ -1,0 +1,72 @@
+[
+  {
+    "iso2": "EC",
+    "name": "Central Equatoria",
+    "native": "Central Equatoria",
+    "latitude": "5.00000000",
+    "longitude": "31.50000000"
+  },
+  {
+    "iso2": "EE",
+    "name": "Eastern Equatoria",
+    "native": "Eastern Equatoria",
+    "latitude": "5.28393200",
+    "longitude": "33.59123290"
+  },
+  {
+    "iso2": "JG",
+    "name": "Jonglei State",
+    "native": "Jonglei State",
+    "latitude": "8.00000000",
+    "longitude": "32.00000000"
+  },
+  {
+    "iso2": "LK",
+    "name": "Lakes",
+    "native": "Lakes",
+    "latitude": "6.75267160",
+    "longitude": "30.09484290"
+  },
+  {
+    "iso2": "BN",
+    "name": "Northern Bahr el Ghazal",
+    "native": "Northern Bahr el Ghazal",
+    "latitude": "9.00000000",
+    "longitude": "27.00000000"
+  },
+  {
+    "iso2": "UY",
+    "name": "Unity",
+    "native": "Unity",
+    "latitude": "8.45825250",
+    "longitude": "29.95605470"
+  },
+  {
+    "iso2": "NU",
+    "name": "Upper Nile",
+    "native": "Upper Nile",
+    "latitude": "9.00000000",
+    "longitude": "33.00000000"
+  },
+  {
+    "iso2": "WR",
+    "name": "Warrap",
+    "native": "Warrap",
+    "latitude": "7.91326880",
+    "longitude": "28.95881410"
+  },
+  {
+    "iso2": "BW",
+    "name": "Western Bahr el Ghazal",
+    "native": "Western bahr el ghazal",
+    "latitude": "8.54555550",
+    "longitude": "25.22245040"
+  },
+  {
+    "iso2": "EW",
+    "name": "Western Equatoria",
+    "native": "Western Equatoria",
+    "latitude": "5.53812150",
+    "longitude": "29.14951180"
+  }
+]

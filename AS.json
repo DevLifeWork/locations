@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "02",
+    "name": "Eastern",
+    "native": "Eastern",
+    "latitude": "-14.27824020",
+    "longitude": "-170.62432270"
+  },
+  {
+    "iso2": "03",
+    "name": "Manuʻa",
+    "native": "Injury",
+    "latitude": "-14.21460500",
+    "longitude": "-169.53346500"
+  },
+  {
+    "iso2": "05",
+    "name": "Rose",
+    "native": "Rose",
+    "latitude": "-14.54248650",
+    "longitude": "-168.16374450"
+  },
+  {
+    "iso2": "04",
+    "name": "Swains",
+    "native": "Swains",
+    "latitude": "-11.05290400",
+    "longitude": "-171.07673490"
+  },
+  {
+    "iso2": "01",
+    "name": "Western",
+    "native": "Western",
+    "latitude": "-14.33230750",
+    "longitude": "-170.79613340"
+  }
+]

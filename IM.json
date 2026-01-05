@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "01",
+    "name": "Ayre",
+    "native": "Ayre",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  },
+  {
+    "iso2": "02",
+    "name": "Garff",
+    "native": "Garff",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  },
+  {
+    "iso2": "03",
+    "name": "Glenfaba",
+    "native": "Glenfaba",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  },
+  {
+    "iso2": "04",
+    "name": "Michael",
+    "native": "Michael",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  },
+  {
+    "iso2": "05",
+    "name": "Middle",
+    "native": "Middle",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  },
+  {
+    "iso2": "06",
+    "name": "Rushen",
+    "native": "Rush",
+    "latitude": "54.23592070",
+    "longitude": "-4.51476690"
+  }
+]

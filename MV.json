@@ -1,0 +1,149 @@
+[
+  {
+    "iso2": "01",
+    "name": "Addu",
+    "native": "ދުޢާ",
+    "latitude": "-0.64149350",
+    "longitude": "73.16299780"
+  },
+  {
+    "iso2": "02",
+    "name": "Alif Alif",
+    "native": "އަލީފް އަލީފް",
+    "latitude": "4.43892360",
+    "longitude": "72.87168540"
+  },
+  {
+    "iso2": "00",
+    "name": "Alif Dhaal",
+    "native": "އަލީފް ދަލް",
+    "latitude": "3.61230260",
+    "longitude": "72.85566300"
+  },
+  {
+    "iso2": "20",
+    "name": "Baa",
+    "native": "ބ އަތޮޅު",
+    "latitude": "5.13333333",
+    "longitude": "72.95000000"
+  },
+  {
+    "iso2": "17",
+    "name": "Dhaalu",
+    "native": "ދައުލޫ",
+    "latitude": "2.84734540",
+    "longitude": "72.90295260"
+  },
+  {
+    "iso2": "14",
+    "name": "Faafu",
+    "native": "ފައު",
+    "latitude": "3.13149090",
+    "longitude": "72.88435670"
+  },
+  {
+    "iso2": "27",
+    "name": "Gaafu Alif",
+    "native": "އެ ސުވާލު އަލިފް",
+    "latitude": "0.98295270",
+    "longitude": "73.27809390"
+  },
+  {
+    "iso2": "28",
+    "name": "Gaafu Dhaalu",
+    "native": "އެމީހުންނަށް ވާރުތަވާ ސުވާލު",
+    "latitude": "0.30417830",
+    "longitude": "73.21247460"
+  },
+  {
+    "iso2": "29",
+    "name": "Gnaviyani",
+    "native": "ގްނާވިއަން",
+    "latitude": "-0.20532640",
+    "longitude": "73.25698680"
+  },
+  {
+    "iso2": "07",
+    "name": "Haa Alif",
+    "native": "ހާ އަލިފް",
+    "latitude": "7.06072960",
+    "longitude": "72.98966280"
+  },
+  {
+    "iso2": "23",
+    "name": "Haa Dhaalu",
+    "native": "އޭނާއަށް ވާރުތަވާށިއެވެ .",
+    "latitude": "6.44990100",
+    "longitude": "72.62648990"
+  },
+  {
+    "iso2": "26",
+    "name": "Kaafu",
+    "native": "ކައިފީ",
+    "latitude": "4.35429900",
+    "longitude": "73.57600320"
+  },
+  {
+    "iso2": "05",
+    "name": "Laamu",
+    "native": "ސަރުކާރު",
+    "latitude": "1.88994180",
+    "longitude": "73.31400270"
+  },
+  {
+    "iso2": "03",
+    "name": "Lhaviyani",
+    "native": "ލަހަވާނީ",
+    "latitude": "5.39925440",
+    "longitude": "73.52739240"
+  },
+  {
+    "iso2": "MLE",
+    "name": "Malé",
+    "native": "ކުޑަ",
+    "latitude": "4.17798790",
+    "longitude": "73.51073870"
+  },
+  {
+    "iso2": "12",
+    "name": "Meemu",
+    "native": "މީމު",
+    "latitude": "2.78780940",
+    "longitude": "73.53429870"
+  },
+  {
+    "iso2": "25",
+    "name": "Noonu",
+    "native": "ނޫނޫނެވެ",
+    "latitude": "5.78675500",
+    "longitude": "73.41843360"
+  },
+  {
+    "iso2": "13",
+    "name": "Raa",
+    "native": "ރާ",
+    "latitude": "5.66094850",
+    "longitude": "72.76816450"
+  },
+  {
+    "iso2": "24",
+    "name": "Shaviyani",
+    "native": "ލޮނު",
+    "latitude": "6.33229970",
+    "longitude": "73.23246350"
+  },
+  {
+    "iso2": "08",
+    "name": "Thaa",
+    "native": "ތައާ",
+    "latitude": "2.14616550",
+    "longitude": "73.02882450"
+  },
+  {
+    "iso2": "04",
+    "name": "Vaavu",
+    "native": "ހެދުން",
+    "latitude": "3.61524920",
+    "longitude": "73.58699860"
+  }
+]

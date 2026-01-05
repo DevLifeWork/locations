@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "BA",
+    "name": "Bafatá",
+    "native": "Bafatá",
+    "latitude": "12.17352430",
+    "longitude": "-14.65295200"
+  },
+  {
+    "iso2": "BM",
+    "name": "Biombo",
+    "native": "Biombo",
+    "latitude": "11.88167580",
+    "longitude": "-15.77844960"
+  },
+  {
+    "iso2": "BS",
+    "name": "Bissau",
+    "native": "Bissau",
+    "latitude": "11.85000000",
+    "longitude": "-15.56666667"
+  },
+  {
+    "iso2": "BL",
+    "name": "Bolama",
+    "native": "Garoto",
+    "latitude": "11.27950640",
+    "longitude": "-16.02944250"
+  },
+  {
+    "iso2": "CA",
+    "name": "Cacheu",
+    "native": "Cache",
+    "latitude": "12.19543310",
+    "longitude": "-16.09918950"
+  },
+  {
+    "iso2": "GA",
+    "name": "Gabú",
+    "native": "Gabú",
+    "latitude": "12.11703510",
+    "longitude": "-14.17625060"
+  },
+  {
+    "iso2": "L",
+    "name": "Leste",
+    "native": "Leste",
+    "latitude": "12.17000000",
+    "longitude": "-14.37000000"
+  },
+  {
+    "iso2": "N",
+    "name": "Norte",
+    "native": "Norte",
+    "latitude": "7.87218110",
+    "longitude": "123.88577470"
+  },
+  {
+    "iso2": "OI",
+    "name": "Oio",
+    "native": "Oio",
+    "latitude": "12.28760920",
+    "longitude": "-15.33876580"
+  },
+  {
+    "iso2": "QU",
+    "name": "Quinara",
+    "native": "Quinara",
+    "latitude": "11.63401140",
+    "longitude": "-15.09526850"
+  },
+  {
+    "iso2": "S",
+    "name": "Sul",
+    "native": "No",
+    "latitude": "11.40882130",
+    "longitude": "-16.00424940"
+  },
+  {
+    "iso2": "TO",
+    "name": "Tombali",
+    "native": "Tombali",
+    "latitude": "11.29810820",
+    "longitude": "-15.11701040"
+  }
+]

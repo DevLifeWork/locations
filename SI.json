@@ -1,0 +1,1486 @@
+[
+  {
+    "iso2": "001",
+    "name": "Ajdovščina",
+    "native": "Ajdovščina",
+    "latitude": "45.88707760",
+    "longitude": "13.90428180"
+  },
+  {
+    "iso2": "213",
+    "name": "Ankaran",
+    "native": "Ankaran",
+    "latitude": "45.57845100",
+    "longitude": "13.73691740"
+  },
+  {
+    "iso2": "195",
+    "name": "Apače",
+    "native": "Apače",
+    "latitude": "46.69746790",
+    "longitude": "15.91025340"
+  },
+  {
+    "iso2": "002",
+    "name": "Beltinci",
+    "native": "Beltinci",
+    "latitude": "46.60791530",
+    "longitude": "16.23651270"
+  },
+  {
+    "iso2": "148",
+    "name": "Benedikt",
+    "native": "Benedikt",
+    "latitude": "46.61558410",
+    "longitude": "15.89572810"
+  },
+  {
+    "iso2": "149",
+    "name": "Bistrica ob Sotli",
+    "native": "Bistrica ob Sotli",
+    "latitude": "46.05655790",
+    "longitude": "15.66259470"
+  },
+  {
+    "iso2": "003",
+    "name": "Bled",
+    "native": "Meledo",
+    "latitude": "46.36832660",
+    "longitude": "14.11457980"
+  },
+  {
+    "iso2": "150",
+    "name": "Bloke",
+    "native": "Bloke",
+    "latitude": "45.77281410",
+    "longitude": "14.50634590"
+  },
+  {
+    "iso2": "004",
+    "name": "Bohinj",
+    "native": "Bohinj",
+    "latitude": "46.30203360",
+    "longitude": "13.90901550"
+  },
+  {
+    "iso2": "005",
+    "name": "Borovnica",
+    "native": "Borovnica",
+    "latitude": "45.90445250",
+    "longitude": "14.38241890"
+  },
+  {
+    "iso2": "006",
+    "name": "Bovec",
+    "native": "Bovec",
+    "latitude": "46.33804950",
+    "longitude": "13.55241740"
+  },
+  {
+    "iso2": "151",
+    "name": "Braslovče",
+    "native": "Braslovče",
+    "latitude": "46.28361920",
+    "longitude": "15.04183200"
+  },
+  {
+    "iso2": "007",
+    "name": "Brda",
+    "native": "Hribi",
+    "latitude": "46.01620190",
+    "longitude": "13.54891020"
+  },
+  {
+    "iso2": "009",
+    "name": "Brežice",
+    "native": "Brežice",
+    "latitude": "45.90410960",
+    "longitude": "15.59436390"
+  },
+  {
+    "iso2": "008",
+    "name": "Brezovica",
+    "native": "Brezovica",
+    "latitude": "45.94803240",
+    "longitude": "14.41803360"
+  },
+  {
+    "iso2": "152",
+    "name": "Cankova",
+    "native": "Cankova",
+    "latitude": "46.71823700",
+    "longitude": "16.01972220"
+  },
+  {
+    "iso2": "011",
+    "name": "Celje",
+    "native": "Celje",
+    "latitude": "46.22938890",
+    "longitude": "15.26168280"
+  },
+  {
+    "iso2": "012",
+    "name": "Cerklje na Gorenjskem",
+    "native": "Cerklje na Gorenjskem",
+    "latitude": "46.25170540",
+    "longitude": "14.48579790"
+  },
+  {
+    "iso2": "013",
+    "name": "Cerknica",
+    "native": "Cerknica",
+    "latitude": "45.79365780",
+    "longitude": "14.36188300"
+  },
+  {
+    "iso2": "014",
+    "name": "Cerkno",
+    "native": "Cerkno",
+    "latitude": "46.12884140",
+    "longitude": "13.98940270"
+  },
+  {
+    "iso2": "153",
+    "name": "Cerkvenjak",
+    "native": "Cerkvenjak",
+    "latitude": "46.56707110",
+    "longitude": "15.94297530"
+  },
+  {
+    "iso2": "196",
+    "name": "Cirkulane",
+    "native": "Cirkulane",
+    "latitude": "46.34380750",
+    "longitude": "15.99447240"
+  },
+  {
+    "iso2": "015",
+    "name": "Črenšovci",
+    "native": "Črenšovci",
+    "latitude": "46.57200290",
+    "longitude": "16.28773460"
+  },
+  {
+    "iso2": "016",
+    "name": "Črna na Koroškem",
+    "native": "Črna na Koroškem",
+    "latitude": "46.47045290",
+    "longitude": "14.84999980"
+  },
+  {
+    "iso2": "017",
+    "name": "Črnomelj",
+    "native": "Črnomelj",
+    "latitude": "45.57009650",
+    "longitude": "15.19233240"
+  },
+  {
+    "iso2": "018",
+    "name": "Destrnik",
+    "native": "Destrnik",
+    "latitude": "46.49223680",
+    "longitude": "15.87779560"
+  },
+  {
+    "iso2": "019",
+    "name": "Divača",
+    "native": "Reduktor",
+    "latitude": "45.68060690",
+    "longitude": "13.97203120"
+  },
+  {
+    "iso2": "154",
+    "name": "Dobje",
+    "native": "Dobje",
+    "latitude": "46.13700370",
+    "longitude": "15.39412900"
+  },
+  {
+    "iso2": "020",
+    "name": "Dobrepolje",
+    "native": "Dobrepolje",
+    "latitude": "45.80975280",
+    "longitude": "14.74256570"
+  },
+  {
+    "iso2": "155",
+    "name": "Dobrna",
+    "native": "Dobrna",
+    "latitude": "46.33561410",
+    "longitude": "15.22597320"
+  },
+  {
+    "iso2": "021",
+    "name": "Dobrova–Polhov Gradec",
+    "native": "Dobrova–Polhov Gradec",
+    "latitude": "46.06488960",
+    "longitude": "14.31681950"
+  },
+  {
+    "iso2": "156",
+    "name": "Dobrovnik",
+    "native": "Dobrovnik",
+    "latitude": "46.65386620",
+    "longitude": "16.35065940"
+  },
+  {
+    "iso2": "022",
+    "name": "Dol pri Ljubljani",
+    "native": "Dol pri Ljubljani",
+    "latitude": "46.08843860",
+    "longitude": "14.64247920"
+  },
+  {
+    "iso2": "157",
+    "name": "Dolenjske Toplice",
+    "native": "Dolenjske Toplice",
+    "latitude": "45.75726920",
+    "longitude": "15.05837910"
+  },
+  {
+    "iso2": "023",
+    "name": "Domžale",
+    "native": "Domžale",
+    "latitude": "46.13942960",
+    "longitude": "14.59445530"
+  },
+  {
+    "iso2": "024",
+    "name": "Dornava",
+    "native": "Dornava",
+    "latitude": "46.43519130",
+    "longitude": "15.95520140"
+  },
+  {
+    "iso2": "025",
+    "name": "Dravograd",
+    "native": "Dravograd",
+    "latitude": "46.58921900",
+    "longitude": "15.02460210"
+  },
+  {
+    "iso2": "026",
+    "name": "Duplek",
+    "native": "Duplek",
+    "latitude": "46.50913950",
+    "longitude": "15.76265700"
+  },
+  {
+    "iso2": "027",
+    "name": "Gorenja Vas–Poljane",
+    "native": "Zažgal te -fell",
+    "latitude": "46.11165820",
+    "longitude": "14.11493480"
+  },
+  {
+    "iso2": "028",
+    "name": "Gorišnica",
+    "native": "Gorišnica",
+    "latitude": "46.41202710",
+    "longitude": "16.01330890"
+  },
+  {
+    "iso2": "207",
+    "name": "Gorje",
+    "native": "Gorje",
+    "latitude": "46.39448470",
+    "longitude": "13.99128810"
+  },
+  {
+    "iso2": "029",
+    "name": "Gornja Radgona",
+    "native": "Gornja Radgona",
+    "latitude": "46.67670990",
+    "longitude": "15.99108470"
+  },
+  {
+    "iso2": "030",
+    "name": "Gornji Grad",
+    "native": "Gornji Grad",
+    "latitude": "46.29617120",
+    "longitude": "14.80623470"
+  },
+  {
+    "iso2": "031",
+    "name": "Gornji Petrovci",
+    "native": "Gornji Petrovci",
+    "latitude": "46.80371280",
+    "longitude": "16.21913790"
+  },
+  {
+    "iso2": "158",
+    "name": "Grad",
+    "native": "Grad",
+    "latitude": "46.80189400",
+    "longitude": "16.09192160"
+  },
+  {
+    "iso2": "032",
+    "name": "Grosuplje",
+    "native": "Grosuplje",
+    "latitude": "45.95576450",
+    "longitude": "14.65889900"
+  },
+  {
+    "iso2": "159",
+    "name": "Hajdina",
+    "native": "Hajdina",
+    "latitude": "46.41850140",
+    "longitude": "15.82447220"
+  },
+  {
+    "iso2": "160",
+    "name": "Hoče–Slivnica",
+    "native": "Hoče–Slivnica",
+    "latitude": "46.48987750",
+    "longitude": "15.61062050"
+  },
+  {
+    "iso2": "161",
+    "name": "Hodoš",
+    "native": "Hodoš",
+    "latitude": "46.83141340",
+    "longitude": "16.32106800"
+  },
+  {
+    "iso2": "162",
+    "name": "Horjul",
+    "native": "Horjul",
+    "latitude": "46.02253780",
+    "longitude": "14.29862690"
+  },
+  {
+    "iso2": "034",
+    "name": "Hrastnik",
+    "native": "Hrastnik",
+    "latitude": "46.14172880",
+    "longitude": "15.08448940"
+  },
+  {
+    "iso2": "035",
+    "name": "Hrpelje–Kozina",
+    "native": "Hrpelje–Kozina",
+    "latitude": "45.56233180",
+    "longitude": "14.01256630"
+  },
+  {
+    "iso2": "036",
+    "name": "Idrija",
+    "native": "Idrija",
+    "latitude": "46.00239830",
+    "longitude": "14.02730140"
+  },
+  {
+    "iso2": "037",
+    "name": "Ig",
+    "native": "Ig",
+    "latitude": "45.95888680",
+    "longitude": "14.52705280"
+  },
+  {
+    "iso2": "038",
+    "name": "Ilirska Bistrica",
+    "native": "Ilirska Bistrica",
+    "latitude": "45.56366180",
+    "longitude": "14.24533180"
+  },
+  {
+    "iso2": "039",
+    "name": "Ivančna Gorica",
+    "native": "Ivančna Gorica",
+    "latitude": "45.93958410",
+    "longitude": "14.80476260"
+  },
+  {
+    "iso2": "040",
+    "name": "Izola",
+    "native": "Izola",
+    "latitude": "45.53989360",
+    "longitude": "13.65939000"
+  },
+  {
+    "iso2": "041",
+    "name": "Jesenice",
+    "native": "Jesenice",
+    "latitude": "46.43670470",
+    "longitude": "14.05260570"
+  },
+  {
+    "iso2": "163",
+    "name": "Jezersko",
+    "native": "Jezersko",
+    "latitude": "46.39427940",
+    "longitude": "14.49855590"
+  },
+  {
+    "iso2": "042",
+    "name": "Juršinci",
+    "native": "Juršinci",
+    "latitude": "46.48593020",
+    "longitude": "15.96819260"
+  },
+  {
+    "iso2": "043",
+    "name": "Kamnik",
+    "native": "Kamnik",
+    "latitude": "46.22216660",
+    "longitude": "14.60707270"
+  },
+  {
+    "iso2": "044",
+    "name": "Kanal ob Soči",
+    "native": "Kanal ob Soči",
+    "latitude": "46.08586870",
+    "longitude": "13.63392980"
+  },
+  {
+    "iso2": "045",
+    "name": "Kidričevo",
+    "native": "Kidričevo",
+    "latitude": "46.40439480",
+    "longitude": "15.79653290"
+  },
+  {
+    "iso2": "046",
+    "name": "Kobarid",
+    "native": "Kobarid",
+    "latitude": "46.24569710",
+    "longitude": "13.57869490"
+  },
+  {
+    "iso2": "047",
+    "name": "Kobilje",
+    "native": "Kobilje",
+    "latitude": "46.68518000",
+    "longitude": "16.39367190"
+  },
+  {
+    "iso2": "048",
+    "name": "Kočevje",
+    "native": "Kočevje",
+    "latitude": "45.64280000",
+    "longitude": "14.86158380"
+  },
+  {
+    "iso2": "049",
+    "name": "Komen",
+    "native": "Pridi",
+    "latitude": "45.81752350",
+    "longitude": "13.74827110"
+  },
+  {
+    "iso2": "164",
+    "name": "Komenda",
+    "native": "Ukaz",
+    "latitude": "46.20648800",
+    "longitude": "14.53824990"
+  },
+  {
+    "iso2": "050",
+    "name": "Koper",
+    "native": "Baker",
+    "latitude": "45.54805900",
+    "longitude": "13.73018770"
+  },
+  {
+    "iso2": "197",
+    "name": "Kostanjevica na Krki",
+    "native": "Kostanjevica na Krki",
+    "latitude": "45.84566740",
+    "longitude": "15.42022870"
+  },
+  {
+    "iso2": "165",
+    "name": "Kostel",
+    "native": "Cerkev",
+    "latitude": "45.50813620",
+    "longitude": "14.91048710"
+  },
+  {
+    "iso2": "051",
+    "name": "Kozje",
+    "native": "Kozje",
+    "latitude": "46.07332110",
+    "longitude": "15.55967190"
+  },
+  {
+    "iso2": "052",
+    "name": "Kranj",
+    "native": "Kranj",
+    "latitude": "46.24329130",
+    "longitude": "14.35493530"
+  },
+  {
+    "iso2": "053",
+    "name": "Kranjska Gora",
+    "native": "Kranjska Gora",
+    "latitude": "46.48452930",
+    "longitude": "13.78571450"
+  },
+  {
+    "iso2": "166",
+    "name": "Križevci",
+    "native": "Križevci",
+    "latitude": "46.57018210",
+    "longitude": "16.10926530"
+  },
+  {
+    "iso2": "054",
+    "name": "Krško",
+    "native": "Krško",
+    "latitude": "45.95896090",
+    "longitude": "15.49235550"
+  },
+  {
+    "iso2": "055",
+    "name": "Kungota",
+    "native": "Kungota",
+    "latitude": "46.64187930",
+    "longitude": "15.60362880"
+  },
+  {
+    "iso2": "056",
+    "name": "Kuzma",
+    "native": "Kuzma",
+    "latitude": "46.83510380",
+    "longitude": "16.08071000"
+  },
+  {
+    "iso2": "057",
+    "name": "Laško",
+    "native": "Laško",
+    "latitude": "46.15422360",
+    "longitude": "15.23614910"
+  },
+  {
+    "iso2": "058",
+    "name": "Lenart",
+    "native": "Lenart",
+    "latitude": "46.58344240",
+    "longitude": "15.82621250"
+  },
+  {
+    "iso2": "059",
+    "name": "Lendava",
+    "native": "Lendava",
+    "latitude": "46.56396390",
+    "longitude": "16.45264680"
+  },
+  {
+    "iso2": "060",
+    "name": "Litija",
+    "native": "Litij",
+    "latitude": "46.05732260",
+    "longitude": "14.83096360"
+  },
+  {
+    "iso2": "061",
+    "name": "Ljubljana",
+    "native": "LJUBLANA",
+    "latitude": "46.05694650",
+    "longitude": "14.50575150"
+  },
+  {
+    "iso2": "062",
+    "name": "Ljubno",
+    "native": "Ljubno",
+    "latitude": "46.36644100",
+    "longitude": "14.83976510"
+  },
+  {
+    "iso2": "063",
+    "name": "Ljutomer",
+    "native": "Ljutomer",
+    "latitude": "46.51908480",
+    "longitude": "16.18932160"
+  },
+  {
+    "iso2": "208",
+    "name": "Log–Dragomer",
+    "native": "Log–Dragomer",
+    "latitude": "46.01787470",
+    "longitude": "14.36877670"
+  },
+  {
+    "iso2": "064",
+    "name": "Logatec",
+    "native": "Logatec",
+    "latitude": "45.91761100",
+    "longitude": "14.23514510"
+  },
+  {
+    "iso2": "065",
+    "name": "Loška Dolina",
+    "native": "Loška Dolina",
+    "latitude": "45.66451720",
+    "longitude": "14.49970810"
+  },
+  {
+    "iso2": "066",
+    "name": "Loški Potok",
+    "native": "Loški Potok",
+    "latitude": "45.66252460",
+    "longitude": "14.66996540"
+  },
+  {
+    "iso2": "167",
+    "name": "Lovrenc na Pohorju",
+    "native": "Lovrenc na Pohorju",
+    "latitude": "46.54196380",
+    "longitude": "15.40004430"
+  },
+  {
+    "iso2": "067",
+    "name": "Luče",
+    "native": "Luč",
+    "latitude": "46.35449250",
+    "longitude": "14.74715040"
+  },
+  {
+    "iso2": "068",
+    "name": "Lukovica",
+    "native": "Lukovica",
+    "latitude": "46.16962930",
+    "longitude": "14.69072590"
+  },
+  {
+    "iso2": "069",
+    "name": "Majšperk",
+    "native": "Majšperk",
+    "latitude": "46.35030190",
+    "longitude": "15.73405950"
+  },
+  {
+    "iso2": "198",
+    "name": "Makole",
+    "native": "Makole",
+    "latitude": "46.31686970",
+    "longitude": "15.66641260"
+  },
+  {
+    "iso2": "070",
+    "name": "Maribor",
+    "native": "Maribor",
+    "latitude": "46.55764390",
+    "longitude": "15.64558540"
+  },
+  {
+    "iso2": "168",
+    "name": "Markovci",
+    "native": "Markovci",
+    "latitude": "46.39477080",
+    "longitude": "15.92984960"
+  },
+  {
+    "iso2": "071",
+    "name": "Medvode",
+    "native": "Medvode",
+    "latitude": "46.14190800",
+    "longitude": "14.40325960"
+  },
+  {
+    "iso2": "072",
+    "name": "Mengeš",
+    "native": "Mengeš",
+    "latitude": "46.16591220",
+    "longitude": "14.57196940"
+  },
+  {
+    "iso2": "073",
+    "name": "Metlika",
+    "native": "Metlika",
+    "latitude": "45.64807150",
+    "longitude": "15.31778380"
+  },
+  {
+    "iso2": "074",
+    "name": "Mežica",
+    "native": "Mežica",
+    "latitude": "46.52150270",
+    "longitude": "14.85213400"
+  },
+  {
+    "iso2": "169",
+    "name": "Miklavž na Dravskem Polju",
+    "native": "Miklavž na Dravskem Polju",
+    "latitude": "46.50826280",
+    "longitude": "15.69520650"
+  },
+  {
+    "iso2": "075",
+    "name": "Miren–Kostanjevica",
+    "native": "Miren–Kostanjevica",
+    "latitude": "45.85981410",
+    "longitude": "13.64985400"
+  },
+  {
+    "iso2": "212",
+    "name": "Mirna",
+    "native": "MiRNA",
+    "latitude": "45.95156470",
+    "longitude": "15.06209770"
+  },
+  {
+    "iso2": "170",
+    "name": "Mirna Peč",
+    "native": "Mirna Peč",
+    "latitude": "45.86027160",
+    "longitude": "15.08189960"
+  },
+  {
+    "iso2": "076",
+    "name": "Mislinja",
+    "native": "Mislinja",
+    "latitude": "46.44294030",
+    "longitude": "15.19876780"
+  },
+  {
+    "iso2": "199",
+    "name": "Mokronog–Trebelno",
+    "native": "Mokronog–Trebelno",
+    "latitude": "45.92367480",
+    "longitude": "15.16793930"
+  },
+  {
+    "iso2": "077",
+    "name": "Moravče",
+    "native": "Moravče",
+    "latitude": "46.13627810",
+    "longitude": "14.74600100"
+  },
+  {
+    "iso2": "078",
+    "name": "Moravske Toplice",
+    "native": "Moravske Toplice",
+    "latitude": "46.68569320",
+    "longitude": "16.22245820"
+  },
+  {
+    "iso2": "079",
+    "name": "Mozirje",
+    "native": "Mozirje",
+    "latitude": "46.33943500",
+    "longitude": "14.96024130"
+  },
+  {
+    "iso2": "080",
+    "name": "Murska Sobota",
+    "native": "Murska Sobota",
+    "latitude": "46.66246440",
+    "longitude": "16.16552560"
+  },
+  {
+    "iso2": "081",
+    "name": "Muta",
+    "native": "Muta",
+    "latitude": "46.60973660",
+    "longitude": "15.16299950"
+  },
+  {
+    "iso2": "082",
+    "name": "Naklo",
+    "native": "Naklo",
+    "latitude": "46.27186630",
+    "longitude": "14.31569320"
+  },
+  {
+    "iso2": "083",
+    "name": "Nazarje",
+    "native": "Nazarje",
+    "latitude": "46.32058650",
+    "longitude": "14.94871210"
+  },
+  {
+    "iso2": "084",
+    "name": "Nova Gorica",
+    "native": "Nova Gorica",
+    "latitude": "45.97627600",
+    "longitude": "13.73088810"
+  },
+  {
+    "iso2": "085",
+    "name": "Novo Mesto",
+    "native": "Novo Mesto",
+    "latitude": "45.80108240",
+    "longitude": "15.17100890"
+  },
+  {
+    "iso2": "086",
+    "name": "Odranci",
+    "native": "Odranci",
+    "latitude": "46.59010170",
+    "longitude": "16.27881650"
+  },
+  {
+    "iso2": "171",
+    "name": "Oplotnica",
+    "native": "Oplotnica",
+    "latitude": "46.38716300",
+    "longitude": "15.44581310"
+  },
+  {
+    "iso2": "087",
+    "name": "Ormož",
+    "native": "Ormož",
+    "latitude": "46.40723830",
+    "longitude": "16.14892550"
+  },
+  {
+    "iso2": "088",
+    "name": "Osilnica",
+    "native": "Osilnica",
+    "latitude": "45.52924180",
+    "longitude": "14.69886720"
+  },
+  {
+    "iso2": "089",
+    "name": "Pesnica",
+    "native": "Pesnica",
+    "latitude": "46.61820530",
+    "longitude": "15.70615100"
+  },
+  {
+    "iso2": "090",
+    "name": "Piran",
+    "native": "Piran",
+    "latitude": "45.52888560",
+    "longitude": "13.56807350"
+  },
+  {
+    "iso2": "091",
+    "name": "Pivka",
+    "native": "Pivka",
+    "latitude": "45.68250640",
+    "longitude": "14.19535180"
+  },
+  {
+    "iso2": "092",
+    "name": "Podčetrtek",
+    "native": "Podčetrtek",
+    "latitude": "46.15180820",
+    "longitude": "15.59749600"
+  },
+  {
+    "iso2": "172",
+    "name": "Podlehnik",
+    "native": "Podlehnik",
+    "latitude": "46.33107820",
+    "longitude": "15.87858360"
+  },
+  {
+    "iso2": "093",
+    "name": "Podvelka",
+    "native": "Podvelka",
+    "latitude": "46.58898580",
+    "longitude": "15.32806750"
+  },
+  {
+    "iso2": "200",
+    "name": "Poljčane",
+    "native": "Poljčane",
+    "latitude": "46.31398530",
+    "longitude": "15.57847910"
+  },
+  {
+    "iso2": "173",
+    "name": "Polzela",
+    "native": "Polzela",
+    "latitude": "46.28089700",
+    "longitude": "15.07373210"
+  },
+  {
+    "iso2": "094",
+    "name": "Postojna",
+    "native": "Postojna",
+    "latitude": "45.77493900",
+    "longitude": "14.21342630"
+  },
+  {
+    "iso2": "174",
+    "name": "Prebold",
+    "native": "Prebold",
+    "latitude": "46.23591360",
+    "longitude": "15.09369120"
+  },
+  {
+    "iso2": "095",
+    "name": "Preddvor",
+    "native": "Preddvor",
+    "latitude": "46.30171390",
+    "longitude": "14.42181650"
+  },
+  {
+    "iso2": "175",
+    "name": "Prevalje",
+    "native": "Prevalje",
+    "latitude": "46.54606170",
+    "longitude": "14.91697960"
+  },
+  {
+    "iso2": "096",
+    "name": "Ptuj",
+    "native": "Ptuj",
+    "latitude": "46.41995350",
+    "longitude": "15.86968840"
+  },
+  {
+    "iso2": "097",
+    "name": "Puconci",
+    "native": "Puconci",
+    "latitude": "46.70433480",
+    "longitude": "16.15508520"
+  },
+  {
+    "iso2": "098",
+    "name": "Rače–Fram",
+    "native": "Rače–Fram",
+    "latitude": "46.45420830",
+    "longitude": "15.63294670"
+  },
+  {
+    "iso2": "099",
+    "name": "Radeče",
+    "native": "Radeče",
+    "latitude": "46.06669540",
+    "longitude": "15.18204380"
+  },
+  {
+    "iso2": "100",
+    "name": "Radenci",
+    "native": "Radenci",
+    "latitude": "46.64090280",
+    "longitude": "16.03998480"
+  },
+  {
+    "iso2": "101",
+    "name": "Radlje ob Dravi",
+    "native": "Radlje ob Dravi",
+    "latitude": "46.61357320",
+    "longitude": "15.23544380"
+  },
+  {
+    "iso2": "102",
+    "name": "Radovljica",
+    "native": "Radovljica",
+    "latitude": "46.34350900",
+    "longitude": "14.17202270"
+  },
+  {
+    "iso2": "103",
+    "name": "Ravne na Koroškem",
+    "native": "Ravne na Koroškem",
+    "latitude": "46.55211940",
+    "longitude": "14.95990840"
+  },
+  {
+    "iso2": "176",
+    "name": "Razkrižje",
+    "native": "Razkrižje",
+    "latitude": "46.52263390",
+    "longitude": "16.26686380"
+  },
+  {
+    "iso2": "209",
+    "name": "Rečica ob Savinji",
+    "native": "Rečica ob Savinji",
+    "latitude": "46.32337900",
+    "longitude": "14.92236700"
+  },
+  {
+    "iso2": "201",
+    "name": "Renče–Vogrsko",
+    "native": "Renče–Vogrsko",
+    "latitude": "45.89546170",
+    "longitude": "13.67856730"
+  },
+  {
+    "iso2": "104",
+    "name": "Ribnica",
+    "native": "Ribnica",
+    "latitude": "45.74003030",
+    "longitude": "14.72657820"
+  },
+  {
+    "iso2": "177",
+    "name": "Ribnica na Pohorju",
+    "native": "Ribnica na Pohorju",
+    "latitude": "46.53561450",
+    "longitude": "15.26745380"
+  },
+  {
+    "iso2": "106",
+    "name": "Rogaška Slatina",
+    "native": "Rogaška Slatina",
+    "latitude": "46.23298980",
+    "longitude": "15.63843690"
+  },
+  {
+    "iso2": "105",
+    "name": "Rogašovci",
+    "native": "Rogašovci",
+    "latitude": "46.80557850",
+    "longitude": "16.03452370"
+  },
+  {
+    "iso2": "107",
+    "name": "Rogatec",
+    "native": "Rogatec",
+    "latitude": "46.22866260",
+    "longitude": "15.69913380"
+  },
+  {
+    "iso2": "108",
+    "name": "Ruše",
+    "native": "Ruševine",
+    "latitude": "46.53866880",
+    "longitude": "15.51394150"
+  },
+  {
+    "iso2": "033",
+    "name": "Šalovci",
+    "native": "Šalovci",
+    "latitude": "46.82442710",
+    "longitude": "16.28576600"
+  },
+  {
+    "iso2": "178",
+    "name": "Selnica ob Dravi",
+    "native": "Selnica ob Dravi",
+    "latitude": "46.55139180",
+    "longitude": "15.49294100"
+  },
+  {
+    "iso2": "109",
+    "name": "Semič",
+    "native": "Semič",
+    "latitude": "45.65205340",
+    "longitude": "15.18207010"
+  },
+  {
+    "iso2": "183",
+    "name": "Šempeter–Vrtojba",
+    "native": "Šempeter–Vrtojba",
+    "latitude": "45.91780930",
+    "longitude": "13.65170040"
+  },
+  {
+    "iso2": "117",
+    "name": "Šenčur",
+    "native": "Šenčur",
+    "latitude": "46.24336990",
+    "longitude": "14.41922230"
+  },
+  {
+    "iso2": "118",
+    "name": "Šentilj",
+    "native": "Šentilj",
+    "latitude": "46.66960340",
+    "longitude": "15.76883060"
+  },
+  {
+    "iso2": "119",
+    "name": "Šentjernej",
+    "native": "Šentjernej",
+    "latitude": "45.84341300",
+    "longitude": "15.33783120"
+  },
+  {
+    "iso2": "120",
+    "name": "Šentjur",
+    "native": "Šentjur",
+    "latitude": "46.21683750",
+    "longitude": "15.39379050"
+  },
+  {
+    "iso2": "211",
+    "name": "Šentrupert",
+    "native": "Šentrupert",
+    "latitude": "45.97712890",
+    "longitude": "15.09140510"
+  },
+  {
+    "iso2": "110",
+    "name": "Sevnica",
+    "native": "Sevnica",
+    "latitude": "46.00703170",
+    "longitude": "15.30456790"
+  },
+  {
+    "iso2": "111",
+    "name": "Sežana",
+    "native": "Sežana",
+    "latitude": "45.70917990",
+    "longitude": "13.87309890"
+  },
+  {
+    "iso2": "121",
+    "name": "Škocjan",
+    "native": "Škocjan",
+    "latitude": "45.90778200",
+    "longitude": "15.29061850"
+  },
+  {
+    "iso2": "122",
+    "name": "Škofja Loka",
+    "native": "Škofja Loka",
+    "latitude": "46.16527400",
+    "longitude": "14.30674740"
+  },
+  {
+    "iso2": "123",
+    "name": "Škofljica",
+    "native": "Škofljica",
+    "latitude": "45.98409620",
+    "longitude": "14.57466260"
+  },
+  {
+    "iso2": "112",
+    "name": "Slovenj Gradec",
+    "native": "Slovenj Gradec",
+    "latitude": "46.50914400",
+    "longitude": "15.07906770"
+  },
+  {
+    "iso2": "113",
+    "name": "Slovenska Bistrica",
+    "native": "Slovenska Bistrica",
+    "latitude": "46.39198130",
+    "longitude": "15.57278690"
+  },
+  {
+    "iso2": "114",
+    "name": "Slovenske Konjice",
+    "native": "Slovenske Konjice",
+    "latitude": "46.33691910",
+    "longitude": "15.42147080"
+  },
+  {
+    "iso2": "124",
+    "name": "Šmarje pri Jelšah",
+    "native": "Šmarje pri Jelšah",
+    "latitude": "46.22870250",
+    "longitude": "15.51903530"
+  },
+  {
+    "iso2": "206",
+    "name": "Šmarješke Toplice",
+    "native": "Šmarješke Toplice",
+    "latitude": "45.86803770",
+    "longitude": "15.23474220"
+  },
+  {
+    "iso2": "125",
+    "name": "Šmartno ob Paki",
+    "native": "Šmartno ob Paki",
+    "latitude": "46.32903720",
+    "longitude": "15.03339370"
+  },
+  {
+    "iso2": "194",
+    "name": "Šmartno pri Litiji",
+    "native": "Šmartno pri Litiji",
+    "latitude": "46.04549710",
+    "longitude": "14.84101330"
+  },
+  {
+    "iso2": "179",
+    "name": "Sodražica",
+    "native": "Sodražica",
+    "latitude": "45.76165650",
+    "longitude": "14.63528530"
+  },
+  {
+    "iso2": "180",
+    "name": "Solčava",
+    "native": "Solčava",
+    "latitude": "46.41955690",
+    "longitude": "14.69202420"
+  },
+  {
+    "iso2": "126",
+    "name": "Šoštanj",
+    "native": "Šoštanj",
+    "latitude": "46.37828360",
+    "longitude": "15.04613780"
+  },
+  {
+    "iso2": "202",
+    "name": "Središče ob Dravi",
+    "native": "Središče ob Dravi",
+    "latitude": "46.39592820",
+    "longitude": "16.27049150"
+  },
+  {
+    "iso2": "115",
+    "name": "Starše",
+    "native": "Starše",
+    "latitude": "46.46743310",
+    "longitude": "15.76405460"
+  },
+  {
+    "iso2": "127",
+    "name": "Štore",
+    "native": "Štore",
+    "latitude": "46.22225140",
+    "longitude": "15.31261160"
+  },
+  {
+    "iso2": "203",
+    "name": "Straža",
+    "native": "Straža",
+    "latitude": "45.78368550",
+    "longitude": "15.07303990"
+  },
+  {
+    "iso2": "181",
+    "name": "Sveta Ana",
+    "native": "Sveta ana",
+    "latitude": "46.65000000",
+    "longitude": "15.84527800"
+  },
+  {
+    "iso2": "204",
+    "name": "Sveta Trojica v Slovenskih Goricah",
+    "native": "Sveta Trojica v Slovenskih Goricah",
+    "latitude": "46.56808090",
+    "longitude": "15.88230640"
+  },
+  {
+    "iso2": "182",
+    "name": "Sveti Andraž v Slovenskih Goricah",
+    "native": "Sveti Andraž v Slovenskih Goricah",
+    "latitude": "46.51897470",
+    "longitude": "15.94982620"
+  },
+  {
+    "iso2": "116",
+    "name": "Sveti Jurij ob Ščavnici",
+    "native": "Sveti Jurij ob Ščavnici",
+    "latitude": "46.56874520",
+    "longitude": "16.02225280"
+  },
+  {
+    "iso2": "210",
+    "name": "Sveti Jurij v Slovenskih Goricah",
+    "native": "Sveti Jurij v Slovenskih Goricah",
+    "latitude": "46.61333550",
+    "longitude": "15.79741410"
+  },
+  {
+    "iso2": "205",
+    "name": "Sveti Tomaž",
+    "native": "Sveti Tomaž",
+    "latitude": "46.48352830",
+    "longitude": "16.07944200"
+  },
+  {
+    "iso2": "184",
+    "name": "Tabor",
+    "native": "Tabor",
+    "latitude": "46.23505400",
+    "longitude": "15.01530810"
+  },
+  {
+    "iso2": "010",
+    "name": "Tišina",
+    "native": "Tišina",
+    "latitude": "46.65418840",
+    "longitude": "16.07547810"
+  },
+  {
+    "iso2": "128",
+    "name": "Tolmin",
+    "native": "Tolmin",
+    "latitude": "46.18571880",
+    "longitude": "13.73198380"
+  },
+  {
+    "iso2": "129",
+    "name": "Trbovlje",
+    "native": "Trbovlje",
+    "latitude": "46.15035630",
+    "longitude": "15.04531370"
+  },
+  {
+    "iso2": "130",
+    "name": "Trebnje",
+    "native": "Trebnje",
+    "latitude": "45.90801630",
+    "longitude": "15.01319050"
+  },
+  {
+    "iso2": "185",
+    "name": "Trnovska Vas",
+    "native": "Trnovska Vas",
+    "latitude": "46.51968330",
+    "longitude": "15.88678840"
+  },
+  {
+    "iso2": "131",
+    "name": "Tržič",
+    "native": "Tržič",
+    "latitude": "46.35935140",
+    "longitude": "14.30066230"
+  },
+  {
+    "iso2": "186",
+    "name": "Trzin",
+    "native": "Trzin",
+    "latitude": "46.12982410",
+    "longitude": "14.55776370"
+  },
+  {
+    "iso2": "132",
+    "name": "Turnišče",
+    "native": "Turnišče",
+    "latitude": "46.62488850",
+    "longitude": "16.31651870"
+  },
+  {
+    "iso2": "133",
+    "name": "Velenje",
+    "native": "Velenje",
+    "latitude": "46.36666667",
+    "longitude": "15.13333333"
+  },
+  {
+    "iso2": "187",
+    "name": "Velika Polana",
+    "native": "Velika Polana",
+    "latitude": "46.57317150",
+    "longitude": "16.34441260"
+  },
+  {
+    "iso2": "134",
+    "name": "Velike Lašče",
+    "native": "Velike Lašče",
+    "latitude": "45.83365910",
+    "longitude": "14.63623630"
+  },
+  {
+    "iso2": "188",
+    "name": "Veržej",
+    "native": "Veržej",
+    "latitude": "46.58411350",
+    "longitude": "16.16208000"
+  },
+  {
+    "iso2": "135",
+    "name": "Videm",
+    "native": "Videm",
+    "latitude": "46.34295020",
+    "longitude": "15.93223790"
+  },
+  {
+    "iso2": "136",
+    "name": "Vipava",
+    "native": "Vipava",
+    "latitude": "45.84126740",
+    "longitude": "13.96096130"
+  },
+  {
+    "iso2": "137",
+    "name": "Vitanje",
+    "native": "Vitanje",
+    "latitude": "46.38153230",
+    "longitude": "15.29506870"
+  },
+  {
+    "iso2": "138",
+    "name": "Vodice",
+    "native": "Vodice",
+    "latitude": "46.18966430",
+    "longitude": "14.49385390"
+  },
+  {
+    "iso2": "139",
+    "name": "Vojnik",
+    "native": "Vojak",
+    "latitude": "46.29205810",
+    "longitude": "15.30205800"
+  },
+  {
+    "iso2": "189",
+    "name": "Vransko",
+    "native": "Vransko",
+    "latitude": "46.23900600",
+    "longitude": "14.95272490"
+  },
+  {
+    "iso2": "140",
+    "name": "Vrhnika",
+    "native": "Vrhnika",
+    "latitude": "45.96636070",
+    "longitude": "14.29807720"
+  },
+  {
+    "iso2": "141",
+    "name": "Vuzenica",
+    "native": "Vuzenica",
+    "latitude": "46.59808360",
+    "longitude": "15.16572370"
+  },
+  {
+    "iso2": "142",
+    "name": "Zagorje ob Savi",
+    "native": "Zagorje ob Savi",
+    "latitude": "46.13452020",
+    "longitude": "14.99643840"
+  },
+  {
+    "iso2": "190",
+    "name": "Žalec",
+    "native": "Žalec",
+    "latitude": "46.25197120",
+    "longitude": "15.16500720"
+  },
+  {
+    "iso2": "143",
+    "name": "Zavrč",
+    "native": "Zavrč",
+    "latitude": "46.38602210",
+    "longitude": "16.04598790"
+  },
+  {
+    "iso2": "146",
+    "name": "Železniki",
+    "native": "Železniki",
+    "latitude": "46.22563770",
+    "longitude": "14.16936170"
+  },
+  {
+    "iso2": "191",
+    "name": "Žetale",
+    "native": "Žetale",
+    "latitude": "46.27428330",
+    "longitude": "15.79133590"
+  },
+  {
+    "iso2": "147",
+    "name": "Žiri",
+    "native": "Porota",
+    "latitude": "46.04724990",
+    "longitude": "14.10984510"
+  },
+  {
+    "iso2": "192",
+    "name": "Žirovnica",
+    "native": "Žirovnica",
+    "latitude": "46.40460830",
+    "longitude": "14.13532290"
+  },
+  {
+    "iso2": "144",
+    "name": "Zreče",
+    "native": "Zreče",
+    "latitude": "46.37163540",
+    "longitude": "15.39001850"
+  },
+  {
+    "iso2": "193",
+    "name": "Žužemberk",
+    "native": "Žužemberk",
+    "latitude": "45.83160830",
+    "longitude": "14.92954910"
+  }
+]

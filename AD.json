@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "07",
+    "name": "Andorra la Vella",
+    "native": "Andorra la Vella",
+    "latitude": "42.50631740",
+    "longitude": "1.52183550"
+  },
+  {
+    "iso2": "02",
+    "name": "Canillo",
+    "native": "Canillo",
+    "latitude": "42.58680920",
+    "longitude": "1.65744310"
+  },
+  {
+    "iso2": "03",
+    "name": "Encamp",
+    "native": "Encamp",
+    "latitude": "42.53597640",
+    "longitude": "1.58367730"
+  },
+  {
+    "iso2": "08",
+    "name": "Escaldes-Engordany",
+    "native": "Escaldes-Engordany",
+    "latitude": "42.48619600",
+    "longitude": "1.60377110"
+  },
+  {
+    "iso2": "04",
+    "name": "La Massana",
+    "native": "La Massana",
+    "latitude": "42.54562500",
+    "longitude": "1.51473920"
+  },
+  {
+    "iso2": "05",
+    "name": "Ordino",
+    "native": "Ordino",
+    "latitude": "42.59944330",
+    "longitude": "1.54023270"
+  },
+  {
+    "iso2": "06",
+    "name": "Sant Julià de Lòria",
+    "native": "Sant Julià de Lòria",
+    "latitude": "42.46685410",
+    "longitude": "1.49232770"
+  }
+]

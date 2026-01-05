@@ -1,0 +1,156 @@
+[
+  {
+    "iso2": "CHA",
+    "name": "Changhua",
+    "native": "Changhua",
+    "latitude": "24.07556670",
+    "longitude": "120.54446670"
+  },
+  {
+    "iso2": "CYI",
+    "name": "Chiayi",
+    "native": "Chiayi",
+    "latitude": "23.45916640",
+    "longitude": "120.29300040"
+  },
+  {
+    "iso2": "CYQ",
+    "name": "Chiayi County",
+    "native": "嘉義縣",
+    "latitude": "23.49620556",
+    "longitude": "120.64187500"
+  },
+  {
+    "iso2": "HSZ",
+    "name": "Hsinchu",
+    "native": "Hsinchu",
+    "latitude": "24.81382870",
+    "longitude": "120.96747980"
+  },
+  {
+    "iso2": "HSQ",
+    "name": "Hsinchu County",
+    "native": "新竹縣",
+    "latitude": "24.83333333",
+    "longitude": "121.01472222"
+  },
+  {
+    "iso2": "HUA",
+    "name": "Hualien",
+    "native": "Hualien",
+    "latitude": "23.98715890",
+    "longitude": "121.60157140"
+  },
+  {
+    "iso2": "KHH",
+    "name": "Kaohsiung",
+    "native": "Kaohsiung",
+    "latitude": "22.62033480",
+    "longitude": "120.31203750"
+  },
+  {
+    "iso2": "KEE",
+    "name": "Keelung",
+    "native": "Keelung",
+    "latitude": "25.13172320",
+    "longitude": "121.74465200"
+  },
+  {
+    "iso2": "KIN",
+    "name": "Kinmen",
+    "native": "Kinmen",
+    "latitude": "24.43676380",
+    "longitude": "118.31864350"
+  },
+  {
+    "iso2": "LIE",
+    "name": "Lienchiang",
+    "native": "Lienchiang",
+    "latitude": "26.15779510",
+    "longitude": "119.95197560"
+  },
+  {
+    "iso2": "MIA",
+    "name": "Miaoli",
+    "native": "Miaoli",
+    "latitude": "24.56015900",
+    "longitude": "120.82142650"
+  },
+  {
+    "iso2": "NAN",
+    "name": "Nantou",
+    "native": "Nantou",
+    "latitude": "23.90235000",
+    "longitude": "120.69091670"
+  },
+  {
+    "iso2": "NWT",
+    "name": "New Taipei",
+    "native": "New Taipei",
+    "latitude": "25.01199700",
+    "longitude": "121.46566190"
+  },
+  {
+    "iso2": "PEN",
+    "name": "Penghu",
+    "native": "Penghu",
+    "latitude": "23.56969400",
+    "longitude": "119.56645430"
+  },
+  {
+    "iso2": "PIF",
+    "name": "Pingtung",
+    "native": "Pingtung",
+    "latitude": "22.66284680",
+    "longitude": "120.49156770"
+  },
+  {
+    "iso2": "TXG",
+    "name": "Taichung",
+    "native": "Taichung",
+    "latitude": "24.16316200",
+    "longitude": "120.64782820"
+  },
+  {
+    "iso2": "TNN",
+    "name": "Tainan",
+    "native": "Tainan",
+    "latitude": "22.99123480",
+    "longitude": "120.18498200"
+  },
+  {
+    "iso2": "TPE",
+    "name": "Taipei",
+    "native": "Taipei",
+    "latitude": "25.03296940",
+    "longitude": "121.56541770"
+  },
+  {
+    "iso2": "TTT",
+    "name": "Taitung",
+    "native": "Taitung",
+    "latitude": "22.75604470",
+    "longitude": "121.14565380"
+  },
+  {
+    "iso2": "TAO",
+    "name": "Taoyuan",
+    "native": "Taoyuan",
+    "latitude": "24.99362810",
+    "longitude": "121.30097980"
+  },
+  {
+    "iso2": "ILA",
+    "name": "Yilan",
+    "native": "Yilan",
+    "latitude": "24.73027910",
+    "longitude": "121.76311490"
+  },
+  {
+    "iso2": "YUN",
+    "name": "Yunlin",
+    "native": "Yunlin",
+    "latitude": "23.69907750",
+    "longitude": "120.52455110"
+  }
+]

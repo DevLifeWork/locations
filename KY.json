@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "02",
+    "name": "Cayman Brac",
+    "native": "Cayman Brac",
+    "latitude": "19.71988620",
+    "longitude": "-79.79314000"
+  },
+  {
+    "iso2": "01",
+    "name": "Grand Cayman",
+    "native": "Grand Cayman",
+    "latitude": "19.32984710",
+    "longitude": "-81.17122160"
+  },
+  {
+    "iso2": "03",
+    "name": "Little Cayman",
+    "native": "Little Cayman",
+    "latitude": "19.68533460",
+    "longitude": "-80.04778240"
+  }
+]

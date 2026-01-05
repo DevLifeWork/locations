@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "AT",
+    "name": "Atlántida",
+    "native": "Atlántida",
+    "latitude": "15.81724920",
+    "longitude": "-87.11469350"
+  },
+  {
+    "iso2": "IB",
+    "name": "Bay Islands",
+    "native": "Islas de la Bahía",
+    "latitude": "16.32176740",
+    "longitude": "-86.17868330"
+  },
+  {
+    "iso2": "CH",
+    "name": "Choluteca",
+    "native": "Choluteca",
+    "latitude": "13.30140810",
+    "longitude": "-87.18423230"
+  },
+  {
+    "iso2": "CL",
+    "name": "Colón",
+    "native": "Colon",
+    "latitude": "15.71495520",
+    "longitude": "-85.70235840"
+  },
+  {
+    "iso2": "CM",
+    "name": "Comayagua",
+    "native": "Comayagua",
+    "latitude": "14.55258370",
+    "longitude": "-87.69031540"
+  },
+  {
+    "iso2": "CP",
+    "name": "Copán",
+    "native": "Copán",
+    "latitude": "14.89586850",
+    "longitude": "-88.92558120"
+  },
+  {
+    "iso2": "CR",
+    "name": "Cortés",
+    "native": "Cortés",
+    "latitude": "15.47840730",
+    "longitude": "-88.03438580"
+  },
+  {
+    "iso2": "EP",
+    "name": "El Paraíso",
+    "native": "El Paraíso",
+    "latitude": "13.96199410",
+    "longitude": "-86.56279210"
+  },
+  {
+    "iso2": "FM",
+    "name": "Francisco Morazán",
+    "native": "Francisco Morazán",
+    "latitude": "14.34304780",
+    "longitude": "-87.11419570"
+  },
+  {
+    "iso2": "GD",
+    "name": "Gracias a Dios",
+    "native": "Gracias a Dios",
+    "latitude": "15.43333050",
+    "longitude": "-84.14868700"
+  },
+  {
+    "iso2": "IN",
+    "name": "Intibucá",
+    "native": "Intibucá",
+    "latitude": "14.31213750",
+    "longitude": "-88.17808470"
+  },
+  {
+    "iso2": "LP",
+    "name": "La Paz",
+    "native": "La Paz",
+    "latitude": "14.12840890",
+    "longitude": "-87.96152760"
+  },
+  {
+    "iso2": "LE",
+    "name": "Lempira",
+    "native": "Lempira",
+    "latitude": "14.45566020",
+    "longitude": "-88.61885580"
+  },
+  {
+    "iso2": "OC",
+    "name": "Ocotepeque",
+    "native": "Ocotepeque",
+    "latitude": "14.47594330",
+    "longitude": "-89.03656330"
+  },
+  {
+    "iso2": "OL",
+    "name": "Olancho",
+    "native": "Olancho",
+    "latitude": "14.82110280",
+    "longitude": "-85.95498810"
+  },
+  {
+    "iso2": "SB",
+    "name": "Santa Bárbara",
+    "native": "Santa Bárbara",
+    "latitude": "15.09605580",
+    "longitude": "-88.36736920"
+  },
+  {
+    "iso2": "VA",
+    "name": "Valle",
+    "native": "Valle",
+    "latitude": "13.51109960",
+    "longitude": "-87.54729250"
+  },
+  {
+    "iso2": "YO",
+    "name": "Yoro",
+    "native": "Yoro",
+    "latitude": "15.29944740",
+    "longitude": "-87.29169810"
+  }
+]

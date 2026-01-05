@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "01",
+    "name": "Berat",
+    "native": "I rëndë",
+    "latitude": "40.70186360",
+    "longitude": "19.95807580"
+  },
+  {
+    "iso2": "09",
+    "name": "Dibër",
+    "native": "Dibër",
+    "latitude": "41.62219200",
+    "longitude": "20.18081600"
+  },
+  {
+    "iso2": "02",
+    "name": "Durrës",
+    "native": "Durrës",
+    "latitude": "41.42798630",
+    "longitude": "19.53733720"
+  },
+  {
+    "iso2": "03",
+    "name": "Elbasan",
+    "native": "Elbasan",
+    "latitude": "41.05108290",
+    "longitude": "20.13985260"
+  },
+  {
+    "iso2": "04",
+    "name": "Fier",
+    "native": "Hekuros",
+    "latitude": "40.91913920",
+    "longitude": "19.66393090"
+  },
+  {
+    "iso2": "05",
+    "name": "Gjirokastër",
+    "native": "Gjirokastër",
+    "latitude": "40.07708710",
+    "longitude": "20.13933590"
+  },
+  {
+    "iso2": "06",
+    "name": "Korçë",
+    "native": "Korçë",
+    "latitude": "40.58587530",
+    "longitude": "20.73613150"
+  },
+  {
+    "iso2": "07",
+    "name": "Kukës",
+    "native": "Kukës",
+    "latitude": "42.18856640",
+    "longitude": "20.37696330"
+  },
+  {
+    "iso2": "08",
+    "name": "Lezhë",
+    "native": "Lezhë",
+    "latitude": "41.78137590",
+    "longitude": "19.80679160"
+  },
+  {
+    "iso2": "10",
+    "name": "Shkodër",
+    "native": "Shkodër",
+    "latitude": "42.25076770",
+    "longitude": "19.59597230"
+  },
+  {
+    "iso2": "11",
+    "name": "Tirana",
+    "native": "Tiranë",
+    "latitude": "41.25844780",
+    "longitude": "19.83026560"
+  },
+  {
+    "iso2": "12",
+    "name": "Vlorë",
+    "native": "Vlorë",
+    "latitude": "40.15009600",
+    "longitude": "19.80679160"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "AH",
+    "name": "Al Ahmadi",
+    "native": "الأحمدي",
+    "latitude": "28.85385710",
+    "longitude": "48.16523770"
+  },
+  {
+    "iso2": "KU",
+    "name": "Al Asimah",
+    "native": "العاصمة",
+    "latitude": "29.09261280",
+    "longitude": "48.51335500"
+  },
+  {
+    "iso2": "FA",
+    "name": "Al Farwaniyah",
+    "native": "الفروانية",
+    "latitude": "29.24825390",
+    "longitude": "47.91367550"
+  },
+  {
+    "iso2": "JA",
+    "name": "Al Jahra",
+    "native": "الجهراء",
+    "latitude": "29.34746360",
+    "longitude": "47.67220540"
+  },
+  {
+    "iso2": "HA",
+    "name": "Hawalli",
+    "native": "حولي",
+    "latitude": "29.32366090",
+    "longitude": "48.11531480"
+  },
+  {
+    "iso2": "MU",
+    "name": "Mubarak Al-Kabeer",
+    "native": "مبارك الكبير",
+    "latitude": "29.18709560",
+    "longitude": "48.08275890"
+  }
+]

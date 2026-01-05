@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "82",
+    "name": "Central Denmark",
+    "native": "Central Danmark",
+    "latitude": "56.23564830",
+    "longitude": "9.23462500"
+  },
+  {
+    "iso2": "84",
+    "name": "Denmark",
+    "native": "Danmark",
+    "latitude": "55.67024900",
+    "longitude": "10.33332830"
+  },
+  {
+    "iso2": "81",
+    "name": "North Denmark",
+    "native": "North Danmark",
+    "latitude": "56.81527930",
+    "longitude": "9.72733080"
+  },
+  {
+    "iso2": "83",
+    "name": "Southern Denmark",
+    "native": "Sydlige Danmark",
+    "latitude": "55.37842630",
+    "longitude": "9.13180640"
+  },
+  {
+    "iso2": "85",
+    "name": "Zealand",
+    "native": "Zealand",
+    "latitude": "55.54559790",
+    "longitude": "11.69737410"
+  }
+]

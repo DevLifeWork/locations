@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "HA",
+    "name": "Al-Hasakah",
+    "native": "الحسكة",
+    "latitude": "36.43645440",
+    "longitude": "40.57938160"
+  },
+  {
+    "iso2": "RA",
+    "name": "Al-Raqqah",
+    "native": "الرقة",
+    "latitude": "35.94967800",
+    "longitude": "39.00892120"
+  },
+  {
+    "iso2": "HL",
+    "name": "Aleppo",
+    "native": "حلب",
+    "latitude": "36.15174790",
+    "longitude": "37.39350000"
+  },
+  {
+    "iso2": "SU",
+    "name": "As-Suwayda",
+    "native": "السويداء",
+    "latitude": "32.77055000",
+    "longitude": "36.87763350"
+  },
+  {
+    "iso2": "DI",
+    "name": "Damascus",
+    "native": "دمشق",
+    "latitude": "33.51306950",
+    "longitude": "36.30958140"
+  },
+  {
+    "iso2": "DR",
+    "name": "Daraa",
+    "native": "درعا",
+    "latitude": "32.82846850",
+    "longitude": "36.10556020"
+  },
+  {
+    "iso2": "DY",
+    "name": "Deir ez-Zor",
+    "native": "دير الزور",
+    "latitude": "35.26932360",
+    "longitude": "40.24011720"
+  },
+  {
+    "iso2": "HM",
+    "name": "Hama",
+    "native": "حماة",
+    "latitude": "35.30948900",
+    "longitude": "37.27042220"
+  },
+  {
+    "iso2": "HI",
+    "name": "Homs",
+    "native": "حمص",
+    "latitude": "34.47098210",
+    "longitude": "38.15026220"
+  },
+  {
+    "iso2": "ID",
+    "name": "Idlib",
+    "native": "إدلب",
+    "latitude": "35.85959740",
+    "longitude": "36.57137010"
+  },
+  {
+    "iso2": "LA",
+    "name": "Latakia",
+    "native": "اللاذقية",
+    "latitude": "35.57861980",
+    "longitude": "35.98146910"
+  },
+  {
+    "iso2": "QU",
+    "name": "Quneitra",
+    "native": "القنيطرة",
+    "latitude": "33.05377590",
+    "longitude": "35.90470940"
+  },
+  {
+    "iso2": "RD",
+    "name": "Rif Dimashq",
+    "native": "ريف دمشق",
+    "latitude": "33.47082340",
+    "longitude": "37.64763200"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tartus",
+    "native": "طرطوس",
+    "latitude": "34.94525530",
+    "longitude": "36.07532610"
+  }
+]

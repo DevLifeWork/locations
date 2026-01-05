@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "BC",
+    "name": "Banská Bystrica",
+    "native": "Banská Bystrica",
+    "latitude": "48.73838950",
+    "longitude": "19.15858050"
+  },
+  {
+    "iso2": "BL",
+    "name": "Bratislava",
+    "native": "Bratislava",
+    "latitude": "48.15576690",
+    "longitude": "17.13142030"
+  },
+  {
+    "iso2": "KI",
+    "name": "Košice",
+    "native": "Košice",
+    "latitude": "48.71722720",
+    "longitude": "21.24967740"
+  },
+  {
+    "iso2": "NI",
+    "name": "Nitra",
+    "native": "Nitra",
+    "latitude": "48.31295000",
+    "longitude": "18.08945930"
+  },
+  {
+    "iso2": "PV",
+    "name": "Prešov",
+    "native": "Prešov",
+    "latitude": "49.11176850",
+    "longitude": "21.18759780"
+  },
+  {
+    "iso2": "TC",
+    "name": "Trenčín",
+    "native": "Trenčín",
+    "latitude": "48.91380300",
+    "longitude": "18.09311970"
+  },
+  {
+    "iso2": "TA",
+    "name": "Trnava",
+    "native": "Trnava",
+    "latitude": "48.37676520",
+    "longitude": "17.58581750"
+  },
+  {
+    "iso2": "ZI",
+    "name": "Žilina",
+    "native": "Žilina",
+    "latitude": "49.17754550",
+    "longitude": "19.20581800"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "iso2": "AUK",
+    "name": "Auckland",
+    "native": "Auckland",
+    "latitude": "-36.85209500",
+    "longitude": "174.76318030"
+  },
+  {
+    "iso2": "BOP",
+    "name": "Bay of Plenty",
+    "native": "Bay of Plenty",
+    "latitude": "-37.49691850",
+    "longitude": "176.92283490"
+  },
+  {
+    "iso2": "CAN",
+    "name": "Canterbury",
+    "native": "Canterbury",
+    "latitude": "-43.49417620",
+    "longitude": "171.80984480"
+  },
+  {
+    "iso2": "CIT",
+    "name": "Chatham Islands",
+    "native": "Chatham Islands",
+    "latitude": "-43.91753400",
+    "longitude": "-176.18734000"
+  },
+  {
+    "iso2": "GIS",
+    "name": "Gisborne",
+    "native": "Gisborne",
+    "latitude": "-38.15322870",
+    "longitude": "178.13675240"
+  },
+  {
+    "iso2": "HKB",
+    "name": "Hawke's Bay",
+    "native": "Hawke's Bay",
+    "latitude": "-39.52565120",
+    "longitude": "176.76114570"
+  },
+  {
+    "iso2": "MWT",
+    "name": "Manawatu-Whanganui",
+    "native": "Manawatu-Wanganui",
+    "latitude": "-39.64077340",
+    "longitude": "175.57135570"
+  },
+  {
+    "iso2": "MBH",
+    "name": "Marlborough",
+    "native": "Marlborough",
+    "latitude": "-41.47447470",
+    "longitude": "173.83302630"
+  },
+  {
+    "iso2": "NSN",
+    "name": "Nelson",
+    "native": "Nelson",
+    "latitude": "-41.27108490",
+    "longitude": "173.28367560"
+  },
+  {
+    "iso2": "NTL",
+    "name": "Northland",
+    "native": "Northland",
+    "latitude": "-35.37550910",
+    "longitude": "173.94701060"
+  },
+  {
+    "iso2": "OTA",
+    "name": "Otago",
+    "native": "Otago",
+    "latitude": "-45.39750530",
+    "longitude": "170.17789180"
+  },
+  {
+    "iso2": "STL",
+    "name": "Southland",
+    "native": "Southland",
+    "latitude": "-45.92542660",
+    "longitude": "167.60684830"
+  },
+  {
+    "iso2": "TKI",
+    "name": "Taranaki",
+    "native": "Taranaki",
+    "latitude": "-39.38480640",
+    "longitude": "174.19735050"
+  },
+  {
+    "iso2": "TAS",
+    "name": "Tasman",
+    "native": "Tasman",
+    "latitude": "-41.30222100",
+    "longitude": "172.89453190"
+  },
+  {
+    "iso2": "WKO",
+    "name": "Waikato",
+    "native": "Waikato",
+    "latitude": "-37.77922720",
+    "longitude": "175.20103240"
+  },
+  {
+    "iso2": "WGN",
+    "name": "Wellington",
+    "native": "Wellington",
+    "latitude": "-41.22354740",
+    "longitude": "175.41575760"
+  },
+  {
+    "iso2": "WTC",
+    "name": "West Coast",
+    "native": "West Coast",
+    "latitude": "-42.56388960",
+    "longitude": "171.45233400"
+  }
+]

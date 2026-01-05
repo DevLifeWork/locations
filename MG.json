@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "T",
+    "name": "Antananarivo",
+    "native": "Antananarivo",
+    "latitude": "-18.91001220",
+    "longitude": "47.52558090"
+  },
+  {
+    "iso2": "D",
+    "name": "Antsiranana",
+    "native": "Antsiranana",
+    "latitude": "-13.72297220",
+    "longitude": "49.18018360"
+  },
+  {
+    "iso2": "F",
+    "name": "Fianarantsoa",
+    "native": "Fianarantsoa",
+    "latitude": "-21.91742000",
+    "longitude": "46.87098510"
+  },
+  {
+    "iso2": "M",
+    "name": "Mahajanga",
+    "native": "Mahajanga",
+    "latitude": "-16.59441040",
+    "longitude": "46.17197960"
+  },
+  {
+    "iso2": "A",
+    "name": "Toamasina",
+    "native": "Toamasina",
+    "latitude": "-18.15539850",
+    "longitude": "49.40983520"
+  },
+  {
+    "iso2": "U",
+    "name": "Toliara",
+    "native": "Toliara",
+    "latitude": "-23.35417300",
+    "longitude": "43.66966000"
+  }
+]

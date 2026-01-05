@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "FUN",
+    "name": "Funafuti",
+    "native": "Funfuta",
+    "latitude": "-8.52114710",
+    "longitude": "179.19619260"
+  },
+  {
+    "iso2": "NMG",
+    "name": "Nanumanga",
+    "native": "Nanumga",
+    "latitude": "-6.28580190",
+    "longitude": "176.31992800"
+  },
+  {
+    "iso2": "NMA",
+    "name": "Nanumea",
+    "native": "Stiff",
+    "latitude": "-5.68173380",
+    "longitude": "176.12717870"
+  },
+  {
+    "iso2": "NIT",
+    "name": "Niutao Island Council",
+    "native": "Nutoo Island Council",
+    "latitude": "-6.10642580",
+    "longitude": "177.34384290"
+  },
+  {
+    "iso2": "NUI",
+    "name": "Nui",
+    "native": "Great",
+    "latitude": "-7.22075990",
+    "longitude": "177.14611220"
+  },
+  {
+    "iso2": "NKF",
+    "name": "Nukufetau",
+    "native": "Nuquosa",
+    "latitude": "-8.11592640",
+    "longitude": "178.47981650"
+  },
+  {
+    "iso2": "NKL",
+    "name": "Nukulaelae",
+    "native": "Nukulaelae",
+    "latitude": "-9.17541730",
+    "longitude": "179.63677920"
+  },
+  {
+    "iso2": "VAI",
+    "name": "Vaitupu",
+    "native": "Vaitupu",
+    "latitude": "-7.47673270",
+    "longitude": "178.67476750"
+  }
+]

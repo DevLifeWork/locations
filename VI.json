@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "SC",
+    "name": "Saint Croix",
+    "native": "Holy cross",
+    "latitude": "17.72912400",
+    "longitude": "-64.75891560"
+  },
+  {
+    "iso2": "SJ",
+    "name": "Saint John",
+    "native": "Saint John",
+    "latitude": "18.33560130",
+    "longitude": "-64.75504060"
+  },
+  {
+    "iso2": "ST",
+    "name": "Saint Thomas",
+    "native": "Saint Thomas",
+    "latitude": "18.34290810",
+    "longitude": "-64.91889970"
+  }
+]

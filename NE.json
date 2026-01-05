@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "1",
+    "name": "Agadez",
+    "native": "Agadez",
+    "latitude": "19.42111150",
+    "longitude": "10.68469870"
+  },
+  {
+    "iso2": "2",
+    "name": "Diffa",
+    "native": "Distraction",
+    "latitude": "13.48808750",
+    "longitude": "12.51362660"
+  },
+  {
+    "iso2": "3",
+    "name": "Dosso",
+    "native": "Dossier",
+    "latitude": "13.16580090",
+    "longitude": "3.30680750"
+  },
+  {
+    "iso2": "4",
+    "name": "Maradi",
+    "native": "Marigi",
+    "latitude": "14.22400000",
+    "longitude": "7.47178770"
+  },
+  {
+    "iso2": "8",
+    "name": "Niamey",
+    "native": "Niamey",
+    "latitude": "13.51361111",
+    "longitude": "2.10888889"
+  },
+  {
+    "iso2": "5",
+    "name": "Tahoua",
+    "native": "Unité",
+    "latitude": "16.15767450",
+    "longitude": "5.32826520"
+  },
+  {
+    "iso2": "6",
+    "name": "Tillabéri",
+    "native": "Tilla",
+    "latitude": "13.72510680",
+    "longitude": "1.69614560"
+  },
+  {
+    "iso2": "7",
+    "name": "Zinder",
+    "native": "Zinder",
+    "latitude": "15.17870000",
+    "longitude": "9.70741080"
+  }
+]

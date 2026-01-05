@@ -1,0 +1,30 @@
+[
+  {
+    "iso2": "TRK",
+    "name": "Chuuk",
+    "native": "Chuuk",
+    "latitude": "7.43937930",
+    "longitude": "151.85155380"
+  },
+  {
+    "iso2": "KSA",
+    "name": "Kosrae",
+    "native": "Kosrae",
+    "latitude": "5.30956180",
+    "longitude": "162.98148770"
+  },
+  {
+    "iso2": "PNI",
+    "name": "Pohnpei",
+    "native": "Pohnpei",
+    "latitude": "6.88704670",
+    "longitude": "158.24061380"
+  },
+  {
+    "iso2": "YAP",
+    "name": "Yap",
+    "native": "Yap",
+    "latitude": "9.54626830",
+    "longitude": "138.16515990"
+  }
+]

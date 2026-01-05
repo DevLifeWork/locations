@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "A",
+    "name": "Anjouan",
+    "native": "أنجوان",
+    "latitude": "-12.22656810",
+    "longitude": "44.41070490"
+  },
+  {
+    "iso2": "G",
+    "name": "Grande Comore",
+    "native": "قادم طويل القامة",
+    "latitude": "-11.65256880",
+    "longitude": "43.33097060"
+  },
+  {
+    "iso2": "M",
+    "name": "Mohéli",
+    "native": "موهلي",
+    "latitude": "-12.32045730",
+    "longitude": "43.72043130"
+  }
+]

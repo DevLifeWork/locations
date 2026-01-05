@@ -1,0 +1,79 @@
+[
+  {
+    "iso2": "01",
+    "name": "Balzers",
+    "native": "Balzern",
+    "latitude": "47.06888220",
+    "longitude": "9.50615900"
+  },
+  {
+    "iso2": "02",
+    "name": "Eschen",
+    "native": "Eschen",
+    "latitude": "47.21262740",
+    "longitude": "9.52332020"
+  },
+  {
+    "iso2": "03",
+    "name": "Gamprin",
+    "native": "Gamprin",
+    "latitude": "47.21324900",
+    "longitude": "9.50251950"
+  },
+  {
+    "iso2": "04",
+    "name": "Mauren",
+    "native": "Mauren",
+    "latitude": "47.21892850",
+    "longitude": "9.54173500"
+  },
+  {
+    "iso2": "05",
+    "name": "Planken",
+    "native": "Planken",
+    "latitude": "47.18588480",
+    "longitude": "9.54522110"
+  },
+  {
+    "iso2": "06",
+    "name": "Ruggell",
+    "native": "Ruggell",
+    "latitude": "47.23975750",
+    "longitude": "9.52628710"
+  },
+  {
+    "iso2": "07",
+    "name": "Schaan",
+    "native": "Schaan",
+    "latitude": "47.16633970",
+    "longitude": "9.51031200"
+  },
+  {
+    "iso2": "08",
+    "name": "Schellenberg",
+    "native": "Schellenberg",
+    "latitude": "47.23096600",
+    "longitude": "9.54678430"
+  },
+  {
+    "iso2": "09",
+    "name": "Triesen",
+    "native": "Versuche",
+    "latitude": "47.10979880",
+    "longitude": "9.52482960"
+  },
+  {
+    "iso2": "10",
+    "name": "Triesenberg",
+    "native": "Triesenberg",
+    "latitude": "47.11861810",
+    "longitude": "9.54336630"
+  },
+  {
+    "iso2": "11",
+    "name": "Vaduz",
+    "native": "Vaduz",
+    "latitude": "47.14103030",
+    "longitude": "9.52092770"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "iso2": "Z",
+    "name": "Amazonas",
+    "native": "Amazonas",
+    "latitude": "3.42257500",
+    "longitude": "-65.72323100"
+  },
+  {
+    "iso2": "B",
+    "name": "Anzoátegui",
+    "native": "Anzoátegui",
+    "latitude": "9.01979250",
+    "longitude": "-64.21680010"
+  },
+  {
+    "iso2": "C",
+    "name": "Apure",
+    "native": "Apure",
+    "latitude": "7.07357810",
+    "longitude": "-68.82020250"
+  },
+  {
+    "iso2": "D",
+    "name": "Aragua",
+    "native": "Aragua",
+    "latitude": "9.98975640",
+    "longitude": "-67.08392570"
+  },
+  {
+    "iso2": "E",
+    "name": "Barinas",
+    "native": "Barinas",
+    "latitude": "8.61827370",
+    "longitude": "-70.22740650"
+  },
+  {
+    "iso2": "F",
+    "name": "Bolívar",
+    "native": "Bolívar",
+    "latitude": "8.00187090",
+    "longitude": "-66.11093180"
+  },
+  {
+    "iso2": "G",
+    "name": "Carabobo",
+    "native": "Carabobo",
+    "latitude": "10.21372580",
+    "longitude": "-68.03963450"
+  },
+  {
+    "iso2": "H",
+    "name": "Cojedes",
+    "native": "Cojedes",
+    "latitude": "9.30944570",
+    "longitude": "-68.35905460"
+  },
+  {
+    "iso2": "Y",
+    "name": "Delta Amacuro",
+    "native": "Delta Amacuro",
+    "latitude": "8.94145990",
+    "longitude": "-61.34032730"
+  },
+  {
+    "iso2": "A",
+    "name": "Distrito Capital",
+    "native": "Distrito Capital",
+    "latitude": "10.47495430",
+    "longitude": "-66.97080410"
+  },
+  {
+    "iso2": "I",
+    "name": "Falcón",
+    "native": "Falcón",
+    "latitude": "11.27394600",
+    "longitude": "-69.58342050"
+  },
+  {
+    "iso2": "J",
+    "name": "Guárico",
+    "native": "Guárico",
+    "latitude": "8.83785850",
+    "longitude": "-66.38210000"
+  },
+  {
+    "iso2": "X",
+    "name": "La Guaira",
+    "native": "La Guaira",
+    "latitude": "10.60003840",
+    "longitude": "-66.92964050"
+  },
+  {
+    "iso2": "K",
+    "name": "Lara",
+    "native": "Lara",
+    "latitude": "10.07142660",
+    "longitude": "-70.01632410"
+  },
+  {
+    "iso2": "L",
+    "name": "Mérida",
+    "native": "Mérida",
+    "latitude": "8.49117050",
+    "longitude": "-71.30434390"
+  },
+  {
+    "iso2": "M",
+    "name": "Miranda",
+    "native": "Miranda",
+    "latitude": "10.32335100",
+    "longitude": "-66.48421210"
+  },
+  {
+    "iso2": "N",
+    "name": "Monagas",
+    "native": "Monagas",
+    "latitude": "9.34378460",
+    "longitude": "-63.15893180"
+  },
+  {
+    "iso2": "O",
+    "name": "Nueva Esparta",
+    "native": "Nueva Esparta",
+    "latitude": "10.96454150",
+    "longitude": "-64.09754470"
+  },
+  {
+    "iso2": "P",
+    "name": "Portuguesa",
+    "native": "portugués",
+    "latitude": "8.96748080",
+    "longitude": "-69.39152050"
+  },
+  {
+    "iso2": "R",
+    "name": "Sucre",
+    "native": "Sucre",
+    "latitude": "10.42901500",
+    "longitude": "-63.56499990"
+  },
+  {
+    "iso2": "S",
+    "name": "Táchira",
+    "native": "Táchira",
+    "latitude": "8.02197480",
+    "longitude": "-72.02057630"
+  },
+  {
+    "iso2": "T",
+    "name": "Trujillo",
+    "native": "Trujillo",
+    "latitude": "9.49581290",
+    "longitude": "-70.76889070"
+  },
+  {
+    "iso2": "W",
+    "name": "Venezuela",
+    "native": "Venezuela",
+    "latitude": "8.00187090",
+    "longitude": "-66.11093180"
+  },
+  {
+    "iso2": "U",
+    "name": "Yaracuy",
+    "native": "Yaracuy",
+    "latitude": "10.30403120",
+    "longitude": "-68.70140180"
+  },
+  {
+    "iso2": "V",
+    "name": "Zulia",
+    "native": "Zulia",
+    "latitude": "10.10650990",
+    "longitude": "-71.86413070"
+  }
+]

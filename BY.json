@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "BR",
+    "name": "Brest",
+    "native": "Брэст",
+    "latitude": "52.09375100",
+    "longitude": "23.68518510"
+  },
+  {
+    "iso2": "HO",
+    "name": "Gomel",
+    "native": "Гомель",
+    "latitude": "52.42389360",
+    "longitude": "31.01316980"
+  },
+  {
+    "iso2": "HR",
+    "name": "Grodno",
+    "native": "Гродна",
+    "latitude": "53.68345990",
+    "longitude": "23.83426480"
+  },
+  {
+    "iso2": "MI",
+    "name": "Minsk",
+    "native": "Мінск",
+    "latitude": "53.90247160",
+    "longitude": "27.56182250"
+  },
+  {
+    "iso2": "HM",
+    "name": "Minsk",
+    "native": "Мінск",
+    "latitude": "53.90247160",
+    "longitude": "27.56182250"
+  },
+  {
+    "iso2": "MA",
+    "name": "Mogilev",
+    "native": "Магілёў",
+    "latitude": "53.90902450",
+    "longitude": "30.34298380"
+  },
+  {
+    "iso2": "VI",
+    "name": "Vitebsk",
+    "native": "Віцебск",
+    "latitude": "55.23819720",
+    "longitude": "28.77422030"
+  }
+]

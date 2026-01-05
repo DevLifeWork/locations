@@ -1,0 +1,289 @@
+[
+  {
+    "iso2": "BE",
+    "name": "Beyla",
+    "native": "Wedla",
+    "latitude": "8.90943200",
+    "longitude": "-8.36747550"
+  },
+  {
+    "iso2": "BF",
+    "name": "Boffa",
+    "native": "Lampe",
+    "latitude": "10.18082540",
+    "longitude": "-14.03916150"
+  },
+  {
+    "iso2": "B",
+    "name": "Boké",
+    "native": "Boké",
+    "latitude": "11.34068980",
+    "longitude": "-13.94407240"
+  },
+  {
+    "iso2": "BK",
+    "name": "Boké",
+    "native": "Boké",
+    "latitude": "11.34068980",
+    "longitude": "-13.94407240"
+  },
+  {
+    "iso2": "C",
+    "name": "Conakry",
+    "native": "Conakry",
+    "latitude": "9.51706020",
+    "longitude": "-13.69984340"
+  },
+  {
+    "iso2": "CO",
+    "name": "Coyah",
+    "native": "Coyah",
+    "latitude": "9.70904100",
+    "longitude": "-13.38895600"
+  },
+  {
+    "iso2": "DB",
+    "name": "Dabola",
+    "native": "Dabole",
+    "latitude": "10.74217200",
+    "longitude": "-11.10648600"
+  },
+  {
+    "iso2": "DL",
+    "name": "Dalaba",
+    "native": "Délinquant",
+    "latitude": "10.68681760",
+    "longitude": "-12.24906970"
+  },
+  {
+    "iso2": "DI",
+    "name": "Dinguiraye",
+    "native": "Dinguiraye",
+    "latitude": "11.53254390",
+    "longitude": "-10.67272680"
+  },
+  {
+    "iso2": "DU",
+    "name": "Dubréka",
+    "native": "Surnommer",
+    "latitude": "9.79073480",
+    "longitude": "-13.51477350"
+  },
+  {
+    "iso2": "F",
+    "name": "Faranah",
+    "native": "Faranah",
+    "latitude": "10.31432030",
+    "longitude": "-10.89009700"
+  },
+  {
+    "iso2": "FA",
+    "name": "Faranah",
+    "native": "Faranah",
+    "latitude": "10.04249300",
+    "longitude": "-10.74082400"
+  },
+  {
+    "iso2": "FO",
+    "name": "Forécariah",
+    "native": "Florécariah",
+    "latitude": "9.43000880",
+    "longitude": "-13.08338590"
+  },
+  {
+    "iso2": "FR",
+    "name": "Fria",
+    "native": "Gratuit",
+    "latitude": "10.36745430",
+    "longitude": "-13.58418710"
+  },
+  {
+    "iso2": "GA",
+    "name": "Gaoual",
+    "native": "Gaoual",
+    "latitude": "11.72434350",
+    "longitude": "-13.24778750"
+  },
+  {
+    "iso2": "GU",
+    "name": "Guéckédou",
+    "native": "Guidyou",
+    "latitude": "8.56496880",
+    "longitude": "-10.13111630"
+  },
+  {
+    "iso2": "KA",
+    "name": "Kankan",
+    "native": "Non",
+    "latitude": "10.38351690",
+    "longitude": "-9.30693540"
+  },
+  {
+    "iso2": "K",
+    "name": "Kankan",
+    "native": "Non",
+    "latitude": "10.38351690",
+    "longitude": "-9.30693540"
+  },
+  {
+    "iso2": "KE",
+    "name": "Kérouané",
+    "native": "Bronzé",
+    "latitude": "9.27056870",
+    "longitude": "-9.00761960"
+  },
+  {
+    "iso2": "D",
+    "name": "Kindia",
+    "native": "Kindia",
+    "latitude": "10.03680000",
+    "longitude": "-12.82602150"
+  },
+  {
+    "iso2": "KD",
+    "name": "Kindia",
+    "native": "Kindia",
+    "latitude": "10.03680000",
+    "longitude": "-12.82602150"
+  },
+  {
+    "iso2": "KS",
+    "name": "Kissidougou",
+    "native": "Kissidougou",
+    "latitude": "9.19238900",
+    "longitude": "-10.09826900"
+  },
+  {
+    "iso2": "KB",
+    "name": "Koubia",
+    "native": "Koubia",
+    "latitude": "11.58235400",
+    "longitude": "-11.89202370"
+  },
+  {
+    "iso2": "KN",
+    "name": "Koundara",
+    "native": "Koundara",
+    "latitude": "12.48515400",
+    "longitude": "-13.29850900"
+  },
+  {
+    "iso2": "KO",
+    "name": "Kouroussa",
+    "native": "Kouroussa",
+    "latitude": "10.64892290",
+    "longitude": "-9.88505860"
+  },
+  {
+    "iso2": "LA",
+    "name": "Labé",
+    "native": "Labé",
+    "latitude": "11.35419390",
+    "longitude": "-12.34638750"
+  },
+  {
+    "iso2": "L",
+    "name": "Labé",
+    "native": "Labé",
+    "latitude": "11.32320420",
+    "longitude": "-12.28913140"
+  },
+  {
+    "iso2": "LE",
+    "name": "Lélouma",
+    "native": "Lélouma",
+    "latitude": "11.42572330",
+    "longitude": "-12.68285210"
+  },
+  {
+    "iso2": "LO",
+    "name": "Lola",
+    "native": "Lola",
+    "latitude": "8.01669610",
+    "longitude": "-8.30784260"
+  },
+  {
+    "iso2": "MC",
+    "name": "Macenta",
+    "native": "Sa mélodie",
+    "latitude": "8.29482920",
+    "longitude": "-9.20944630"
+  },
+  {
+    "iso2": "ML",
+    "name": "Mali",
+    "native": "Mali",
+    "latitude": "12.04204930",
+    "longitude": "-12.26230610"
+  },
+  {
+    "iso2": "M",
+    "name": "Mamou",
+    "native": "Maman",
+    "latitude": "10.66192690",
+    "longitude": "-12.11395420"
+  },
+  {
+    "iso2": "MM",
+    "name": "Mamou",
+    "native": "Maman",
+    "latitude": "10.66192690",
+    "longitude": "-12.11395420"
+  },
+  {
+    "iso2": "MD",
+    "name": "Mandiana",
+    "native": "Mandiana",
+    "latitude": "10.61728270",
+    "longitude": "-8.69857160"
+  },
+  {
+    "iso2": "N",
+    "name": "Nzérékoré",
+    "native": "Nzérékor",
+    "latitude": "7.89328840",
+    "longitude": "-8.88129220"
+  },
+  {
+    "iso2": "NZ",
+    "name": "Nzérékoré",
+    "native": "Nzérékor",
+    "latitude": "7.89328840",
+    "longitude": "-8.88129220"
+  },
+  {
+    "iso2": "PI",
+    "name": "Pita",
+    "native": "Pita",
+    "latitude": "10.89942950",
+    "longitude": "-12.63609100"
+  },
+  {
+    "iso2": "SI",
+    "name": "Siguiri",
+    "native": "Siguiri",
+    "latitude": "11.41481130",
+    "longitude": "-9.17883040"
+  },
+  {
+    "iso2": "TE",
+    "name": "Télimélé",
+    "native": "Bord d'hiver",
+    "latitude": "10.90893640",
+    "longitude": "-13.02993310"
+  },
+  {
+    "iso2": "TO",
+    "name": "Tougué",
+    "native": "Tougué",
+    "latitude": "11.43945660",
+    "longitude": "-11.66294840"
+  },
+  {
+    "iso2": "YO",
+    "name": "Yomou",
+    "native": "Yomou",
+    "latitude": "7.56962790",
+    "longitude": "-9.25915710"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "iso2": "BO",
+    "name": "Boaco",
+    "native": "Reno",
+    "latitude": "12.46928400",
+    "longitude": "-85.66146820"
+  },
+  {
+    "iso2": "CA",
+    "name": "Carazo",
+    "native": "Carazo",
+    "latitude": "11.66199850",
+    "longitude": "-86.31256970"
+  },
+  {
+    "iso2": "CI",
+    "name": "Chinandega",
+    "native": "Chinandega",
+    "latitude": "12.77779620",
+    "longitude": "-87.26958400"
+  },
+  {
+    "iso2": "CO",
+    "name": "Chontales",
+    "native": "Chontales",
+    "latitude": "11.98767530",
+    "longitude": "-85.18607980"
+  },
+  {
+    "iso2": "ES",
+    "name": "Estelí",
+    "native": "Estelí",
+    "latitude": "13.09312410",
+    "longitude": "-86.35544360"
+  },
+  {
+    "iso2": "GR",
+    "name": "Granada",
+    "native": "Granada",
+    "latitude": "11.93440730",
+    "longitude": "-85.95600050"
+  },
+  {
+    "iso2": "JI",
+    "name": "Jinotega",
+    "native": "Jinotega",
+    "latitude": "13.08839070",
+    "longitude": "-85.99939970"
+  },
+  {
+    "iso2": "LE",
+    "name": "León",
+    "native": "León",
+    "latitude": "12.50920370",
+    "longitude": "-86.66110830"
+  },
+  {
+    "iso2": "MD",
+    "name": "Madriz",
+    "native": "Madriz",
+    "latitude": "13.42728710",
+    "longitude": "-86.40162200"
+  },
+  {
+    "iso2": "MN",
+    "name": "Managua",
+    "native": "Gerencia",
+    "latitude": "12.10805850",
+    "longitude": "-86.35058080"
+  },
+  {
+    "iso2": "MS",
+    "name": "Masaya",
+    "native": "Es divertido",
+    "latitude": "11.97364740",
+    "longitude": "-86.09605470"
+  },
+  {
+    "iso2": "MT",
+    "name": "Matagalpa",
+    "native": "Matagalpa",
+    "latitude": "12.94032300",
+    "longitude": "-85.69609420"
+  },
+  {
+    "iso2": "AN",
+    "name": "North Caribbean Coast",
+    "native": "Costa del Caribe del Norte",
+    "latitude": "14.05574990",
+    "longitude": "-83.74757650"
+  },
+  {
+    "iso2": "NS",
+    "name": "Nueva Segovia",
+    "native": "Nueva Segovia",
+    "latitude": "13.77190230",
+    "longitude": "-86.05845420"
+  },
+  {
+    "iso2": "SJ",
+    "name": "Río San Juan",
+    "native": "Río San Juan",
+    "latitude": "11.30800260",
+    "longitude": "-84.75506930"
+  },
+  {
+    "iso2": "RI",
+    "name": "Rivas",
+    "native": "Rivas",
+    "latitude": "11.34346870",
+    "longitude": "-85.71596240"
+  },
+  {
+    "iso2": "AS",
+    "name": "South Caribbean Coast",
+    "native": "Costa del Caribe del Sur",
+    "latitude": "12.17932750",
+    "longitude": "-83.77740510"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "01",
+    "name": "Central Singapore",
+    "native": "Central Singapore",
+    "latitude": "1.28840000",
+    "longitude": "103.85350000"
+  },
+  {
+    "iso2": "02",
+    "name": "North East",
+    "native": "North East",
+    "latitude": "5.33411860",
+    "longitude": "100.27610770"
+  },
+  {
+    "iso2": "03",
+    "name": "North West",
+    "native": "North West",
+    "latitude": "1.45093820",
+    "longitude": "103.78495190"
+  },
+  {
+    "iso2": "04",
+    "name": "South East",
+    "native": "South East",
+    "latitude": "1.33523290",
+    "longitude": "103.95989310"
+  },
+  {
+    "iso2": "05",
+    "name": "South West",
+    "native": "South West",
+    "latitude": "5.28833890",
+    "longitude": "100.28150990"
+  }
+]

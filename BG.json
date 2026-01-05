@@ -1,0 +1,198 @@
+[
+  {
+    "iso2": "01",
+    "name": "Blagoevgrad",
+    "native": "Благоевград",
+    "latitude": "42.01110770",
+    "longitude": "23.09064570"
+  },
+  {
+    "iso2": "02",
+    "name": "Burgas",
+    "native": "Бургас",
+    "latitude": "42.49366160",
+    "longitude": "27.47212760"
+  },
+  {
+    "iso2": "08",
+    "name": "Dobrich",
+    "native": "Добрич",
+    "latitude": "43.57278600",
+    "longitude": "27.82728020"
+  },
+  {
+    "iso2": "07",
+    "name": "Gabrovo",
+    "native": "Габрово",
+    "latitude": "42.86847000",
+    "longitude": "25.31688900"
+  },
+  {
+    "iso2": "26",
+    "name": "Haskovo",
+    "native": "Хасково",
+    "latitude": "41.93441780",
+    "longitude": "25.55546720"
+  },
+  {
+    "iso2": "09",
+    "name": "Kardzhali",
+    "native": "Кърджали",
+    "latitude": "41.64374600",
+    "longitude": "25.37221560"
+  },
+  {
+    "iso2": "10",
+    "name": "Kyustendil",
+    "native": "Кюстендил",
+    "latitude": "42.28687990",
+    "longitude": "22.69396350"
+  },
+  {
+    "iso2": "11",
+    "name": "Lovech",
+    "native": "Ловеч",
+    "latitude": "43.13677980",
+    "longitude": "24.71393350"
+  },
+  {
+    "iso2": "12",
+    "name": "Montana",
+    "native": "Монтана",
+    "latitude": "43.40851480",
+    "longitude": "23.22575890"
+  },
+  {
+    "iso2": "13",
+    "name": "Pazardzhik",
+    "native": "Пазарджик",
+    "latitude": "42.19275670",
+    "longitude": "24.33362260"
+  },
+  {
+    "iso2": "14",
+    "name": "Pernik",
+    "native": "Перник",
+    "latitude": "42.60519900",
+    "longitude": "23.03779160"
+  },
+  {
+    "iso2": "15",
+    "name": "Pleven",
+    "native": "Плевен",
+    "latitude": "43.40902200",
+    "longitude": "24.61801230"
+  },
+  {
+    "iso2": "16",
+    "name": "Plovdiv",
+    "native": "Плодов",
+    "latitude": "42.13540790",
+    "longitude": "24.74529040"
+  },
+  {
+    "iso2": "17",
+    "name": "Razgrad",
+    "native": "Разград",
+    "latitude": "43.52717050",
+    "longitude": "26.52412280"
+  },
+  {
+    "iso2": "18",
+    "name": "Ruse",
+    "native": "Русе",
+    "latitude": "43.83559640",
+    "longitude": "25.96561440"
+  },
+  {
+    "iso2": "27",
+    "name": "Shumen",
+    "native": "Шумен",
+    "latitude": "43.27123980",
+    "longitude": "26.93612860"
+  },
+  {
+    "iso2": "19",
+    "name": "Silistra",
+    "native": "Силистра",
+    "latitude": "44.11471010",
+    "longitude": "27.26714540"
+  },
+  {
+    "iso2": "20",
+    "name": "Sliven",
+    "native": "Сливен",
+    "latitude": "42.68167020",
+    "longitude": "26.32285690"
+  },
+  {
+    "iso2": "21",
+    "name": "Smolyan",
+    "native": "Смолян",
+    "latitude": "41.57741480",
+    "longitude": "24.70108710"
+  },
+  {
+    "iso2": "23",
+    "name": "Sofia",
+    "native": "София",
+    "latitude": "42.64191000",
+    "longitude": "23.97356320"
+  },
+  {
+    "iso2": "22",
+    "name": "Sofia City",
+    "native": "София град",
+    "latitude": "42.65431800",
+    "longitude": "23.33315720"
+  },
+  {
+    "iso2": "24",
+    "name": "Stara Zagora",
+    "native": "Стара Загора",
+    "latitude": "42.42577090",
+    "longitude": "25.63448550"
+  },
+  {
+    "iso2": "25",
+    "name": "Targovishte",
+    "native": "Търговище",
+    "latitude": "43.24623490",
+    "longitude": "26.56912510"
+  },
+  {
+    "iso2": "03",
+    "name": "Varna",
+    "native": "Варна",
+    "latitude": "43.20464770",
+    "longitude": "27.91054880"
+  },
+  {
+    "iso2": "04",
+    "name": "Veliko Tarnovo",
+    "native": "Велико Търново",
+    "latitude": "43.08205840",
+    "longitude": "25.63213120"
+  },
+  {
+    "iso2": "05",
+    "name": "Vidin",
+    "native": "Видин",
+    "latitude": "43.98572420",
+    "longitude": "22.87721940"
+  },
+  {
+    "iso2": "06",
+    "name": "Vratsa",
+    "native": "Враца",
+    "latitude": "43.21018060",
+    "longitude": "23.55292100"
+  },
+  {
+    "iso2": "28",
+    "name": "Yambol",
+    "native": "Ямбол",
+    "latitude": "42.48414940",
+    "longitude": "26.50352960"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "04",
+    "name": "Famagusta (Mağusa)",
+    "native": "Αμμάγκουστ (Αμμάγκουστε)",
+    "latitude": "35.13521370",
+    "longitude": "33.92398310"
+  },
+  {
+    "iso2": "06",
+    "name": "Kyrenia (Keryneia)",
+    "native": "Kyrenia (Keryneia)",
+    "latitude": "35.29514810",
+    "longitude": "33.27691550"
+  },
+  {
+    "iso2": "03",
+    "name": "Larnaca (Larnaka)",
+    "native": "Larnaca (Larnaka)",
+    "latitude": "34.86974840",
+    "longitude": "33.60920970"
+  },
+  {
+    "iso2": "02",
+    "name": "Limassol (Leymasun)",
+    "native": "Λεουμασό (Leymasun)",
+    "latitude": "34.69114850",
+    "longitude": "33.00783840"
+  },
+  {
+    "iso2": "01",
+    "name": "Nicosia (Lefkoşa)",
+    "native": "Λευκωσία (Λευκωσία)",
+    "latitude": "35.15654640",
+    "longitude": "33.37056260"
+  },
+  {
+    "iso2": "05",
+    "name": "Paphos (Pafos)",
+    "native": "Paphos (PAFOS)",
+    "latitude": "34.78129780",
+    "longitude": "32.42140970"
+  }
+]

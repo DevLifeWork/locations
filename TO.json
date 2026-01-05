@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "02",
+    "name": "Haʻapai",
+    "native": "Haʻapai",
+    "latitude": "-20.05874040",
+    "longitude": "-174.62299190"
+  },
+  {
+    "iso2": "01",
+    "name": "ʻEua",
+    "native": "ʻEua",
+    "latitude": "-21.37058280",
+    "longitude": "-174.93888430"
+  },
+  {
+    "iso2": "03",
+    "name": "Niuas",
+    "native": "Niuas",
+    "latitude": "-15.95940000",
+    "longitude": "-173.78300000"
+  },
+  {
+    "iso2": "04",
+    "name": "Tongatapu",
+    "native": "Tongatapu",
+    "latitude": "-21.16782530",
+    "longitude": "-175.27386910"
+  },
+  {
+    "iso2": "05",
+    "name": "Vavaʻu",
+    "native": "Vavaʻu",
+    "latitude": "-18.62314680",
+    "longitude": "-174.00213800"
+  }
+]

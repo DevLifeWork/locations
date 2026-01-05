@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "A",
+    "name": "Ahal",
+    "native": "Mümkin",
+    "latitude": "38.83955480",
+    "longitude": "58.86101860"
+  },
+  {
+    "iso2": "S",
+    "name": "Ashgabat",
+    "native": "Ashgabat",
+    "latitude": "37.94046480",
+    "longitude": "58.38234870"
+  },
+  {
+    "iso2": "B",
+    "name": "Balkan",
+    "native": "Balkan",
+    "latitude": "39.93537140",
+    "longitude": "54.91200550"
+  },
+  {
+    "iso2": "D",
+    "name": "Daşoguz",
+    "native": "Daş",
+    "latitude": "41.83687370",
+    "longitude": "59.96519040"
+  },
+  {
+    "iso2": "L",
+    "name": "Lebap",
+    "native": "Lebap",
+    "latitude": "38.81311390",
+    "longitude": "63.05132180"
+  },
+  {
+    "iso2": "M",
+    "name": "Mary",
+    "native": "Mary",
+    "latitude": "37.13029160",
+    "longitude": "62.40195130"
+  }
+]

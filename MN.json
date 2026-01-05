@@ -1,0 +1,156 @@
+[
+  {
+    "iso2": "073",
+    "name": "Arkhangai",
+    "native": "Архангай",
+    "latitude": "47.86264600",
+    "longitude": "101.03162830"
+  },
+  {
+    "iso2": "071",
+    "name": "Bayan-Ölgii",
+    "native": "Баян-Өлгий",
+    "latitude": "48.54700830",
+    "longitude": "89.85493580"
+  },
+  {
+    "iso2": "069",
+    "name": "Bayankhongor",
+    "native": "Баянхонгор",
+    "latitude": "45.23809370",
+    "longitude": "99.51467990"
+  },
+  {
+    "iso2": "067",
+    "name": "Bulgan",
+    "native": "Булган",
+    "latitude": "48.95214380",
+    "longitude": "103.39655910"
+  },
+  {
+    "iso2": "037",
+    "name": "Darkhan-Uul",
+    "native": "Дархан-Уул",
+    "latitude": "49.37672910",
+    "longitude": "106.29013840"
+  },
+  {
+    "iso2": "061",
+    "name": "Dornod",
+    "native": "Дорнод",
+    "latitude": "47.67727810",
+    "longitude": "115.21771550"
+  },
+  {
+    "iso2": "063",
+    "name": "Dornogovi",
+    "native": "Дорноговь",
+    "latitude": "44.41796370",
+    "longitude": "109.77837530"
+  },
+  {
+    "iso2": "059",
+    "name": "Dundgovi",
+    "native": "Дундговь",
+    "latitude": "45.51867220",
+    "longitude": "106.26115620"
+  },
+  {
+    "iso2": "065",
+    "name": "Govi-Altai",
+    "native": "Говь-Алтай",
+    "latitude": "45.34631390",
+    "longitude": "95.93258060"
+  },
+  {
+    "iso2": "064",
+    "name": "Govisümber",
+    "native": "Говьсүмбэр",
+    "latitude": "46.46108270",
+    "longitude": "108.51731010"
+  },
+  {
+    "iso2": "039",
+    "name": "Khentii",
+    "native": "Хэнтий",
+    "latitude": "47.88598100",
+    "longitude": "110.42010430"
+  },
+  {
+    "iso2": "043",
+    "name": "Khovd",
+    "native": "Ховд",
+    "latitude": "46.89979770",
+    "longitude": "92.29596510"
+  },
+  {
+    "iso2": "041",
+    "name": "Khövsgöl",
+    "native": "Хөвсгөл",
+    "latitude": "50.22061960",
+    "longitude": "99.91704920"
+  },
+  {
+    "iso2": "053",
+    "name": "Ömnögovi",
+    "native": "Өмнөговь",
+    "latitude": "43.28236300",
+    "longitude": "104.11338640"
+  },
+  {
+    "iso2": "035",
+    "name": "Orkhon",
+    "native": "Орхон",
+    "latitude": "49.02437440",
+    "longitude": "104.29988630"
+  },
+  {
+    "iso2": "055",
+    "name": "Övörkhangai",
+    "native": "Өвөрхангай",
+    "latitude": "45.82970390",
+    "longitude": "102.72377690"
+  },
+  {
+    "iso2": "049",
+    "name": "Selenge",
+    "native": "Сэлэнгэ",
+    "latitude": "49.39101360",
+    "longitude": "107.06290340"
+  },
+  {
+    "iso2": "051",
+    "name": "Sükhbaatar",
+    "native": "Сүхбаатар",
+    "latitude": "46.20934170",
+    "longitude": "113.50771960"
+  },
+  {
+    "iso2": "047",
+    "name": "Töv",
+    "native": "Төв",
+    "latitude": "47.46925380",
+    "longitude": "106.55251610"
+  },
+  {
+    "iso2": "001",
+    "name": "Ulaanbaatar",
+    "native": "Улаанбаатар",
+    "latitude": "47.91846760",
+    "longitude": "106.91770160"
+  },
+  {
+    "iso2": "046",
+    "name": "Uvs",
+    "native": "Увс",
+    "latitude": "49.63138870",
+    "longitude": "92.95581860"
+  },
+  {
+    "iso2": "057",
+    "name": "Zavkhan",
+    "native": "Завхан",
+    "latitude": "48.31333550",
+    "longitude": "96.28505060"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "iso2": "10",
+    "name": "Abai",
+    "native": "Абай",
+    "latitude": "48.61633350",
+    "longitude": "78.78347910"
+  },
+  {
+    "iso2": "11",
+    "name": "Akmola",
+    "native": "Ақмола",
+    "latitude": "51.87423470",
+    "longitude": "69.85821320"
+  },
+  {
+    "iso2": "15",
+    "name": "Aktobe",
+    "native": "Ақтөбе",
+    "latitude": "48.25527720",
+    "longitude": "59.44991720"
+  },
+  {
+    "iso2": "19",
+    "name": "Almaty",
+    "native": "Алматы",
+    "latitude": "43.61369550",
+    "longitude": "77.13581360"
+  },
+  {
+    "iso2": "75",
+    "name": "Almaty",
+    "native": "Алматы",
+    "latitude": "43.61369550",
+    "longitude": "77.13581360"
+  },
+  {
+    "iso2": "71",
+    "name": "Astana",
+    "native": "Астана",
+    "latitude": "51.12822050",
+    "longitude": "71.43066820"
+  },
+  {
+    "iso2": "23",
+    "name": "Atyrau",
+    "native": "Атырау",
+    "latitude": "47.10761880",
+    "longitude": "51.91413300"
+  },
+  {
+    "iso2": "63",
+    "name": "East Kazakhstan",
+    "native": "Шығыс Қазақстан",
+    "latitude": "49.09737600",
+    "longitude": "84.76578170"
+  },
+  {
+    "iso2": "31",
+    "name": "Jambyl",
+    "native": "Жамбыл",
+    "latitude": "44.41684630",
+    "longitude": "72.13416600"
+  },
+  {
+    "iso2": "33",
+    "name": "Jetisu",
+    "native": "Жетісу",
+    "latitude": "45.53856920",
+    "longitude": "78.05831440"
+  },
+  {
+    "iso2": "35",
+    "name": "Karaganda",
+    "native": "Қарағанды",
+    "latitude": "49.17673220",
+    "longitude": "74.18112720"
+  },
+  {
+    "iso2": "39",
+    "name": "Kostanay",
+    "native": "Қостанай",
+    "latitude": "52.06156260",
+    "longitude": "62.93726890"
+  },
+  {
+    "iso2": "43",
+    "name": "Kyzylorda",
+    "native": "Қызылорда",
+    "latitude": "45.20588530",
+    "longitude": "63.91552020"
+  },
+  {
+    "iso2": "47",
+    "name": "Mangystau",
+    "native": "Маңғыстау",
+    "latitude": "44.43649180",
+    "longitude": "53.79999310"
+  },
+  {
+    "iso2": "59",
+    "name": "North Kazakhstan",
+    "native": "Солтүстік Қазақстан",
+    "latitude": "53.97971710",
+    "longitude": "69.04509020"
+  },
+  {
+    "iso2": "55",
+    "name": "Pavlodar",
+    "native": "Павлодар",
+    "latitude": "52.28575730",
+    "longitude": "76.94550350"
+  },
+  {
+    "iso2": "79",
+    "name": "Shymkent",
+    "native": "Шымкент",
+    "latitude": "42.34191770",
+    "longitude": "69.50723510"
+  },
+  {
+    "iso2": "61",
+    "name": "Turkistan",
+    "native": "Түркістан",
+    "latitude": "43.30194570",
+    "longitude": "68.27036980"
+  },
+  {
+    "iso2": "62",
+    "name": "Ulytau",
+    "native": "Ұлытау",
+    "latitude": "47.94224700",
+    "longitude": "64.89337140"
+  },
+  {
+    "iso2": "27",
+    "name": "West Kazakhstan",
+    "native": "Батыс Қазақстан",
+    "latitude": "49.55684790",
+    "longitude": "50.22274090"
+  }
+]

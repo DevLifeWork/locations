@@ -1,0 +1,142 @@
+[
+  {
+    "iso2": "33",
+    "name": "Bumthang ",
+    "native": "Bumthang ",
+    "latitude": "27.70791320",
+    "longitude": "90.76974350"
+  },
+  {
+    "iso2": "12",
+    "name": "Chukha ",
+    "native": "Chukha ",
+    "latitude": "27.05758030",
+    "longitude": "89.56381780"
+  },
+  {
+    "iso2": "22",
+    "name": "Dagana ",
+    "native": "Dagana ",
+    "latitude": "27.07466530",
+    "longitude": "89.87866850"
+  },
+  {
+    "iso2": "GA",
+    "name": "Gasa ",
+    "native": "Gasa ",
+    "latitude": "27.91908750",
+    "longitude": "89.78753180"
+  },
+  {
+    "iso2": "13",
+    "name": "Haa ",
+    "native": "Haa ",
+    "latitude": "27.35966580",
+    "longitude": "89.23575560"
+  },
+  {
+    "iso2": "44",
+    "name": "Lhuntse ",
+    "native": "Lhuntse ",
+    "latitude": "27.72874480",
+    "longitude": "91.13636240"
+  },
+  {
+    "iso2": "42",
+    "name": "Mongar ",
+    "native": "Mongar ",
+    "latitude": "27.27630050",
+    "longitude": "91.23753600"
+  },
+  {
+    "iso2": "11",
+    "name": "Paro ",
+    "native": "Paro ",
+    "latitude": "27.42859490",
+    "longitude": "89.41665160"
+  },
+  {
+    "iso2": "43",
+    "name": "Pemagatshel ",
+    "native": "Pemagatshel ",
+    "latitude": "27.00304150",
+    "longitude": "91.36770540"
+  },
+  {
+    "iso2": "23",
+    "name": "Punakha ",
+    "native": "Punakha ",
+    "latitude": "27.58428570",
+    "longitude": "89.85930940"
+  },
+  {
+    "iso2": "45",
+    "name": "Samdrup Jongkhar ",
+    "native": "Samdrup Jongkhar ",
+    "latitude": "26.80356820",
+    "longitude": "91.50392070"
+  },
+  {
+    "iso2": "14",
+    "name": "Samtse ",
+    "native": "Samtse ",
+    "latitude": "27.03525320",
+    "longitude": "89.01473440"
+  },
+  {
+    "iso2": "31",
+    "name": "Sarpang ",
+    "native": "Sarpang ",
+    "latitude": "26.98638970",
+    "longitude": "90.38006730"
+  },
+  {
+    "iso2": "15",
+    "name": "Thimphu ",
+    "native": "Thimphu ",
+    "latitude": "27.47122160",
+    "longitude": "89.63390410"
+  },
+  {
+    "iso2": "TY",
+    "name": "Trashi Yangtse\t",
+    "native": "Trashi Yangtse\t",
+    "latitude": "27.71758500",
+    "longitude": "91.19811020"
+  },
+  {
+    "iso2": "41",
+    "name": "Trashigang ",
+    "native": "Trashigang ",
+    "latitude": "27.28437780",
+    "longitude": "91.57425090"
+  },
+  {
+    "iso2": "32",
+    "name": "Trongsa ",
+    "native": "Trongsa ",
+    "latitude": "27.50022690",
+    "longitude": "90.50806340"
+  },
+  {
+    "iso2": "21",
+    "name": "Tsirang ",
+    "native": "Tsirang ",
+    "latitude": "27.00722320",
+    "longitude": "90.13262890"
+  },
+  {
+    "iso2": "24",
+    "name": "Wangdue Phodrang ",
+    "native": "Wangdue Phodrang ",
+    "latitude": "27.54463400",
+    "longitude": "89.95558100"
+  },
+  {
+    "iso2": "34",
+    "name": "Zhemgang ",
+    "native": "Zhemgang ",
+    "latitude": "27.08211480",
+    "longitude": "90.84089840"
+  }
+]

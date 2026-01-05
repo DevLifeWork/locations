@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "P3",
+    "name": "Bagmati",
+    "native": "बागमती",
+    "latitude": "27.48451080",
+    "longitude": "85.29297580"
+  },
+  {
+    "iso2": "P4",
+    "name": "Gandaki",
+    "native": "गण्डकी",
+    "latitude": "28.37403240",
+    "longitude": "84.05133240"
+  },
+  {
+    "iso2": "P6",
+    "name": "Karnali",
+    "native": "कर्णाली",
+    "latitude": "29.20272000",
+    "longitude": "81.61452140"
+  },
+  {
+    "iso2": "P1",
+    "name": "Koshi",
+    "native": "कोशी",
+    "latitude": "26.56028710",
+    "longitude": "87.00665820"
+  },
+  {
+    "iso2": "P5",
+    "name": "Lumbini",
+    "native": "लुम्बिनी",
+    "latitude": "28.06546260",
+    "longitude": "82.53564200"
+  },
+  {
+    "iso2": "P2",
+    "name": "Madhesh",
+    "native": "मधेश",
+    "latitude": "26.90666750",
+    "longitude": "85.70696350"
+  },
+  {
+    "iso2": "P7",
+    "name": "Sudurpashchim",
+    "native": "सुदर्गेपचिम",
+    "latitude": "29.43339330",
+    "longitude": "81.01397750"
+  }
+]

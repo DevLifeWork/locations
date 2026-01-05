@@ -1,0 +1,695 @@
+[
+  {
+    "iso2": "ABR",
+    "name": "Abra",
+    "native": "Abra",
+    "latitude": "17.58000000",
+    "longitude": "120.80000000"
+  },
+  {
+    "iso2": "AGN",
+    "name": "Agusan del Norte",
+    "native": "Agusan del Norte",
+    "latitude": "8.92000000",
+    "longitude": "125.46000000"
+  },
+  {
+    "iso2": "AGS",
+    "name": "Agusan del Sur",
+    "native": "Agusan del Sur",
+    "latitude": "8.36000000",
+    "longitude": "125.71000000"
+  },
+  {
+    "iso2": "AKL",
+    "name": "Aklan",
+    "native": "Aklan",
+    "latitude": "11.62978940",
+    "longitude": "122.24811770"
+  },
+  {
+    "iso2": "ALB",
+    "name": "Albay",
+    "native": "Albay",
+    "latitude": "13.21666700",
+    "longitude": "123.55000000"
+  },
+  {
+    "iso2": "ANT",
+    "name": "Antique",
+    "native": "Antique",
+    "latitude": "11.17050660",
+    "longitude": "122.08333300"
+  },
+  {
+    "iso2": "APA",
+    "name": "Apayao",
+    "native": "Apayao",
+    "latitude": "18.12000000",
+    "longitude": "121.19000000"
+  },
+  {
+    "iso2": "AUR",
+    "name": "Aurora",
+    "native": "Aurora",
+    "latitude": "16.99088110",
+    "longitude": "121.63580000"
+  },
+  {
+    "iso2": "14",
+    "name": "Autonomous Region in Muslim Mindanao",
+    "native": "Autonomous Region in Muslim Mindanao",
+    "latitude": "7.22420330",
+    "longitude": "124.24701640"
+  },
+  {
+    "iso2": "BAS",
+    "name": "Basilan",
+    "native": "Basilan",
+    "latitude": "6.56498210",
+    "longitude": "122.06491830"
+  },
+  {
+    "iso2": "BAN",
+    "name": "Bataan",
+    "native": "Bataan",
+    "latitude": "14.64360310",
+    "longitude": "120.46576220"
+  },
+  {
+    "iso2": "BTN",
+    "name": "Batanes",
+    "native": "Batanes",
+    "latitude": "20.64424650",
+    "longitude": "121.89394560"
+  },
+  {
+    "iso2": "BTG",
+    "name": "Batangas",
+    "native": "Batangas",
+    "latitude": "13.75646510",
+    "longitude": "121.05830760"
+  },
+  {
+    "iso2": "BEN",
+    "name": "Benguet",
+    "native": "Benguet",
+    "latitude": "16.52000000",
+    "longitude": "120.69000000"
+  },
+  {
+    "iso2": "05",
+    "name": "Bicol",
+    "native": "Bicol",
+    "latitude": "13.07644890",
+    "longitude": "123.51623870"
+  },
+  {
+    "iso2": "BIL",
+    "name": "Biliran",
+    "native": "Biliran",
+    "latitude": "11.58535470",
+    "longitude": "124.48546270"
+  },
+  {
+    "iso2": "BOH",
+    "name": "Bohol",
+    "native": "Bohol",
+    "latitude": "9.83333300",
+    "longitude": "124.16155790"
+  },
+  {
+    "iso2": "BUK",
+    "name": "Bukidnon",
+    "native": "Bukidnon",
+    "latitude": "8.02277800",
+    "longitude": "124.99861100"
+  },
+  {
+    "iso2": "BUL",
+    "name": "Bulacan",
+    "native": "Bulacan",
+    "latitude": "15.00000000",
+    "longitude": "121.08333300"
+  },
+  {
+    "iso2": "CAG",
+    "name": "Cagayan",
+    "native": "Cagayan",
+    "latitude": "18.00000000",
+    "longitude": "121.83333300"
+  },
+  {
+    "iso2": "02",
+    "name": "Cagayan Valley",
+    "native": "Cagayan Valley",
+    "latitude": "17.67221560",
+    "longitude": "121.88310430"
+  },
+  {
+    "iso2": "40",
+    "name": "Calabarzon",
+    "native": "CALABARZON",
+    "latitude": "14.16583140",
+    "longitude": "121.35355770"
+  },
+  {
+    "iso2": "CAN",
+    "name": "Camarines Norte",
+    "native": "Camarines Norte",
+    "latitude": "14.16666700",
+    "longitude": "122.75000000"
+  },
+  {
+    "iso2": "CAS",
+    "name": "Camarines Sur",
+    "native": "Camarines on",
+    "latitude": "13.64282160",
+    "longitude": "123.32823380"
+  },
+  {
+    "iso2": "CAM",
+    "name": "Camiguin",
+    "native": "Camiguin",
+    "latitude": "9.17321640",
+    "longitude": "124.72987650"
+  },
+  {
+    "iso2": "CAP",
+    "name": "Capiz",
+    "native": "Capiz",
+    "latitude": "11.38529870",
+    "longitude": "122.63773150"
+  },
+  {
+    "iso2": "13",
+    "name": "Caraga",
+    "native": "Caraga",
+    "latitude": "9.25173360",
+    "longitude": "125.85166600"
+  },
+  {
+    "iso2": "CAT",
+    "name": "Catanduanes",
+    "native": "Catanduanes",
+    "latitude": "13.83333300",
+    "longitude": "124.25000000"
+  },
+  {
+    "iso2": "CAV",
+    "name": "Cavite",
+    "native": "Cavite",
+    "latitude": "14.48209190",
+    "longitude": "120.90891900"
+  },
+  {
+    "iso2": "CEB",
+    "name": "Cebu",
+    "native": "Cebu",
+    "latitude": "10.29356390",
+    "longitude": "123.90192090"
+  },
+  {
+    "iso2": "03",
+    "name": "Central Luzon",
+    "native": "Central Luzon",
+    "latitude": "15.39427290",
+    "longitude": "120.68729590"
+  },
+  {
+    "iso2": "07",
+    "name": "Central Visayas",
+    "native": "Central Visayas",
+    "latitude": "10.47345040",
+    "longitude": "123.86480830"
+  },
+  {
+    "iso2": "15",
+    "name": "Cordillera Administrative",
+    "native": "Cordillera Administrative",
+    "latitude": "17.35971010",
+    "longitude": "121.07169230"
+  },
+  {
+    "iso2": "NCO",
+    "name": "Cotabato",
+    "native": "Cotabato",
+    "latitude": "7.22376280",
+    "longitude": "124.24670620"
+  },
+  {
+    "iso2": "11",
+    "name": "Davao",
+    "native": "Davao",
+    "latitude": "7.06483060",
+    "longitude": "125.60806230"
+  },
+  {
+    "iso2": "COM",
+    "name": "Davao de Oro",
+    "native": "Davao de Oro",
+    "latitude": "7.45000000",
+    "longitude": "126.07000000"
+  },
+  {
+    "iso2": "DAV",
+    "name": "Davao del Norte",
+    "native": "Davao del Norte",
+    "latitude": "7.61792280",
+    "longitude": "125.68326870"
+  },
+  {
+    "iso2": "DAS",
+    "name": "Davao del Sur",
+    "native": "South Davao",
+    "latitude": "6.69836580",
+    "longitude": "125.36121350"
+  },
+  {
+    "iso2": "DVO",
+    "name": "Davao Occidental",
+    "native": "Davao Occidental",
+    "latitude": "6.27000000",
+    "longitude": "125.60000000"
+  },
+  {
+    "iso2": "DAO",
+    "name": "Davao Oriental",
+    "native": "Davao Oriental",
+    "latitude": "7.16666700",
+    "longitude": "126.33333300"
+  },
+  {
+    "iso2": "DIN",
+    "name": "Dinagat Islands",
+    "native": "Dinagat Islands",
+    "latitude": "10.15779320",
+    "longitude": "125.58518270"
+  },
+  {
+    "iso2": "EAS",
+    "name": "Eastern Samar",
+    "native": "Eastern Samar",
+    "latitude": "11.73000000",
+    "longitude": "125.37000000"
+  },
+  {
+    "iso2": "08",
+    "name": "Eastern Visayas",
+    "native": "Eastern Visayas",
+    "latitude": "11.29452780",
+    "longitude": "124.99595080"
+  },
+  {
+    "iso2": "GUI",
+    "name": "Guimaras",
+    "native": "Guimaras",
+    "latitude": "10.57306290",
+    "longitude": "122.62389070"
+  },
+  {
+    "iso2": "IFU",
+    "name": "Ifugao",
+    "native": "Ifugao",
+    "latitude": "16.87000000",
+    "longitude": "121.22000000"
+  },
+  {
+    "iso2": "01",
+    "name": "Ilocos",
+    "native": "Ilocos",
+    "latitude": "17.20000000",
+    "longitude": "120.50000000"
+  },
+  {
+    "iso2": "ILN",
+    "name": "Ilocos Norte",
+    "native": "Ilocos Norte",
+    "latitude": "18.16666700",
+    "longitude": "120.75000000"
+  },
+  {
+    "iso2": "ILS",
+    "name": "Ilocos Sur",
+    "native": "Ilocos Sur Ilocos Sur",
+    "latitude": "17.20000000",
+    "longitude": "120.50000000"
+  },
+  {
+    "iso2": "ILI",
+    "name": "Iloilo",
+    "native": "Iloilo",
+    "latitude": "10.69328840",
+    "longitude": "122.57326040"
+  },
+  {
+    "iso2": "ISA",
+    "name": "Isabela",
+    "native": "Isabela",
+    "latitude": "17.00000000",
+    "longitude": "122.00000000"
+  },
+  {
+    "iso2": "KAL",
+    "name": "Kalinga",
+    "native": "Kalinga",
+    "latitude": "17.46000000",
+    "longitude": "121.31000000"
+  },
+  {
+    "iso2": "LUN",
+    "name": "La Union",
+    "native": "Union",
+    "latitude": "16.57359570",
+    "longitude": "120.40898990"
+  },
+  {
+    "iso2": "LAG",
+    "name": "Laguna",
+    "native": "Laguna",
+    "latitude": "14.16964760",
+    "longitude": "121.33365260"
+  },
+  {
+    "iso2": "LAN",
+    "name": "Lanao del Norte",
+    "native": "Lanao del Norte",
+    "latitude": "7.95797230",
+    "longitude": "123.90211240"
+  },
+  {
+    "iso2": "LAS",
+    "name": "Lanao del Sur",
+    "native": "Lanao of the South",
+    "latitude": "7.87764430",
+    "longitude": "124.37547590"
+  },
+  {
+    "iso2": "LEY",
+    "name": "Leyte",
+    "native": "Leyte",
+    "latitude": "10.78411570",
+    "longitude": "124.89232100"
+  },
+  {
+    "iso2": "MGN",
+    "name": "Maguindanao del Norte",
+    "native": "Maguindanao del Norte",
+    "latitude": "7.10883560",
+    "longitude": "124.20729450"
+  },
+  {
+    "iso2": "MGS",
+    "name": "Maguindanao del Sur",
+    "native": "South.",
+    "latitude": "6.92341960",
+    "longitude": "124.53653570"
+  },
+  {
+    "iso2": "MAD",
+    "name": "Marinduque",
+    "native": "Marinduque",
+    "latitude": "13.41666700",
+    "longitude": "121.95000000"
+  },
+  {
+    "iso2": "MAS",
+    "name": "Masbate",
+    "native": "Masbate",
+    "latitude": "12.37108990",
+    "longitude": "123.62392230"
+  },
+  {
+    "iso2": "41",
+    "name": "Mimaropa",
+    "native": "MIMAROPA",
+    "latitude": "13.01064360",
+    "longitude": "121.41157470"
+  },
+  {
+    "iso2": "MSC",
+    "name": "Misamis Occidental",
+    "native": "Misamis Occidental",
+    "latitude": "8.33749030",
+    "longitude": "123.70706190"
+  },
+  {
+    "iso2": "MSR",
+    "name": "Misamis Oriental",
+    "native": "Eastern Misamis",
+    "latitude": "8.65348070",
+    "longitude": "124.82352050"
+  },
+  {
+    "iso2": "MOU",
+    "name": "Mountain Province",
+    "native": "Mountain Province",
+    "latitude": "17.11000000",
+    "longitude": "121.16000000"
+  },
+  {
+    "iso2": "00",
+    "name": "National Capital Region (Metro Manila)",
+    "native": "National Capital Region (Metro Manila)",
+    "latitude": "14.58002970",
+    "longitude": "120.98553600"
+  },
+  {
+    "iso2": "NEC",
+    "name": "Negros Occidental",
+    "native": "Western blacks",
+    "latitude": "10.41666700",
+    "longitude": "123.00000000"
+  },
+  {
+    "iso2": "NER",
+    "name": "Negros Oriental",
+    "native": "Eastern blacks",
+    "latitude": "9.75000000",
+    "longitude": "123.00000000"
+  },
+  {
+    "iso2": "10",
+    "name": "Northern Mindanao",
+    "native": "Northern Mindanao",
+    "latitude": "8.39795490",
+    "longitude": "124.71068800"
+  },
+  {
+    "iso2": "NSA",
+    "name": "Northern Samar",
+    "native": "Northern Samar",
+    "latitude": "12.42000000",
+    "longitude": "124.81000000"
+  },
+  {
+    "iso2": "NUE",
+    "name": "Nueva Ecija",
+    "native": "New Ecija",
+    "latitude": "15.58333300",
+    "longitude": "121.00000000"
+  },
+  {
+    "iso2": "NUV",
+    "name": "Nueva Vizcaya",
+    "native": "New Biscay",
+    "latitude": "16.35000000",
+    "longitude": "121.13000000"
+  },
+  {
+    "iso2": "MDC",
+    "name": "Occidental Mindoro",
+    "native": "Occidental Mindoro",
+    "latitude": "13.00000210",
+    "longitude": "120.91666660"
+  },
+  {
+    "iso2": "MDR",
+    "name": "Oriental Mindoro",
+    "native": "Oriental Mindoro",
+    "latitude": "13.20000000",
+    "longitude": "121.20000000"
+  },
+  {
+    "iso2": "PLW",
+    "name": "Palawan",
+    "native": "Palawan",
+    "latitude": "9.87784260",
+    "longitude": "118.67649190"
+  },
+  {
+    "iso2": "PAM",
+    "name": "Pampanga",
+    "native": "Pampanga",
+    "latitude": "15.05196350",
+    "longitude": "120.64453980"
+  },
+  {
+    "iso2": "PAN",
+    "name": "Pangasinan",
+    "native": "Pangasinan",
+    "latitude": "15.91666700",
+    "longitude": "120.33333300"
+  },
+  {
+    "iso2": "QUE",
+    "name": "Quezon",
+    "native": "Quezon",
+    "latitude": "14.00670370",
+    "longitude": "122.18272320"
+  },
+  {
+    "iso2": "QUI",
+    "name": "Quirino",
+    "native": "Quirino",
+    "latitude": "16.28333300",
+    "longitude": "121.58333300"
+  },
+  {
+    "iso2": "RIZ",
+    "name": "Rizal",
+    "native": "Rizal",
+    "latitude": "14.65000000",
+    "longitude": "121.25000000"
+  },
+  {
+    "iso2": "ROM",
+    "name": "Romblon",
+    "native": "Romblon",
+    "latitude": "12.57780160",
+    "longitude": "122.26914600"
+  },
+  {
+    "iso2": "SAR",
+    "name": "Sarangani",
+    "native": "Sarangani",
+    "latitude": "5.87472200",
+    "longitude": "125.27527800"
+  },
+  {
+    "iso2": "SIG",
+    "name": "Siquijor",
+    "native": "Siquijor",
+    "latitude": "9.18000000",
+    "longitude": "123.58000000"
+  },
+  {
+    "iso2": "12",
+    "name": "Soccsksargen",
+    "native": "Soccsksargen",
+    "latitude": "6.56472770",
+    "longitude": "124.48402550"
+  },
+  {
+    "iso2": "SOR",
+    "name": "Sorsogon",
+    "native": "Sorsogon",
+    "latitude": "12.97078480",
+    "longitude": "124.00525430"
+  },
+  {
+    "iso2": "SCO",
+    "name": "South Cotabato",
+    "native": "South Cotabato",
+    "latitude": "6.28552390",
+    "longitude": "124.93330960"
+  },
+  {
+    "iso2": "SLE",
+    "name": "Southern Leyte",
+    "native": "Southern Leyte",
+    "latitude": "10.34750990",
+    "longitude": "125.12508960"
+  },
+  {
+    "iso2": "SUK",
+    "name": "Sultan Kudarat",
+    "native": "Sultan Kudarat",
+    "latitude": "6.55567050",
+    "longitude": "124.32714960"
+  },
+  {
+    "iso2": "SLU",
+    "name": "Sulu",
+    "native": "Sulu",
+    "latitude": "5.99428080",
+    "longitude": "121.07879260"
+  },
+  {
+    "iso2": "SUN",
+    "name": "Surigao del Norte",
+    "native": "Surigao del Norte",
+    "latitude": "9.70228680",
+    "longitude": "125.54648310"
+  },
+  {
+    "iso2": "SUR",
+    "name": "Surigao del Sur",
+    "native": "Surigao del Sur",
+    "latitude": "8.84000000",
+    "longitude": "126.15000000"
+  },
+  {
+    "iso2": "TAR",
+    "name": "Tarlac",
+    "native": "Tarlac",
+    "latitude": "15.48612180",
+    "longitude": "120.58934730"
+  },
+  {
+    "iso2": "TAW",
+    "name": "Tawi-Tawi",
+    "native": "Tawi-tawi",
+    "latitude": "5.20570000",
+    "longitude": "120.02650000"
+  },
+  {
+    "iso2": "WSA",
+    "name": "Western Samar",
+    "native": "Western Samar",
+    "latitude": "11.83333300",
+    "longitude": "125.00000000"
+  },
+  {
+    "iso2": "06",
+    "name": "Western Visayas",
+    "native": "Western Visayas",
+    "latitude": "11.23673240",
+    "longitude": "122.68781870"
+  },
+  {
+    "iso2": "ZMB",
+    "name": "Zambales",
+    "native": "Zambales",
+    "latitude": "15.23000000",
+    "longitude": "120.12000000"
+  },
+  {
+    "iso2": "ZAN",
+    "name": "Zamboanga del Norte",
+    "native": "North Zamboanga",
+    "latitude": "8.00000000",
+    "longitude": "122.66666700"
+  },
+  {
+    "iso2": "ZAS",
+    "name": "Zamboanga del Sur",
+    "native": "South Zamboanga",
+    "latitude": "7.90430000",
+    "longitude": "123.31940000"
+  },
+  {
+    "iso2": "09",
+    "name": "Zamboanga Peninsula",
+    "native": "Zamboanga Peninsula",
+    "latitude": "7.77872340",
+    "longitude": "122.75708280"
+  },
+  {
+    "iso2": "ZSI",
+    "name": "Zamboanga Sibugay",
+    "native": "Zamboanga Sibugay",
+    "latitude": "7.78770970",
+    "longitude": "122.57442170"
+  }
+]

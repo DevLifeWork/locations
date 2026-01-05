@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "BB",
+    "name": "Bubanza",
+    "native": "Bubanza",
+    "latitude": "-3.11127870",
+    "longitude": "29.38283580"
+  },
+  {
+    "iso2": "BM",
+    "name": "Bujumbura Mairie",
+    "native": "Bujumbura Mairie",
+    "latitude": "-3.34939590",
+    "longitude": "29.36318430"
+  },
+  {
+    "iso2": "BL",
+    "name": "Bujumbura Rural",
+    "native": "Rural de Bujumbura",
+    "latitude": "-3.47598170",
+    "longitude": "29.45357020"
+  },
+  {
+    "iso2": "BR",
+    "name": "Bururi",
+    "native": "Bururi",
+    "latitude": "-3.85815920",
+    "longitude": "29.58437900"
+  },
+  {
+    "iso2": "CA",
+    "name": "Cankuzo",
+    "native": "Faire du chauffeur",
+    "latitude": "-3.14508760",
+    "longitude": "30.58987000"
+  },
+  {
+    "iso2": "CI",
+    "name": "Cibitoke",
+    "native": "Cibitoke",
+    "latitude": "-2.84773410",
+    "longitude": "29.26166200"
+  },
+  {
+    "iso2": "GI",
+    "name": "Gitega",
+    "native": "Gitega",
+    "latitude": "-3.53823360",
+    "longitude": "29.91070100"
+  },
+  {
+    "iso2": "KR",
+    "name": "Karuzi",
+    "native": "Karuzi",
+    "latitude": "-3.12553770",
+    "longitude": "30.09783470"
+  },
+  {
+    "iso2": "KY",
+    "name": "Kayanza",
+    "native": "Kayanza",
+    "latitude": "-3.02148160",
+    "longitude": "29.64580340"
+  },
+  {
+    "iso2": "KI",
+    "name": "Kirundo",
+    "native": "Kirundo",
+    "latitude": "-2.58538720",
+    "longitude": "30.09334490"
+  },
+  {
+    "iso2": "MA",
+    "name": "Makamba",
+    "native": "Makamba",
+    "latitude": "-4.19783150",
+    "longitude": "29.80739960"
+  },
+  {
+    "iso2": "MU",
+    "name": "Muramvya",
+    "native": "Muramvya",
+    "latitude": "-3.27511810",
+    "longitude": "29.63078550"
+  },
+  {
+    "iso2": "MY",
+    "name": "Muyinga",
+    "native": "Muyinga",
+    "latitude": "-2.73359850",
+    "longitude": "30.31714410"
+  },
+  {
+    "iso2": "MW",
+    "name": "Mwaro",
+    "native": "Mwaro",
+    "latitude": "-3.46500430",
+    "longitude": "29.67085080"
+  },
+  {
+    "iso2": "NG",
+    "name": "Ngozi",
+    "native": "Ngozi",
+    "latitude": "-2.87768950",
+    "longitude": "29.89949860"
+  },
+  {
+    "iso2": "RM",
+    "name": "Rumonge",
+    "native": "Rumange",
+    "latitude": "-3.97540490",
+    "longitude": "29.43880140"
+  },
+  {
+    "iso2": "RT",
+    "name": "Rutana",
+    "native": "Rutana",
+    "latitude": "-3.86187140",
+    "longitude": "30.06769790"
+  },
+  {
+    "iso2": "RY",
+    "name": "Ruyigi",
+    "native": "Ruyigi",
+    "latitude": "-3.47334710",
+    "longitude": "30.25012780"
+  }
+]

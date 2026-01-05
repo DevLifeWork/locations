@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "AZ",
+    "name": "Abu Dhabi",
+    "native": "أبو ظبي",
+    "latitude": "24.45388400",
+    "longitude": "54.37734380"
+  },
+  {
+    "iso2": "AJ",
+    "name": "Ajman",
+    "native": "عجمان",
+    "latitude": "25.39365570",
+    "longitude": "55.44514320"
+  },
+  {
+    "iso2": "DU",
+    "name": "Dubai",
+    "native": "دبي",
+    "latitude": "25.26472270",
+    "longitude": "55.29241460"
+  },
+  {
+    "iso2": "FU",
+    "name": "Fujairah",
+    "native": "فجيرة",
+    "latitude": "25.12446040",
+    "longitude": "56.33550850"
+  },
+  {
+    "iso2": "RK",
+    "name": "Ras Al Khaimah",
+    "native": "رأس الخيمة",
+    "latitude": "25.73863490",
+    "longitude": "55.92492240"
+  },
+  {
+    "iso2": "SH",
+    "name": "Sharjah",
+    "native": "الشارقة",
+    "latitude": "25.34614980",
+    "longitude": "55.42106330"
+  },
+  {
+    "iso2": "UQ",
+    "name": "Umm Al Quwain",
+    "native": "أم القوي",
+    "latitude": "25.61124880",
+    "longitude": "55.61746310"
+  }
+]

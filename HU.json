@@ -1,0 +1,303 @@
+[
+  {
+    "iso2": "BK",
+    "name": "Bács-Kiskun",
+    "native": "Bács-Kiskun",
+    "latitude": "46.58092940",
+    "longitude": "19.51285320"
+  },
+  {
+    "iso2": "BA",
+    "name": "Baranya",
+    "native": "Baranya",
+    "latitude": "45.97144360",
+    "longitude": "18.16692460"
+  },
+  {
+    "iso2": "BE",
+    "name": "Békés",
+    "native": "Békés",
+    "latitude": "46.77174310",
+    "longitude": "21.13258770"
+  },
+  {
+    "iso2": "BC",
+    "name": "Békéscsaba",
+    "native": "Békéscsaba",
+    "latitude": "46.67980030",
+    "longitude": "21.09854250"
+  },
+  {
+    "iso2": "BZ",
+    "name": "Borsod-Abaúj-Zemplén",
+    "native": "Borsod-Abaúj-Zemplén",
+    "latitude": "48.23979360",
+    "longitude": "21.13534740"
+  },
+  {
+    "iso2": "BU",
+    "name": "Budapest",
+    "native": "Budapest",
+    "latitude": "47.49791200",
+    "longitude": "19.04023500"
+  },
+  {
+    "iso2": "CS",
+    "name": "Csongrád County",
+    "native": "Csongrád County",
+    "latitude": "46.26075250",
+    "longitude": "20.14845680"
+  },
+  {
+    "iso2": "DE",
+    "name": "Debrecen",
+    "native": "Debrecen",
+    "latitude": "47.53160490",
+    "longitude": "21.62731240"
+  },
+  {
+    "iso2": "DU",
+    "name": "Dunaújváros",
+    "native": "Dunaújváros",
+    "latitude": "46.96190590",
+    "longitude": "18.93552270"
+  },
+  {
+    "iso2": "EG",
+    "name": "Eger",
+    "native": "Buja",
+    "latitude": "47.90253480",
+    "longitude": "20.37722840"
+  },
+  {
+    "iso2": "ER",
+    "name": "Érd",
+    "native": "Érd",
+    "latitude": "47.37724950",
+    "longitude": "18.92138330"
+  },
+  {
+    "iso2": "FE",
+    "name": "Fejér County",
+    "native": "Fejér County",
+    "latitude": "47.12179320",
+    "longitude": "18.52948150"
+  },
+  {
+    "iso2": "GY",
+    "name": "Győr",
+    "native": "Győr",
+    "latitude": "47.68760900",
+    "longitude": "17.63468150"
+  },
+  {
+    "iso2": "GS",
+    "name": "Győr-Moson-Sopron County",
+    "native": "Győr-Moson-Sopron County",
+    "latitude": "47.65092850",
+    "longitude": "17.25058830"
+  },
+  {
+    "iso2": "HB",
+    "name": "Hajdú-Bihar County",
+    "native": "Hajdú-Bihar County",
+    "latitude": "47.46883550",
+    "longitude": "21.54532270"
+  },
+  {
+    "iso2": "HE",
+    "name": "Heves County",
+    "native": "Heves megye",
+    "latitude": "47.80576170",
+    "longitude": "20.20385590"
+  },
+  {
+    "iso2": "HV",
+    "name": "Hódmezővásárhely",
+    "native": "Hódmezővásárhely",
+    "latitude": "46.41812620",
+    "longitude": "20.33003150"
+  },
+  {
+    "iso2": "JN",
+    "name": "Jász-Nagykun-Szolnok County",
+    "native": "Jász-Nagykun-Szolnok County",
+    "latitude": "47.25555790",
+    "longitude": "20.52324560"
+  },
+  {
+    "iso2": "KV",
+    "name": "Kaposvár",
+    "native": "Kaposvár",
+    "latitude": "46.35936060",
+    "longitude": "17.79676390"
+  },
+  {
+    "iso2": "KM",
+    "name": "Kecskemét",
+    "native": "Kecskemét",
+    "latitude": "46.90738830",
+    "longitude": "19.69172060"
+  },
+  {
+    "iso2": "KE",
+    "name": "Komárom-Esztergom",
+    "native": "Komárom-Esztergom",
+    "latitude": "47.65115990",
+    "longitude": "18.25519110"
+  },
+  {
+    "iso2": "MI",
+    "name": "Miskolc",
+    "native": "Miskolc",
+    "latitude": "48.10347750",
+    "longitude": "20.77843840"
+  },
+  {
+    "iso2": "NK",
+    "name": "Nagykanizsa",
+    "native": "Nagykanizsa",
+    "latitude": "46.45902180",
+    "longitude": "16.98967960"
+  },
+  {
+    "iso2": "NO",
+    "name": "Nógrád County",
+    "native": "Nógrád County",
+    "latitude": "47.90410310",
+    "longitude": "19.04985040"
+  },
+  {
+    "iso2": "NY",
+    "name": "Nyíregyháza",
+    "native": "Nyíregyháza",
+    "latitude": "47.94953240",
+    "longitude": "21.72440530"
+  },
+  {
+    "iso2": "PS",
+    "name": "Pécs",
+    "native": "Pécs",
+    "latitude": "46.07273450",
+    "longitude": "18.23226600"
+  },
+  {
+    "iso2": "PE",
+    "name": "Pest County",
+    "native": "Kártevő megye",
+    "latitude": "47.44800010",
+    "longitude": "19.46181280"
+  },
+  {
+    "iso2": "ST",
+    "name": "Salgótarján",
+    "native": "Salgótarján",
+    "latitude": "48.09352370",
+    "longitude": "19.79998130"
+  },
+  {
+    "iso2": "SO",
+    "name": "Somogy County",
+    "native": "Somogy megye",
+    "latitude": "46.55485900",
+    "longitude": "17.58667320"
+  },
+  {
+    "iso2": "SN",
+    "name": "Sopron",
+    "native": "Sopron",
+    "latitude": "47.68030630",
+    "longitude": "16.59834570"
+  },
+  {
+    "iso2": "SZ",
+    "name": "Szabolcs-Szatmár-Bereg County",
+    "native": "Szabolcs-Szatmár-Bereg County",
+    "latitude": "48.03949540",
+    "longitude": "22.00333000"
+  },
+  {
+    "iso2": "SD",
+    "name": "Szeged",
+    "native": "Szeged",
+    "latitude": "46.25301020",
+    "longitude": "20.14142530"
+  },
+  {
+    "iso2": "SF",
+    "name": "Székesfehérvár",
+    "native": "Székesfehérvár",
+    "latitude": "47.19101690",
+    "longitude": "18.41081100"
+  },
+  {
+    "iso2": "SS",
+    "name": "Szekszárd",
+    "native": "Szekszárd",
+    "latitude": "46.34743260",
+    "longitude": "18.70622930"
+  },
+  {
+    "iso2": "SK",
+    "name": "Szolnok",
+    "native": "Szolnok",
+    "latitude": "47.17538330",
+    "longitude": "20.19462790"
+  },
+  {
+    "iso2": "SH",
+    "name": "Szombathely",
+    "native": "Szombathely",
+    "latitude": "47.23068510",
+    "longitude": "16.62184410"
+  },
+  {
+    "iso2": "TB",
+    "name": "Tatabánya",
+    "native": "Tatabánya",
+    "latitude": "47.58384500",
+    "longitude": "18.39798550"
+  },
+  {
+    "iso2": "TO",
+    "name": "Tolna County",
+    "native": "Tolna County",
+    "latitude": "46.47627540",
+    "longitude": "18.55706270"
+  },
+  {
+    "iso2": "VA",
+    "name": "Vas County",
+    "native": "Vas County",
+    "latitude": "47.09291110",
+    "longitude": "16.68121830"
+  },
+  {
+    "iso2": "VM",
+    "name": "Veszprém",
+    "native": "Veszprém",
+    "latitude": "47.09338240",
+    "longitude": "17.90804060"
+  },
+  {
+    "iso2": "VE",
+    "name": "Veszprém County",
+    "native": "Veszprém County",
+    "latitude": "47.09309740",
+    "longitude": "17.91007630"
+  },
+  {
+    "iso2": "ZA",
+    "name": "Zala County",
+    "native": "Zala megye",
+    "latitude": "46.79008810",
+    "longitude": "16.93394280"
+  },
+  {
+    "iso2": "ZE",
+    "name": "Zalaegerszeg",
+    "native": "Zalaegerszeg",
+    "latitude": "46.84169360",
+    "longitude": "16.84163220"
+  }
+]

@@ -1,0 +1,3 @@
+requests>=2.31.0
+geonamescache>=1.6.0
+

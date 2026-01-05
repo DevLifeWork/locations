@@ -1,0 +1,58 @@
+[
+  {
+    "iso2": "10",
+    "name": "Barbuda",
+    "native": "Barbuda",
+    "latitude": "17.62192030",
+    "longitude": "-61.78395880"
+  },
+  {
+    "iso2": "11",
+    "name": "Redonda",
+    "native": "Round",
+    "latitude": "16.93841600",
+    "longitude": "-62.34551480"
+  },
+  {
+    "iso2": "03",
+    "name": "Saint George",
+    "native": "Saint George",
+    "latitude": "17.12180220",
+    "longitude": "-61.78123000"
+  },
+  {
+    "iso2": "04",
+    "name": "Saint John",
+    "native": "Saint John",
+    "latitude": "17.11515020",
+    "longitude": "-61.85834880"
+  },
+  {
+    "iso2": "05",
+    "name": "Saint Mary",
+    "native": "Saint Mary",
+    "latitude": "17.05481500",
+    "longitude": "-61.86023680"
+  },
+  {
+    "iso2": "06",
+    "name": "Saint Paul",
+    "native": "Saint Paul",
+    "latitude": "17.03258310",
+    "longitude": "-61.77065670"
+  },
+  {
+    "iso2": "07",
+    "name": "Saint Peter",
+    "native": "Saint Peter",
+    "latitude": "17.10702390",
+    "longitude": "-61.75021430"
+  },
+  {
+    "iso2": "08",
+    "name": "Saint Philip",
+    "native": "Saint Philip",
+    "latitude": "17.06635700",
+    "longitude": "-61.70619570"
+  }
+]

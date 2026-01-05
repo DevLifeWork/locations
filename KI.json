@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "G",
+    "name": "Gilbert",
+    "native": "Gilbert",
+    "latitude": "-1.23945560",
+    "longitude": "175.29694550"
+  },
+  {
+    "iso2": "L",
+    "name": "Line",
+    "native": "Line",
+    "latitude": "1.35897790",
+    "longitude": "172.93112020"
+  },
+  {
+    "iso2": "P",
+    "name": "Phoenix",
+    "native": "Phoenix",
+    "latitude": "-3.72134440",
+    "longitude": "-170.71170520"
+  }
+]

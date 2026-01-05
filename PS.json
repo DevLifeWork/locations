@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "BTH",
+    "name": "Bethlehem",
+    "native": "بيت لحم",
+    "latitude": "31.70539960",
+    "longitude": "35.19368770"
+  },
+  {
+    "iso2": "DEB",
+    "name": "Deir El Balah",
+    "native": "دير البلح",
+    "latitude": "31.42028970",
+    "longitude": "34.28616400"
+  },
+  {
+    "iso2": "GZA",
+    "name": "Gaza",
+    "native": "غزة",
+    "latitude": "31.48723970",
+    "longitude": "34.14998900"
+  },
+  {
+    "iso2": "HBN",
+    "name": "Hebron",
+    "native": "الخليل",
+    "latitude": "31.53260010",
+    "longitude": "35.06394750"
+  },
+  {
+    "iso2": "JEN",
+    "name": "Jenin",
+    "native": "جنين",
+    "latitude": "32.42637610",
+    "longitude": "35.08568870"
+  },
+  {
+    "iso2": "JRH",
+    "name": "Jericho ",
+    "native": "أريحا",
+    "latitude": "31.96764250",
+    "longitude": "35.13542790"
+  },
+  {
+    "iso2": "JEM",
+    "name": "Jerusalem (Quds)",
+    "native": "القدس",
+    "latitude": "31.80203280",
+    "longitude": "34.95996640"
+  },
+  {
+    "iso2": "KYS",
+    "name": "Khan Yunis",
+    "native": "خان يونس",
+    "latitude": "31.32987660",
+    "longitude": "34.22548330"
+  },
+  {
+    "iso2": "NBS",
+    "name": "Nablus",
+    "native": "نابلس",
+    "latitude": "32.22437550",
+    "longitude": "35.20647930"
+  },
+  {
+    "iso2": "NGZ",
+    "name": "North Gaza",
+    "native": "شمال غزة",
+    "latitude": "31.54750600",
+    "longitude": "34.42814090"
+  },
+  {
+    "iso2": "QQA",
+    "name": "Qalqilya",
+    "native": "قلقيلية",
+    "latitude": "32.18103230",
+    "longitude": "34.99369990"
+  },
+  {
+    "iso2": "RFH",
+    "name": "Rafah",
+    "native": "رفح",
+    "latitude": "31.29688990",
+    "longitude": "34.11166850"
+  },
+  {
+    "iso2": "RBH",
+    "name": "Ramallah",
+    "native": "رام الله",
+    "latitude": "31.94301450",
+    "longitude": "34.86456510"
+  },
+  {
+    "iso2": "SLT",
+    "name": "Salfit",
+    "native": "سلفيت",
+    "latitude": "32.11122720",
+    "longitude": "34.95787690"
+  },
+  {
+    "iso2": "TBS",
+    "name": "Tubas",
+    "native": "طوباس",
+    "latitude": "32.29380430",
+    "longitude": "34.85109800"
+  },
+  {
+    "iso2": "TKM",
+    "name": "Tulkarm",
+    "native": "طولكرم",
+    "latitude": "32.32766720",
+    "longitude": "34.92311080"
+  }
+]

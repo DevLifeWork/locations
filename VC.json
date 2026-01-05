@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "01",
+    "name": "Charlotte",
+    "native": "Charlotte",
+    "latitude": "13.27508720",
+    "longitude": "-61.14623270"
+  },
+  {
+    "iso2": "06",
+    "name": "Grenadines",
+    "native": "Grenadines",
+    "latitude": "12.90447000",
+    "longitude": "-61.27655690"
+  },
+  {
+    "iso2": "02",
+    "name": "Saint Andrew",
+    "native": "Saint Andrew",
+    "latitude": "13.19426950",
+    "longitude": "-61.23998660"
+  },
+  {
+    "iso2": "03",
+    "name": "Saint David",
+    "native": "Saint David",
+    "latitude": "13.31836400",
+    "longitude": "-61.20087860"
+  },
+  {
+    "iso2": "04",
+    "name": "Saint George",
+    "native": "Saint George",
+    "latitude": "13.16629500",
+    "longitude": "-61.18785120"
+  },
+  {
+    "iso2": "05",
+    "name": "Saint Patrick",
+    "native": "Saint Patrick",
+    "latitude": "13.23807930",
+    "longitude": "-61.23641840"
+  }
+]

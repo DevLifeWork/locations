@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "12",
+    "name": "Brändö",
+    "native": "Brändö",
+    "latitude": "60.41358730",
+    "longitude": "21.04404980"
+  },
+  {
+    "iso2": "08",
+    "name": "Eckerö",
+    "native": "Eckerö",
+    "latitude": "60.22318140",
+    "longitude": "19.53893790"
+  },
+  {
+    "iso2": "03",
+    "name": "Finström",
+    "native": "Finström",
+    "latitude": "60.23105190",
+    "longitude": "19.98672590"
+  },
+  {
+    "iso2": "09",
+    "name": "Föglö",
+    "native": "Föglö",
+    "latitude": "60.01073250",
+    "longitude": "20.42469970"
+  },
+  {
+    "iso2": "10",
+    "name": "Geta",
+    "native": "Geta",
+    "latitude": "60.37401570",
+    "longitude": "19.84981280"
+  },
+  {
+    "iso2": "06",
+    "name": "Hammarland",
+    "native": "Hammarland",
+    "latitude": "60.21967580",
+    "longitude": "19.73784810"
+  },
+  {
+    "iso2": "02",
+    "name": "Jomala",
+    "native": "Jomala",
+    "latitude": "60.15229470",
+    "longitude": "19.94891440"
+  },
+  {
+    "iso2": "15",
+    "name": "Kökar",
+    "native": "Kökar",
+    "latitude": "59.92117090",
+    "longitude": "20.91035140"
+  },
+  {
+    "iso2": "14",
+    "name": "Kumlinge",
+    "native": "Kumlinge",
+    "latitude": "60.25876930",
+    "longitude": "20.77822920"
+  },
+  {
+    "iso2": "04",
+    "name": "Lemland",
+    "native": "Lemland",
+    "latitude": "60.06901690",
+    "longitude": "20.08600810"
+  },
+  {
+    "iso2": "13",
+    "name": "Lumparland",
+    "native": "Lumparland",
+    "latitude": "60.11683850",
+    "longitude": "20.26105830"
+  },
+  {
+    "iso2": "01",
+    "name": "Mariehamn",
+    "native": "Mariehamn",
+    "latitude": "60.10242300",
+    "longitude": "19.94126000"
+  },
+  {
+    "iso2": "05",
+    "name": "Saltvik",
+    "native": "Saltvik",
+    "latitude": "60.27557560",
+    "longitude": "20.06120650"
+  },
+  {
+    "iso2": "16",
+    "name": "Sottunga",
+    "native": "Sot",
+    "latitude": "60.13079770",
+    "longitude": "20.64598210"
+  },
+  {
+    "iso2": "07",
+    "name": "Sund",
+    "native": "Hälsosam",
+    "latitude": "60.25303320",
+    "longitude": "20.11986370"
+  },
+  {
+    "iso2": "11",
+    "name": "Vårdö",
+    "native": "Vårdö",
+    "latitude": "60.24216920",
+    "longitude": "20.37442610"
+  }
+]

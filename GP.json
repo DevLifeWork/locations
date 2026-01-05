@@ -1,0 +1,16 @@
+[
+  {
+    "iso2": "01",
+    "name": "Basse-Terre",
+    "native": "Basse-Terre",
+    "latitude": "16.00007780",
+    "longitude": "-61.73333730"
+  },
+  {
+    "iso2": "02",
+    "name": "Pointe-à-Pitre",
+    "native": "Pointe-à-Pitre",
+    "latitude": "16.24086360",
+    "longitude": "-61.53340770"
+  }
+]

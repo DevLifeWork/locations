@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "02",
+    "name": "Eastern",
+    "native": "Iburasirazuba",
+    "latitude": "-1.74151360",
+    "longitude": "30.54042820"
+  },
+  {
+    "iso2": "01",
+    "name": "Kigali",
+    "native": "Kigali",
+    "latitude": "-1.95085100",
+    "longitude": "30.06150700"
+  },
+  {
+    "iso2": "03",
+    "name": "Northern",
+    "native": "Amajyaruguru",
+    "latitude": "-1.58096990",
+    "longitude": "29.92697760"
+  },
+  {
+    "iso2": "05",
+    "name": "Southern",
+    "native": "Amajyepfo",
+    "latitude": "-2.62721370",
+    "longitude": "29.60630490"
+  },
+  {
+    "iso2": "04",
+    "name": "Western",
+    "native": "Western",
+    "latitude": "-0.77278910",
+    "longitude": "30.08843240"
+  }
+]

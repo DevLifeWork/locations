@@ -1,0 +1,226 @@
+[
+  {
+    "iso2": "00",
+    "name": "Belgrade",
+    "native": "Београд",
+    "latitude": "44.81781310",
+    "longitude": "20.45689740"
+  },
+  {
+    "iso2": "14",
+    "name": "Bor",
+    "native": "Бор",
+    "latitude": "44.06989180",
+    "longitude": "22.09850860"
+  },
+  {
+    "iso2": "11",
+    "name": "Braničevo",
+    "native": "Браничево",
+    "latitude": "44.69822460",
+    "longitude": "21.54467750"
+  },
+  {
+    "iso2": "02",
+    "name": "Central Banat",
+    "native": "Централни банат",
+    "latitude": "45.43587780",
+    "longitude": "20.51082930"
+  },
+  {
+    "iso2": "23",
+    "name": "Jablanica",
+    "native": "Јабланица",
+    "latitude": "43.45298250",
+    "longitude": "21.26883870"
+  },
+  {
+    "iso2": "09",
+    "name": "Kolubara",
+    "native": "Колубара",
+    "latitude": "44.35890700",
+    "longitude": "20.14212970"
+  },
+  {
+    "iso2": "25",
+    "name": "Kosovo",
+    "native": "Косово",
+    "latitude": "42.66333333",
+    "longitude": "21.16222222"
+  },
+  {
+    "iso2": "KM",
+    "name": "Kosovo-Metohija",
+    "native": "Косово и Метохија",
+    "latitude": "42.66666667",
+    "longitude": "21.16666667"
+  },
+  {
+    "iso2": "29",
+    "name": "Kosovo-Pomoravlje",
+    "native": "Косовско-Поморавље",
+    "latitude": "42.53330000",
+    "longitude": "21.56670000"
+  },
+  {
+    "iso2": "28",
+    "name": "Kosovska Mitrovica",
+    "native": "Косовска Митровица",
+    "latitude": "42.88333333",
+    "longitude": "20.86666667"
+  },
+  {
+    "iso2": "08",
+    "name": "Mačva",
+    "native": "Мач",
+    "latitude": "44.52033740",
+    "longitude": "19.50341970"
+  },
+  {
+    "iso2": "17",
+    "name": "Moravica",
+    "native": "Моравица",
+    "latitude": "42.38726820",
+    "longitude": "21.72182130"
+  },
+  {
+    "iso2": "20",
+    "name": "Nišava",
+    "native": "Nišava",
+    "latitude": "43.21781290",
+    "longitude": "22.47957860"
+  },
+  {
+    "iso2": "01",
+    "name": "North Bačka",
+    "native": "Северна Бачка",
+    "latitude": "45.90118310",
+    "longitude": "19.58341920"
+  },
+  {
+    "iso2": "03",
+    "name": "North Banat",
+    "native": "Северна Банат",
+    "latitude": "45.88874180",
+    "longitude": "20.19023540"
+  },
+  {
+    "iso2": "24",
+    "name": "Pčinja",
+    "native": "Пас",
+    "latitude": "42.38503890",
+    "longitude": "22.01036270"
+  },
+  {
+    "iso2": "26",
+    "name": "Peć",
+    "native": "Пећ",
+    "latitude": "42.66000000",
+    "longitude": "20.28800000"
+  },
+  {
+    "iso2": "22",
+    "name": "Pirot",
+    "native": "Пирот",
+    "latitude": "43.15473420",
+    "longitude": "22.58650390"
+  },
+  {
+    "iso2": "10",
+    "name": "Podunavlje",
+    "native": "Podunavlje",
+    "latitude": "44.72810910",
+    "longitude": "20.80922130"
+  },
+  {
+    "iso2": "13",
+    "name": "Pomoravlje",
+    "native": "Морски",
+    "latitude": "44.02211070",
+    "longitude": "21.44085670"
+  },
+  {
+    "iso2": "27",
+    "name": "Prizren",
+    "native": "Призрен",
+    "latitude": "42.21277778",
+    "longitude": "20.73916667"
+  },
+  {
+    "iso2": "19",
+    "name": "Rasina",
+    "native": "Смола",
+    "latitude": "43.41092780",
+    "longitude": "21.15970500"
+  },
+  {
+    "iso2": "18",
+    "name": "Raška",
+    "native": "Распадати",
+    "latitude": "43.28695920",
+    "longitude": "20.61413480"
+  },
+  {
+    "iso2": "06",
+    "name": "South Bačka",
+    "native": "Јужна Бачка",
+    "latitude": "45.44913960",
+    "longitude": "19.76803030"
+  },
+  {
+    "iso2": "04",
+    "name": "South Banat",
+    "native": "Јужни Банат",
+    "latitude": "44.99474320",
+    "longitude": "20.93884890"
+  },
+  {
+    "iso2": "07",
+    "name": "Srem",
+    "native": "Срем",
+    "latitude": "44.91878380",
+    "longitude": "19.97023080"
+  },
+  {
+    "iso2": "12",
+    "name": "Šumadija",
+    "native": "Шумадија",
+    "latitude": "44.61780280",
+    "longitude": "20.27718840"
+  },
+  {
+    "iso2": "21",
+    "name": "Toplica",
+    "native": "Топлице",
+    "latitude": "43.21655280",
+    "longitude": "21.40436820"
+  },
+  {
+    "iso2": "VO",
+    "name": "Vojvodina",
+    "native": "Vojvodina",
+    "latitude": "45.41027760",
+    "longitude": "19.97629920"
+  },
+  {
+    "iso2": "05",
+    "name": "West Bačka",
+    "native": "Вест Бачка",
+    "latitude": "45.73553850",
+    "longitude": "19.18973640"
+  },
+  {
+    "iso2": "15",
+    "name": "Zaječar",
+    "native": "Зајечар",
+    "latitude": "43.90150480",
+    "longitude": "22.27380110"
+  },
+  {
+    "iso2": "16",
+    "name": "Zlatibor",
+    "native": "Златибор",
+    "latitude": "43.65318070",
+    "longitude": "19.64058650"
+  }
+]

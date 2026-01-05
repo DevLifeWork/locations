@@ -1,0 +1,30 @@
+[
+  {
+    "iso2": "01",
+    "name": "Fort-de-France",
+    "native": "Fort-de-France",
+    "latitude": "14.60279620",
+    "longitude": "-61.06767240"
+  },
+  {
+    "iso2": "02",
+    "name": "La Trinité",
+    "native": "La Trinité",
+    "latitude": "14.75531610",
+    "longitude": "-61.02872260"
+  },
+  {
+    "iso2": "03",
+    "name": "Le Marin",
+    "native": "Le Marin",
+    "latitude": "14.52518410",
+    "longitude": "-60.96241510"
+  },
+  {
+    "iso2": "04",
+    "name": "Saint-Pierre",
+    "native": "Saint-Pierre",
+    "latitude": "14.74171830",
+    "longitude": "-61.17639040"
+  }
+]

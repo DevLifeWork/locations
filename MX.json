@@ -1,0 +1,226 @@
+[
+  {
+    "iso2": "AGU",
+    "name": "Aguascalientes",
+    "native": "Aguascalientes",
+    "latitude": "21.88525620",
+    "longitude": "-102.29156770"
+  },
+  {
+    "iso2": "BCN",
+    "name": "Baja California",
+    "native": "Baja California",
+    "latitude": "30.03389230",
+    "longitude": "-115.14251070"
+  },
+  {
+    "iso2": "BCS",
+    "name": "Baja California Sur",
+    "native": "Baja California Sur",
+    "latitude": "25.58180140",
+    "longitude": "-111.57061640"
+  },
+  {
+    "iso2": "CAM",
+    "name": "Campeche",
+    "native": "Campeche",
+    "latitude": "19.83812150",
+    "longitude": "-90.51982530"
+  },
+  {
+    "iso2": "CHP",
+    "name": "Chiapas",
+    "native": "Chiapas",
+    "latitude": "16.50000010",
+    "longitude": "-92.50000010"
+  },
+  {
+    "iso2": "CHH",
+    "name": "Chihuahua",
+    "native": "Chihuahua",
+    "latitude": "28.63299570",
+    "longitude": "-106.06910040"
+  },
+  {
+    "iso2": "CMX",
+    "name": "Ciudad de México",
+    "native": "Ciudad de México",
+    "latitude": "19.43260770",
+    "longitude": "-99.13320800"
+  },
+  {
+    "iso2": "COA",
+    "name": "Coahuila de Zaragoza",
+    "native": "Coahuila de Zaragoza",
+    "latitude": "27.33333310",
+    "longitude": "-102.00000010"
+  },
+  {
+    "iso2": "COL",
+    "name": "Colima",
+    "native": "Colima",
+    "latitude": "19.24523420",
+    "longitude": "-103.72408680"
+  },
+  {
+    "iso2": "DUR",
+    "name": "Durango",
+    "native": "Durango",
+    "latitude": "24.83333300",
+    "longitude": "-104.83333300"
+  },
+  {
+    "iso2": "MEX",
+    "name": "Estado de México",
+    "native": "Estado de México",
+    "latitude": "19.48394460",
+    "longitude": "-99.68997160"
+  },
+  {
+    "iso2": "GUA",
+    "name": "Guanajuato",
+    "native": "Guanajuato",
+    "latitude": "21.01901450",
+    "longitude": "-101.25735860"
+  },
+  {
+    "iso2": "GRO",
+    "name": "Guerrero",
+    "native": "Guerrero",
+    "latitude": "17.66666700",
+    "longitude": "-100.00000000"
+  },
+  {
+    "iso2": "HID",
+    "name": "Hidalgo",
+    "native": "Hidalgo",
+    "latitude": "24.16855450",
+    "longitude": "-99.38737290"
+  },
+  {
+    "iso2": "JAL",
+    "name": "Jalisco",
+    "native": "Jalisco",
+    "latitude": "20.33333310",
+    "longitude": "-103.66666710"
+  },
+  {
+    "iso2": "MIC",
+    "name": "Michoacán de Ocampo",
+    "native": "Michoacán de Ocampo",
+    "latitude": "19.20709800",
+    "longitude": "-101.87811300"
+  },
+  {
+    "iso2": "MOR",
+    "name": "Morelos",
+    "native": "Morelos",
+    "latitude": "18.75000000",
+    "longitude": "-99.00000000"
+  },
+  {
+    "iso2": "NAY",
+    "name": "Nayarit",
+    "native": "Nayarit",
+    "latitude": "22.00000010",
+    "longitude": "-105.00000010"
+  },
+  {
+    "iso2": "NLE",
+    "name": "Nuevo León",
+    "native": "Nuevo León",
+    "latitude": "26.23843630",
+    "longitude": "-99.88730000"
+  },
+  {
+    "iso2": "OAX",
+    "name": "Oaxaca",
+    "native": "Oaxaca",
+    "latitude": "17.00000000",
+    "longitude": "-96.50000000"
+  },
+  {
+    "iso2": "PUE",
+    "name": "Puebla",
+    "native": "Puebla",
+    "latitude": "19.04143980",
+    "longitude": "-98.20627270"
+  },
+  {
+    "iso2": "QUE",
+    "name": "Querétaro",
+    "native": "Querétaro",
+    "latitude": "20.58879320",
+    "longitude": "-100.38988810"
+  },
+  {
+    "iso2": "ROO",
+    "name": "Quintana Roo",
+    "native": "Quintana Roo",
+    "latitude": "19.66666710",
+    "longitude": "-88.50000010"
+  },
+  {
+    "iso2": "SLP",
+    "name": "San Luis Potosí",
+    "native": "San Luis Potosí",
+    "latitude": "22.15164720",
+    "longitude": "-100.97639930"
+  },
+  {
+    "iso2": "SIN",
+    "name": "Sinaloa",
+    "native": "Sinaloa",
+    "latitude": "25.00000010",
+    "longitude": "-107.50000010"
+  },
+  {
+    "iso2": "SON",
+    "name": "Sonora",
+    "native": "Sonora",
+    "latitude": "29.33333310",
+    "longitude": "-110.66666710"
+  },
+  {
+    "iso2": "TAB",
+    "name": "Tabasco",
+    "native": "Tabasco",
+    "latitude": "17.99992880",
+    "longitude": "-92.66816590"
+  },
+  {
+    "iso2": "TAM",
+    "name": "Tamaulipas",
+    "native": "Tamaulipas",
+    "latitude": "23.98915530",
+    "longitude": "-98.70268250"
+  },
+  {
+    "iso2": "TLA",
+    "name": "Tlaxcala",
+    "native": "Tlaxcala",
+    "latitude": "19.31815400",
+    "longitude": "-98.23749540"
+  },
+  {
+    "iso2": "VER",
+    "name": "Veracruz de Ignacio de la Llave",
+    "native": "Veracruz de Ignacio de la Llave",
+    "latitude": "19.33333300",
+    "longitude": "-96.66666700"
+  },
+  {
+    "iso2": "YUC",
+    "name": "Yucatán",
+    "native": "Yucatán",
+    "latitude": "20.68459570",
+    "longitude": "-88.87556690"
+  },
+  {
+    "iso2": "ZAC",
+    "name": "Zacatecas",
+    "native": "Zacatecas",
+    "latitude": "22.77538910",
+    "longitude": "-102.57227060"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "iso2": "BKO",
+    "name": "Bamako",
+    "native": "Bamako",
+    "latitude": "12.64931900",
+    "longitude": "-8.00033700"
+  },
+  {
+    "iso2": "7",
+    "name": "Gao",
+    "native": "Gao",
+    "latitude": "17.00244000",
+    "longitude": "-0.09911540"
+  },
+  {
+    "iso2": "1",
+    "name": "Kayes",
+    "native": "Kayes",
+    "latitude": "13.80018440",
+    "longitude": "-10.22455480"
+  },
+  {
+    "iso2": "8",
+    "name": "Kidal",
+    "native": "Gauche -",
+    "latitude": "18.44083580",
+    "longitude": "1.40753950"
+  },
+  {
+    "iso2": "2",
+    "name": "Koulikoro",
+    "native": "Koulikoro",
+    "latitude": "13.48207060",
+    "longitude": "-7.60960790"
+  },
+  {
+    "iso2": "9",
+    "name": "Ménaka",
+    "native": "Ménaka",
+    "latitude": "15.91564210",
+    "longitude": "2.39617400"
+  },
+  {
+    "iso2": "5",
+    "name": "Mopti",
+    "native": "Mopti",
+    "latitude": "14.51448900",
+    "longitude": "-3.64645810"
+  },
+  {
+    "iso2": "4",
+    "name": "Ségou",
+    "native": "Ségou",
+    "latitude": "14.04876070",
+    "longitude": "-6.00470910"
+  },
+  {
+    "iso2": "3",
+    "name": "Sikasso",
+    "native": "Sikasso",
+    "latitude": "11.52968400",
+    "longitude": "-6.86632590"
+  },
+  {
+    "iso2": "10",
+    "name": "Taoudénit",
+    "native": "Taoudénit",
+    "latitude": "20.85827180",
+    "longitude": "-3.39819000"
+  },
+  {
+    "iso2": "6",
+    "name": "Tombouctou",
+    "native": "Tombouctou",
+    "latitude": "16.77190910",
+    "longitude": "-3.00872720"
+  }
+]

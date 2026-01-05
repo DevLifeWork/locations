@@ -1,0 +1,72 @@
+[
+  {
+    "iso2": "BR",
+    "name": "Brokopondo",
+    "native": "Brocopondo",
+    "latitude": "4.68516430",
+    "longitude": "-55.06109300"
+  },
+  {
+    "iso2": "CM",
+    "name": "Commewijne",
+    "native": "Commewijne",
+    "latitude": "5.84011980",
+    "longitude": "-54.92444310"
+  },
+  {
+    "iso2": "CR",
+    "name": "Coronie",
+    "native": "Coronie",
+    "latitude": "5.74685630",
+    "longitude": "-56.24551620"
+  },
+  {
+    "iso2": "MA",
+    "name": "Marowijne",
+    "native": "Marowijne",
+    "latitude": "5.70832720",
+    "longitude": "-54.35369000"
+  },
+  {
+    "iso2": "NI",
+    "name": "Nickerie",
+    "native": "Nickerie",
+    "latitude": "5.71839250",
+    "longitude": "-56.87751050"
+  },
+  {
+    "iso2": "PR",
+    "name": "Para",
+    "native": "Naar",
+    "latitude": "5.34304130",
+    "longitude": "-55.58134100"
+  },
+  {
+    "iso2": "PM",
+    "name": "Paramaribo",
+    "native": "Paramaribo",
+    "latitude": "5.82476280",
+    "longitude": "-55.17039410"
+  },
+  {
+    "iso2": "SA",
+    "name": "Saramacca",
+    "native": "Saramacca",
+    "latitude": "5.78708050",
+    "longitude": "-55.60645740"
+  },
+  {
+    "iso2": "SI",
+    "name": "Sipaliwini",
+    "native": "Sipaliwini",
+    "latitude": "3.68150860",
+    "longitude": "-55.96124600"
+  },
+  {
+    "iso2": "WA",
+    "name": "Wanica",
+    "native": "Wanica",
+    "latitude": "5.75000000",
+    "longitude": "-55.25000000"
+  }
+]

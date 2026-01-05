@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "01",
+    "name": "Aiwo",
+    "native": "Theirs",
+    "latitude": "-0.53400120",
+    "longitude": "166.91388730"
+  },
+  {
+    "iso2": "02",
+    "name": "Anabar",
+    "native": "An input",
+    "latitude": "-0.51335170",
+    "longitude": "166.94846240"
+  },
+  {
+    "iso2": "03",
+    "name": "Anetan",
+    "native": "Aneta",
+    "latitude": "-0.50643430",
+    "longitude": "166.94270060"
+  },
+  {
+    "iso2": "04",
+    "name": "Anibare",
+    "native": "Anibare",
+    "latitude": "-0.52947580",
+    "longitude": "166.95134320"
+  },
+  {
+    "iso2": "05",
+    "name": "Baiti",
+    "native": "Verse",
+    "latitude": "-0.51043100",
+    "longitude": "166.92757440"
+  },
+  {
+    "iso2": "06",
+    "name": "Boe",
+    "native": "Boe",
+    "latitude": "-0.54230030",
+    "longitude": "166.91606090"
+  },
+  {
+    "iso2": "07",
+    "name": "Buada",
+    "native": "Puffy",
+    "latitude": "-0.53287770",
+    "longitude": "166.92685410"
+  },
+  {
+    "iso2": "08",
+    "name": "Denigomodu",
+    "native": "Denigomond",
+    "latitude": "-0.52479640",
+    "longitude": "166.91676890"
+  },
+  {
+    "iso2": "09",
+    "name": "Ewa",
+    "native": "Ewa",
+    "latitude": "-0.50872410",
+    "longitude": "166.93693840"
+  },
+  {
+    "iso2": "10",
+    "name": "Ijuw",
+    "native": "Anemy",
+    "latitude": "-0.52027670",
+    "longitude": "166.95710460"
+  },
+  {
+    "iso2": "11",
+    "name": "Meneng",
+    "native": "Silently",
+    "latitude": "-0.54672400",
+    "longitude": "166.93837900"
+  },
+  {
+    "iso2": "12",
+    "name": "Nibok",
+    "native": "Nibok",
+    "latitude": "-0.51962080",
+    "longitude": "166.91893010"
+  },
+  {
+    "iso2": "13",
+    "name": "Uaboe",
+    "native": "Uabee",
+    "latitude": "-0.52022220",
+    "longitude": "166.93117610"
+  },
+  {
+    "iso2": "14",
+    "name": "Yaren",
+    "native": "Yaren",
+    "latitude": "-0.54668570",
+    "longitude": "166.92109130"
+  }
+]

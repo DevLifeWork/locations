@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "BW",
+    "name": "Baden-Württemberg",
+    "native": "Baden-Württemberg",
+    "latitude": "48.53775000",
+    "longitude": "9.04116900"
+  },
+  {
+    "iso2": "BY",
+    "name": "Bavaria",
+    "native": "Bayern",
+    "latitude": "48.94675620",
+    "longitude": "11.40387170"
+  },
+  {
+    "iso2": "BE",
+    "name": "Berlin",
+    "native": "Berlin",
+    "latitude": "52.51088500",
+    "longitude": "13.39893670"
+  },
+  {
+    "iso2": "BB",
+    "name": "Brandenburg",
+    "native": "Brandenburg",
+    "latitude": "52.84554920",
+    "longitude": "13.24612960"
+  },
+  {
+    "iso2": "HB",
+    "name": "Bremen",
+    "native": "Bremen",
+    "latitude": "53.07929620",
+    "longitude": "8.80169360"
+  },
+  {
+    "iso2": "HH",
+    "name": "Hamburg",
+    "native": "Hamburg",
+    "latitude": "53.55108460",
+    "longitude": "9.99368190"
+  },
+  {
+    "iso2": "HE",
+    "name": "Hessen",
+    "native": "Hessen",
+    "latitude": "50.60806510",
+    "longitude": "9.02846470"
+  },
+  {
+    "iso2": "NI",
+    "name": "Lower Saxony",
+    "native": "Niedrigere Sachsen",
+    "latitude": "52.83985310",
+    "longitude": "9.07596200"
+  },
+  {
+    "iso2": "MV",
+    "name": "Mecklenburg-Vorpommern",
+    "native": "Mecklenburg-vorpommern",
+    "latitude": "53.77350640",
+    "longitude": "12.57554710"
+  },
+  {
+    "iso2": "NW",
+    "name": "North Rhine-Westphalia",
+    "native": "North Rhein-Westphalia",
+    "latitude": "51.47892050",
+    "longitude": "7.55437510"
+  },
+  {
+    "iso2": "RP",
+    "name": "Rhineland-Palatinate",
+    "native": "Rheinland-Palatinat",
+    "latitude": "49.95315990",
+    "longitude": "7.31064600"
+  },
+  {
+    "iso2": "SL",
+    "name": "Saarland",
+    "native": "Saarland",
+    "latitude": "49.38418720",
+    "longitude": "6.95373690"
+  },
+  {
+    "iso2": "SN",
+    "name": "Saxony",
+    "native": "Saxony",
+    "latitude": "50.92957980",
+    "longitude": "13.45850520"
+  },
+  {
+    "iso2": "ST",
+    "name": "Saxony-Anhalt",
+    "native": "Saxony-Anhalt",
+    "latitude": "51.92809760",
+    "longitude": "11.68122430"
+  },
+  {
+    "iso2": "SH",
+    "name": "Schleswig-Holstein",
+    "native": "Schleswig-Holstein",
+    "latitude": "54.18539980",
+    "longitude": "9.82200890"
+  },
+  {
+    "iso2": "TH",
+    "name": "Thuringia",
+    "native": "Thüringen",
+    "latitude": "50.90147210",
+    "longitude": "11.03778390"
+  }
+]

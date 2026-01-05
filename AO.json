@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "BGO",
+    "name": "Bengo",
+    "native": "Porta-malas",
+    "latitude": "-8.31966720",
+    "longitude": "13.86561950"
+  },
+  {
+    "iso2": "BGU",
+    "name": "Benguela",
+    "native": "Benguela",
+    "latitude": "-12.91046570",
+    "longitude": "14.03566080"
+  },
+  {
+    "iso2": "BIE",
+    "name": "Bié",
+    "native": "Bié",
+    "latitude": "-12.26304850",
+    "longitude": "17.49678120"
+  },
+  {
+    "iso2": "CAB",
+    "name": "Cabinda",
+    "native": "Cabinda",
+    "latitude": "-5.05639500",
+    "longitude": "12.32117490"
+  },
+  {
+    "iso2": "CCU",
+    "name": "Cuando Cubango",
+    "native": "Quando Cubango",
+    "latitude": "-16.04576940",
+    "longitude": "19.56215320"
+  },
+  {
+    "iso2": "CUS",
+    "name": "Cuanza",
+    "native": "Quanza",
+    "latitude": "-10.77075270",
+    "longitude": "15.09757120"
+  },
+  {
+    "iso2": "CNO",
+    "name": "Cuanza Norte",
+    "native": "Cuanza Norte",
+    "latitude": "-9.02967520",
+    "longitude": "15.09263240"
+  },
+  {
+    "iso2": "CNN",
+    "name": "Cunene",
+    "native": "Cunene",
+    "latitude": "-16.55685360",
+    "longitude": "15.78673190"
+  },
+  {
+    "iso2": "HUA",
+    "name": "Huambo",
+    "native": "Huambo",
+    "latitude": "-12.60763180",
+    "longitude": "15.74110390"
+  },
+  {
+    "iso2": "HUI",
+    "name": "Huíla",
+    "native": "Huíla",
+    "latitude": "-14.69578080",
+    "longitude": "15.09762930"
+  },
+  {
+    "iso2": "LUA",
+    "name": "Luanda",
+    "native": "Luanda",
+    "latitude": "-8.83157470",
+    "longitude": "13.24797000"
+  },
+  {
+    "iso2": "LNO",
+    "name": "Lunda Norte",
+    "native": "Lunda Norte",
+    "latitude": "-8.50882530",
+    "longitude": "19.75386180"
+  },
+  {
+    "iso2": "LSU",
+    "name": "Lunda Sul",
+    "native": "Lunda Sul",
+    "latitude": "-10.14737790",
+    "longitude": "20.99077560"
+  },
+  {
+    "iso2": "MAL",
+    "name": "Malanje",
+    "native": "Malanje",
+    "latitude": "-9.53533200",
+    "longitude": "16.93642930"
+  },
+  {
+    "iso2": "MOX",
+    "name": "Moxico",
+    "native": "Moxico",
+    "latitude": "-12.72871950",
+    "longitude": "21.27376370"
+  },
+  {
+    "iso2": "NAM",
+    "name": "Namibe",
+    "native": "Namibe",
+    "latitude": "-15.20000000",
+    "longitude": "12.15000000"
+  },
+  {
+    "iso2": "UIG",
+    "name": "Uíge",
+    "native": "Uíge",
+    "latitude": "-6.95168020",
+    "longitude": "15.47991640"
+  },
+  {
+    "iso2": "ZAI",
+    "name": "Zaire",
+    "native": "Zaire",
+    "latitude": "-6.69251310",
+    "longitude": "13.52930290"
+  }
+]

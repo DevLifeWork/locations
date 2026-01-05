@@ -1,0 +1,184 @@
+[
+  {
+    "iso2": "AG",
+    "name": "Aargau",
+    "native": "Aargau",
+    "latitude": "47.41239600",
+    "longitude": "8.19483210"
+  },
+  {
+    "iso2": "AR",
+    "name": "Appenzell Ausserrhoden",
+    "native": "Appenzell Ausserrhoden",
+    "latitude": "47.39600760",
+    "longitude": "9.37058390"
+  },
+  {
+    "iso2": "AI",
+    "name": "Appenzell Innerrhoden",
+    "native": "Appenzell Innerrhoden",
+    "latitude": "47.30072620",
+    "longitude": "9.39915270"
+  },
+  {
+    "iso2": "BL",
+    "name": "Basel-Land",
+    "native": "Baselland",
+    "latitude": "47.50929380",
+    "longitude": "7.65883330"
+  },
+  {
+    "iso2": "BS",
+    "name": "Basel-Stadt",
+    "native": "Basel-Stadt",
+    "latitude": "47.55790970",
+    "longitude": "7.59277280"
+  },
+  {
+    "iso2": "BE",
+    "name": "Bern",
+    "native": "Bern",
+    "latitude": "46.83823510",
+    "longitude": "7.60045020"
+  },
+  {
+    "iso2": "FR",
+    "name": "Fribourg",
+    "native": "Friborg",
+    "latitude": "46.67891160",
+    "longitude": "7.10271130"
+  },
+  {
+    "iso2": "GE",
+    "name": "Geneva",
+    "native": "Genf",
+    "latitude": "46.22565090",
+    "longitude": "6.14392090"
+  },
+  {
+    "iso2": "GL",
+    "name": "Glarus",
+    "native": "Glarus",
+    "latitude": "47.04112320",
+    "longitude": "9.06790000"
+  },
+  {
+    "iso2": "GR",
+    "name": "Graubünden",
+    "native": "Graubünden",
+    "latitude": "46.69606150",
+    "longitude": "9.60273510"
+  },
+  {
+    "iso2": "JU",
+    "name": "Jura",
+    "native": "Jura",
+    "latitude": "47.35666990",
+    "longitude": "7.15988930"
+  },
+  {
+    "iso2": "LU",
+    "name": "Lucerne",
+    "native": "Luzerne",
+    "latitude": "47.09082070",
+    "longitude": "8.17196110"
+  },
+  {
+    "iso2": "NE",
+    "name": "Neuchâtel",
+    "native": "Neuchâtel",
+    "latitude": "46.98998740",
+    "longitude": "6.92927320"
+  },
+  {
+    "iso2": "NW",
+    "name": "Nidwalden",
+    "native": "Nidwalden",
+    "latitude": "46.94275600",
+    "longitude": "8.41197730"
+  },
+  {
+    "iso2": "OW",
+    "name": "Obwalden",
+    "native": "Obwalden",
+    "latitude": "46.86138570",
+    "longitude": "8.20678250"
+  },
+  {
+    "iso2": "SH",
+    "name": "Schaffhausen",
+    "native": "Schaffhausen",
+    "latitude": "47.69604910",
+    "longitude": "8.63451300"
+  },
+  {
+    "iso2": "SZ",
+    "name": "Schwyz",
+    "native": "Schwyz",
+    "latitude": "47.02071380",
+    "longitude": "8.65298840"
+  },
+  {
+    "iso2": "SO",
+    "name": "Solothurn",
+    "native": "Solothurn",
+    "latitude": "47.31874000",
+    "longitude": "7.66982840"
+  },
+  {
+    "iso2": "SG",
+    "name": "St. Gallen",
+    "native": "St. Gallen",
+    "latitude": "47.15610470",
+    "longitude": "9.33832300"
+  },
+  {
+    "iso2": "TG",
+    "name": "Thurgau",
+    "native": "Thurgau",
+    "latitude": "47.58596490",
+    "longitude": "9.14287690"
+  },
+  {
+    "iso2": "TI",
+    "name": "Ticino",
+    "native": "Ticino",
+    "latitude": "46.33519130",
+    "longitude": "8.75259020"
+  },
+  {
+    "iso2": "UR",
+    "name": "Uri",
+    "native": "Uri",
+    "latitude": "46.78644130",
+    "longitude": "8.64201590"
+  },
+  {
+    "iso2": "VS",
+    "name": "Valais",
+    "native": "Valais",
+    "latitude": "46.23030630",
+    "longitude": "7.66057570"
+  },
+  {
+    "iso2": "VD",
+    "name": "Vaud",
+    "native": "Vaud",
+    "latitude": "46.63569630",
+    "longitude": "6.53207170"
+  },
+  {
+    "iso2": "ZG",
+    "name": "Zug",
+    "native": "Zug",
+    "latitude": "47.16615050",
+    "longitude": "8.51547490"
+  },
+  {
+    "iso2": "ZH",
+    "name": "Zürich",
+    "native": "Zürich",
+    "latitude": "47.41330240",
+    "longitude": "8.65639400"
+  }
+]

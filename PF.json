@@ -1,0 +1,37 @@
+[
+  {
+    "iso2": "01",
+    "name": "Austral Islands",
+    "native": "Îles austral",
+    "latitude": "-23.36556170",
+    "longitude": "-149.46208160"
+  },
+  {
+    "iso2": "02",
+    "name": "Leeward Islands",
+    "native": "Îles sous le vent",
+    "latitude": "-16.63083480",
+    "longitude": "-151.50391590"
+  },
+  {
+    "iso2": "03",
+    "name": "Marquesas Islands",
+    "native": "Îles de Marquesas",
+    "latitude": "-9.77932550",
+    "longitude": "-139.00678350"
+  },
+  {
+    "iso2": "04",
+    "name": "Tuamotu-Gambier",
+    "native": "Tuamotu-gambier",
+    "latitude": "-18.80276870",
+    "longitude": "-141.90549290"
+  },
+  {
+    "iso2": "05",
+    "name": "Windward Islands",
+    "native": "Îles du vent",
+    "latitude": "-17.68734390",
+    "longitude": "-149.44516810"
+  }
+]

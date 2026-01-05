@@ -1,0 +1,149 @@
+[
+  {
+    "iso2": "K",
+    "name": "Blekinge",
+    "native": "Blekinge",
+    "latitude": "56.12401220",
+    "longitude": "15.40220880"
+  },
+  {
+    "iso2": "W",
+    "name": "Dalarna",
+    "native": "Dalarna",
+    "latitude": "61.06037780",
+    "longitude": "14.21508730"
+  },
+  {
+    "iso2": "X",
+    "name": "Gävleborg",
+    "native": "Gävleborg",
+    "latitude": "61.26034240",
+    "longitude": "16.69469850"
+  },
+  {
+    "iso2": "I",
+    "name": "Gotland",
+    "native": "Gotland",
+    "latitude": "57.49987320",
+    "longitude": "18.49989270"
+  },
+  {
+    "iso2": "N",
+    "name": "Halland",
+    "native": "Halland",
+    "latitude": "56.96081040",
+    "longitude": "12.85470660"
+  },
+  {
+    "iso2": "Z",
+    "name": "Jämtland",
+    "native": "Jämtland",
+    "latitude": "63.34522220",
+    "longitude": "14.12498600"
+  },
+  {
+    "iso2": "F",
+    "name": "Jönköping",
+    "native": "Jönköping",
+    "latitude": "57.78256340",
+    "longitude": "14.16571900"
+  },
+  {
+    "iso2": "H",
+    "name": "Kalmar",
+    "native": "Kalmar",
+    "latitude": "56.66666700",
+    "longitude": "16.33305600"
+  },
+  {
+    "iso2": "G",
+    "name": "Kronoberg",
+    "native": "Kronoberg",
+    "latitude": "56.80067810",
+    "longitude": "14.41116100"
+  },
+  {
+    "iso2": "BD",
+    "name": "Norrbotten",
+    "native": "Norrbotten",
+    "latitude": "66.52825000",
+    "longitude": "22.95302000"
+  },
+  {
+    "iso2": "T",
+    "name": "Örebro",
+    "native": "Örebro",
+    "latitude": "59.27472870",
+    "longitude": "15.21511810"
+  },
+  {
+    "iso2": "E",
+    "name": "Östergötland",
+    "native": "Östergötland",
+    "latitude": "58.36502490",
+    "longitude": "16.04471420"
+  },
+  {
+    "iso2": "M",
+    "name": "Skåne",
+    "native": "Skåne",
+    "latitude": "55.84794160",
+    "longitude": "13.63371170"
+  },
+  {
+    "iso2": "D",
+    "name": "Södermanland",
+    "native": "Södermanland",
+    "latitude": "58.96492140",
+    "longitude": "16.72940120"
+  },
+  {
+    "iso2": "AB",
+    "name": "Stockholm",
+    "native": "Stockholm",
+    "latitude": "59.33361730",
+    "longitude": "18.02769730"
+  },
+  {
+    "iso2": "C",
+    "name": "Uppsala",
+    "native": "Uppsala",
+    "latitude": "59.86619860",
+    "longitude": "17.59843270"
+  },
+  {
+    "iso2": "S",
+    "name": "Värmland",
+    "native": "Värmland",
+    "latitude": "59.89076240",
+    "longitude": "13.29476170"
+  },
+  {
+    "iso2": "AC",
+    "name": "Västerbotten",
+    "native": "Västerbotten",
+    "latitude": "64.72847100",
+    "longitude": "18.55332350"
+  },
+  {
+    "iso2": "Y",
+    "name": "Västernorrland",
+    "native": "Västernorrland",
+    "latitude": "63.05896930",
+    "longitude": "18.10136860"
+  },
+  {
+    "iso2": "U",
+    "name": "Västmanland",
+    "native": "Västmanland",
+    "latitude": "59.69656390",
+    "longitude": "16.18465410"
+  },
+  {
+    "iso2": "O",
+    "name": "Västra Götaland",
+    "native": "Västra Götaland",
+    "latitude": "58.21585020",
+    "longitude": "12.65182080"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "iso2": "FO",
+    "name": "Fontvieille",
+    "native": "Fontvieille",
+    "latitude": "43.72944444",
+    "longitude": "7.41500000"
+  },
+  {
+    "iso2": "JE",
+    "name": "Jardin Exotique",
+    "native": "Jardin Exotique",
+    "latitude": "43.73138889",
+    "longitude": "7.41388889"
+  },
+  {
+    "iso2": "CL",
+    "name": "La Colle",
+    "native": "La Colle",
+    "latitude": "43.73274650",
+    "longitude": "7.41372760"
+  },
+  {
+    "iso2": "CO",
+    "name": "La Condamine",
+    "native": "La Condamine",
+    "latitude": "43.73506650",
+    "longitude": "7.41990600"
+  },
+  {
+    "iso2": "GA",
+    "name": "La Gare",
+    "native": "La Gare",
+    "latitude": "43.73190000",
+    "longitude": "7.41680000"
+  },
+  {
+    "iso2": "SO",
+    "name": "La Source",
+    "native": "La Source",
+    "latitude": "43.73650000",
+    "longitude": "7.41950000"
+  },
+  {
+    "iso2": "LA",
+    "name": "Larvotto",
+    "native": "Larvotto",
+    "latitude": "43.74666667",
+    "longitude": "7.43333333"
+  },
+  {
+    "iso2": "MA",
+    "name": "Malbousquet",
+    "native": "Malbousquet",
+    "latitude": "43.73450000",
+    "longitude": "7.42150000"
+  },
+  {
+    "iso2": "MO",
+    "name": "Monaco-Ville",
+    "native": "Monaco-Ville",
+    "latitude": "43.73110000",
+    "longitude": "7.42000000"
+  },
+  {
+    "iso2": "MG",
+    "name": "Moneghetti",
+    "native": "Mongotti",
+    "latitude": "43.73649270",
+    "longitude": "7.41533830"
+  },
+  {
+    "iso2": "MC",
+    "name": "Monte-Carlo",
+    "native": "Monte-Carlo",
+    "latitude": "43.73972222",
+    "longitude": "7.42722222"
+  },
+  {
+    "iso2": "MU",
+    "name": "Moulins",
+    "native": "Moulins",
+    "latitude": "43.73890000",
+    "longitude": "7.41850000"
+  },
+  {
+    "iso2": "PH",
+    "name": "Port-Hercule",
+    "native": "Port-Hercule",
+    "latitude": "43.73470000",
+    "longitude": "7.42530000"
+  },
+  {
+    "iso2": "SR",
+    "name": "Saint-Roman",
+    "native": "Saint-Roman",
+    "latitude": "43.74530000",
+    "longitude": "7.43180000"
+  },
+  {
+    "iso2": "SD",
+    "name": "Sainte-Dévote",
+    "native": "Sainte-Dévote",
+    "latitude": "43.73720000",
+    "longitude": "7.42080000"
+  },
+  {
+    "iso2": "SP",
+    "name": "Spélugues",
+    "native": "Spélugues",
+    "latitude": "43.73920000",
+    "longitude": "7.42510000"
+  },
+  {
+    "iso2": "VR",
+    "name": "Vallon de la Rousse",
+    "native": "Vallon de la Rousse",
+    "latitude": "43.74010000",
+    "longitude": "7.41750000"
+  }
+]

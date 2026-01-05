@@ -1,0 +1,170 @@
+[
+  {
+    "iso2": "B",
+    "name": "Barlavento Islands",
+    "native": "Barlavento Islands",
+    "latitude": "17.05552850",
+    "longitude": "-25.17230490"
+  },
+  {
+    "iso2": "BV",
+    "name": "Boa Vista",
+    "native": "Boa Vista",
+    "latitude": "16.09950900",
+    "longitude": "-22.80094110"
+  },
+  {
+    "iso2": "BR",
+    "name": "Brava",
+    "native": "Brava",
+    "latitude": "14.85194260",
+    "longitude": "-24.70869390"
+  },
+  {
+    "iso2": "MA",
+    "name": "Maio",
+    "native": "Maio",
+    "latitude": "15.22721820",
+    "longitude": "-23.15630140"
+  },
+  {
+    "iso2": "MO",
+    "name": "Mosteiros",
+    "native": "Mosteiros",
+    "latitude": "15.03472570",
+    "longitude": "-24.32774210"
+  },
+  {
+    "iso2": "PA",
+    "name": "Paul",
+    "native": "Paul",
+    "latitude": "17.11502950",
+    "longitude": "-25.02015890"
+  },
+  {
+    "iso2": "PN",
+    "name": "Porto Novo",
+    "native": "Porto Novo",
+    "latitude": "17.01934230",
+    "longitude": "-25.06419220"
+  },
+  {
+    "iso2": "PR",
+    "name": "Praia",
+    "native": "Praia",
+    "latitude": "14.94812010",
+    "longitude": "-23.51589450"
+  },
+  {
+    "iso2": "RB",
+    "name": "Ribeira Brava",
+    "native": "Ribeira Brava",
+    "latitude": "16.61572800",
+    "longitude": "-24.29825430"
+  },
+  {
+    "iso2": "RG",
+    "name": "Ribeira Grande",
+    "native": "Ribeira Grande",
+    "latitude": "17.18335470",
+    "longitude": "-25.06437950"
+  },
+  {
+    "iso2": "RS",
+    "name": "Ribeira Grande de Santiago",
+    "native": "Ribeira Grande de Santiago",
+    "latitude": "14.98302980",
+    "longitude": "-23.65617250"
+  },
+  {
+    "iso2": "SL",
+    "name": "Sal",
+    "native": "Sal",
+    "latitude": "16.72045560",
+    "longitude": "-22.93867610"
+  },
+  {
+    "iso2": "CA",
+    "name": "Santa Catarina",
+    "native": "Santa Catarina",
+    "latitude": "15.08907540",
+    "longitude": "-23.71343040"
+  },
+  {
+    "iso2": "CF",
+    "name": "Santa Catarina do Fogo",
+    "native": "Santa Catarina do Fogo",
+    "latitude": "14.90225450",
+    "longitude": "-24.32125790"
+  },
+  {
+    "iso2": "CR",
+    "name": "Santa Cruz",
+    "native": "Santa Cruz",
+    "latitude": "15.13239320",
+    "longitude": "-23.55768190"
+  },
+  {
+    "iso2": "SD",
+    "name": "São Domingos",
+    "native": "São Domingos",
+    "latitude": "15.02861650",
+    "longitude": "-23.56392200"
+  },
+  {
+    "iso2": "SF",
+    "name": "São Filipe",
+    "native": "São Filipe",
+    "latitude": "14.89516790",
+    "longitude": "-24.49456360"
+  },
+  {
+    "iso2": "SO",
+    "name": "São Lourenço dos Órgãos",
+    "native": "São Lourenço dos Órgãos",
+    "latitude": "15.07094420",
+    "longitude": "-23.58651310"
+  },
+  {
+    "iso2": "SM",
+    "name": "São Miguel",
+    "native": "São Miguel",
+    "latitude": "15.18996620",
+    "longitude": "-23.64204860"
+  },
+  {
+    "iso2": "SS",
+    "name": "São Salvador do Mundo",
+    "native": "São Salvador do Mundo",
+    "latitude": "15.07000000",
+    "longitude": "-23.63000000"
+  },
+  {
+    "iso2": "SV",
+    "name": "São Vicente",
+    "native": "São Vicente",
+    "latitude": "16.84944120",
+    "longitude": "-24.97187920"
+  },
+  {
+    "iso2": "S",
+    "name": "Sotavento Islands",
+    "native": "Ilhas das Ilhas Sotavent",
+    "latitude": "15.12007580",
+    "longitude": "-23.63481810"
+  },
+  {
+    "iso2": "TA",
+    "name": "Tarrafal",
+    "native": "Tarrafal",
+    "latitude": "15.27605780",
+    "longitude": "-23.74840770"
+  },
+  {
+    "iso2": "TS",
+    "name": "Tarrafal de São Nicolau",
+    "native": "Tarrafal de São Nicolau",
+    "latitude": "16.56364980",
+    "longitude": "-24.35494200"
+  }
+]

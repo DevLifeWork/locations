@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "BZ",
+    "name": "Belize",
+    "native": "Belize",
+    "latitude": "17.50027680",
+    "longitude": "-88.19887370"
+  },
+  {
+    "iso2": "CY",
+    "name": "Cayo",
+    "native": "Cayo",
+    "latitude": "17.15827760",
+    "longitude": "-89.06816720"
+  },
+  {
+    "iso2": "CZL",
+    "name": "Corozal",
+    "native": "Corozal",
+    "latitude": "18.22763240",
+    "longitude": "-88.29212570"
+  },
+  {
+    "iso2": "OW",
+    "name": "Orange Walk",
+    "native": "Orange Walk",
+    "latitude": "17.78318330",
+    "longitude": "-88.86202830"
+  },
+  {
+    "iso2": "SC",
+    "name": "Stann Creek",
+    "native": "Stann Creek",
+    "latitude": "16.96665990",
+    "longitude": "-88.22473680"
+  },
+  {
+    "iso2": "TOL",
+    "name": "Toledo",
+    "native": "Toledo",
+    "latitude": "16.13455720",
+    "longitude": "-88.82190410"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "iso2": "16",
+    "name": "Alta Verapaz ",
+    "native": "Alta Verapaz ",
+    "latitude": "15.59497050",
+    "longitude": "-90.09180310"
+  },
+  {
+    "iso2": "15",
+    "name": "Baja Verapaz ",
+    "native": "Baja Verapaz",
+    "latitude": "15.11707980",
+    "longitude": "-90.41096160"
+  },
+  {
+    "iso2": "04",
+    "name": "Chimaltenango ",
+    "native": "Chimaltenango",
+    "latitude": "14.65397480",
+    "longitude": "-90.92727410"
+  },
+  {
+    "iso2": "20",
+    "name": "Chiquimula ",
+    "native": "Chiquimula",
+    "latitude": "14.80057090",
+    "longitude": "-89.54591730"
+  },
+  {
+    "iso2": "02",
+    "name": "El Progreso ",
+    "native": "El Progreso",
+    "latitude": "14.91004360",
+    "longitude": "-90.06827280"
+  },
+  {
+    "iso2": "05",
+    "name": "Escuintla ",
+    "native": "Escuintla",
+    "latitude": "14.19212870",
+    "longitude": "-91.02637910"
+  },
+  {
+    "iso2": "01",
+    "name": "Guatemala ",
+    "native": "Guatemala",
+    "latitude": "14.64161420",
+    "longitude": "-90.51328360"
+  },
+  {
+    "iso2": "13",
+    "name": "Huehuetenango ",
+    "native": "Huehuetenango",
+    "latitude": "15.60641800",
+    "longitude": "-91.64422170"
+  },
+  {
+    "iso2": "18",
+    "name": "Izabal ",
+    "native": "Izabal",
+    "latitude": "15.57005840",
+    "longitude": "-88.98292470"
+  },
+  {
+    "iso2": "21",
+    "name": "Jalapa ",
+    "native": "Jalapa",
+    "latitude": "14.63441640",
+    "longitude": "-89.98979960"
+  },
+  {
+    "iso2": "22",
+    "name": "Jutiapa ",
+    "native": "Jutiapa",
+    "latitude": "14.14768590",
+    "longitude": "-89.88725080"
+  },
+  {
+    "iso2": "17",
+    "name": "Petén ",
+    "native": "Petén ",
+    "latitude": "16.83179060",
+    "longitude": "-90.04506370"
+  },
+  {
+    "iso2": "09",
+    "name": "Quetzaltenango ",
+    "native": "Quetzaltenango",
+    "latitude": "14.85946410",
+    "longitude": "-91.59315860"
+  },
+  {
+    "iso2": "14",
+    "name": "Quiché ",
+    "native": "Quiché",
+    "latitude": "15.43817860",
+    "longitude": "-91.00751860"
+  },
+  {
+    "iso2": "11",
+    "name": "Retalhuleu ",
+    "native": "Retalhuleu",
+    "latitude": "14.53596210",
+    "longitude": "-91.67806510"
+  },
+  {
+    "iso2": "03",
+    "name": "Sacatepéquez ",
+    "native": "Sacatepéquez",
+    "latitude": "14.55317590",
+    "longitude": "-90.75470180"
+  },
+  {
+    "iso2": "12",
+    "name": "San Marcos ",
+    "native": "San Marcos",
+    "latitude": "14.95331350",
+    "longitude": "-91.91204440"
+  },
+  {
+    "iso2": "06",
+    "name": "Santa Rosa ",
+    "native": "Santa Rosa",
+    "latitude": "14.15015230",
+    "longitude": "-90.35088180"
+  },
+  {
+    "iso2": "07",
+    "name": "Sololá ",
+    "native": "Sololá",
+    "latitude": "14.70394120",
+    "longitude": "-91.28281800"
+  },
+  {
+    "iso2": "10",
+    "name": "Suchitepéquez ",
+    "native": "Suchitepéquez",
+    "latitude": "14.37402260",
+    "longitude": "-91.36501390"
+  },
+  {
+    "iso2": "08",
+    "name": "Totonicapán ",
+    "native": "Totonicapán",
+    "latitude": "14.91734020",
+    "longitude": "-91.36139230"
+  },
+  {
+    "iso2": "19",
+    "name": "Zacapa",
+    "native": "Zacapa",
+    "latitude": "14.97072190",
+    "longitude": "-89.52974110"
+  }
+]

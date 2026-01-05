@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "01",
+    "name": "Christ Church Nichola Town",
+    "native": "Christ Church Nichola Town",
+    "latitude": "17.36048120",
+    "longitude": "-62.76178370"
+  },
+  {
+    "iso2": "N",
+    "name": "Nevis",
+    "native": "Nevis",
+    "latitude": "17.15535580",
+    "longitude": "-62.57960260"
+  },
+  {
+    "iso2": "02",
+    "name": "Saint Anne Sandy Point",
+    "native": "Saint Anne Sandy Point",
+    "latitude": "17.37253330",
+    "longitude": "-62.84411330"
+  },
+  {
+    "iso2": "03",
+    "name": "Saint George Basseterre",
+    "native": "Saint George Basseterre",
+    "latitude": "17.23915440",
+    "longitude": "-62.64240820"
+  },
+  {
+    "iso2": "04",
+    "name": "Saint George Gingerland",
+    "native": "Saint George Gingerland",
+    "latitude": "17.12577590",
+    "longitude": "-62.56198110"
+  },
+  {
+    "iso2": "05",
+    "name": "Saint James Windward",
+    "native": "Saint James Windward",
+    "latitude": "17.17696330",
+    "longitude": "-62.57960260"
+  },
+  {
+    "iso2": "06",
+    "name": "Saint John Capisterre",
+    "native": "Saint John Capisterre",
+    "latitude": "17.38725670",
+    "longitude": "-62.79921320"
+  },
+  {
+    "iso2": "07",
+    "name": "Saint John Figtree",
+    "native": "Saint John Figtree",
+    "latitude": "17.11557480",
+    "longitude": "-62.60310040"
+  },
+  {
+    "iso2": "K",
+    "name": "Saint Kitts",
+    "native": "Saint Kitts",
+    "latitude": "17.31569290",
+    "longitude": "-62.74468060"
+  },
+  {
+    "iso2": "08",
+    "name": "Saint Mary Cayon",
+    "native": "Saint Mary Cayon",
+    "latitude": "17.34620710",
+    "longitude": "-62.73826710"
+  },
+  {
+    "iso2": "09",
+    "name": "Saint Paul Capisterre",
+    "native": "Saint Paul Capisterre",
+    "latitude": "17.39490590",
+    "longitude": "-62.83582900"
+  },
+  {
+    "iso2": "10",
+    "name": "Saint Paul Charlestown",
+    "native": "Saint Paul Charlestown",
+    "latitude": "17.13462970",
+    "longitude": "-62.61338160"
+  },
+  {
+    "iso2": "11",
+    "name": "Saint Peter Basseterre",
+    "native": "Saint Peter Basseterre",
+    "latitude": "17.32556530",
+    "longitude": "-62.72177790"
+  },
+  {
+    "iso2": "12",
+    "name": "Saint Thomas Lowland",
+    "native": "Saint Thomas Lowland",
+    "latitude": "17.16505130",
+    "longitude": "-62.60897530"
+  },
+  {
+    "iso2": "13",
+    "name": "Saint Thomas Middle Island",
+    "native": "Saint Thomas Middle Island",
+    "latitude": "17.33488130",
+    "longitude": "-62.80882510"
+  },
+  {
+    "iso2": "15",
+    "name": "Trinity Palmetto Point",
+    "native": "Trinity Palmetto Point",
+    "latitude": "17.31451430",
+    "longitude": "-62.76851450"
+  }
+]

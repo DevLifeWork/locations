@@ -1,0 +1,44 @@
+[
+  {
+    "iso2": "05",
+    "name": "Grand Turk",
+    "native": "Grand Turk",
+    "latitude": "21.46796400",
+    "longitude": "-71.13872180"
+  },
+  {
+    "iso2": "03",
+    "name": "Middle Caicos",
+    "native": "Middle Caicos",
+    "latitude": "21.79595500",
+    "longitude": "-71.76025950"
+  },
+  {
+    "iso2": "02",
+    "name": "North Caicos",
+    "native": "North Caicos",
+    "latitude": "21.89091190",
+    "longitude": "-71.95057490"
+  },
+  {
+    "iso2": "01",
+    "name": "Providenciales",
+    "native": "Providenciales",
+    "latitude": "21.80206140",
+    "longitude": "-72.30044560"
+  },
+  {
+    "iso2": "06",
+    "name": "Salt Cay",
+    "native": "Salt Cay",
+    "latitude": "21.32283950",
+    "longitude": "-71.20779090"
+  },
+  {
+    "iso2": "04",
+    "name": "South Caicos",
+    "native": "South Caicos",
+    "latitude": "21.51446540",
+    "longitude": "-71.53793440"
+  }
+]

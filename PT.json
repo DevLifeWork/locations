@@ -1,0 +1,142 @@
+[
+  {
+    "iso2": "20",
+    "name": "Açores",
+    "native": "Açores",
+    "latitude": "37.80855640",
+    "longitude": "-25.47313740"
+  },
+  {
+    "iso2": "01",
+    "name": "Aveiro",
+    "native": "Aveiro",
+    "latitude": "40.67915040",
+    "longitude": "-8.52171660"
+  },
+  {
+    "iso2": "02",
+    "name": "Beja",
+    "native": "Beja",
+    "latitude": "38.01544790",
+    "longitude": "-7.86503680"
+  },
+  {
+    "iso2": "03",
+    "name": "Braga",
+    "native": "Braga",
+    "latitude": "41.55038800",
+    "longitude": "-8.42613010"
+  },
+  {
+    "iso2": "04",
+    "name": "Bragança",
+    "native": "Bragança",
+    "latitude": "41.80616520",
+    "longitude": "-6.75674270"
+  },
+  {
+    "iso2": "05",
+    "name": "Castelo Branco",
+    "native": "Castelo Branco",
+    "latitude": "39.82663220",
+    "longitude": "-7.49193180"
+  },
+  {
+    "iso2": "06",
+    "name": "Coimbra",
+    "native": "Coimbra",
+    "latitude": "40.21119310",
+    "longitude": "-8.42946320"
+  },
+  {
+    "iso2": "07",
+    "name": "Évora",
+    "native": "Évora",
+    "latitude": "38.57444680",
+    "longitude": "-7.90765530"
+  },
+  {
+    "iso2": "08",
+    "name": "Faro",
+    "native": "Faro",
+    "latitude": "37.01935480",
+    "longitude": "-7.93043970"
+  },
+  {
+    "iso2": "09",
+    "name": "Guarda",
+    "native": "Guarda",
+    "latitude": "40.53859720",
+    "longitude": "-7.26757720"
+  },
+  {
+    "iso2": "10",
+    "name": "Leiria",
+    "native": "Leiria",
+    "latitude": "39.74379020",
+    "longitude": "-8.80711190"
+  },
+  {
+    "iso2": "11",
+    "name": "Lisbon",
+    "native": "Lisbon",
+    "latitude": "38.70775070",
+    "longitude": "-9.13659190"
+  },
+  {
+    "iso2": "30",
+    "name": "Madeira",
+    "native": "Madeira",
+    "latitude": "32.75175010",
+    "longitude": "-16.98174870"
+  },
+  {
+    "iso2": "12",
+    "name": "Portalegre",
+    "native": "Portalegre",
+    "latitude": "39.29670860",
+    "longitude": "-7.42847550"
+  },
+  {
+    "iso2": "13",
+    "name": "Porto",
+    "native": "Porto",
+    "latitude": "41.14766290",
+    "longitude": "-8.60789730"
+  },
+  {
+    "iso2": "14",
+    "name": "Santarém",
+    "native": "Santarém",
+    "latitude": "39.23666870",
+    "longitude": "-8.68599440"
+  },
+  {
+    "iso2": "15",
+    "name": "Setúbal",
+    "native": "Setúbal",
+    "latitude": "38.52409330",
+    "longitude": "-8.89258760"
+  },
+  {
+    "iso2": "16",
+    "name": "Viana do Castelo",
+    "native": "Viana do Castelo",
+    "latitude": "41.69180460",
+    "longitude": "-8.83445100"
+  },
+  {
+    "iso2": "17",
+    "name": "Vila Real",
+    "native": "Vila Real",
+    "latitude": "41.30035270",
+    "longitude": "-7.74572740"
+  },
+  {
+    "iso2": "18",
+    "name": "Viseu",
+    "native": "Viseu",
+    "latitude": "40.65884240",
+    "longitude": "-7.91475600"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "iso2": "01",
+    "name": "Christ Church",
+    "native": "Christ Church",
+    "latitude": "13.08261800",
+    "longitude": "-59.53744510"
+  },
+  {
+    "iso2": "02",
+    "name": "Saint Andrew",
+    "native": "Saint Andrew",
+    "latitude": "13.24329040",
+    "longitude": "-59.57317000"
+  },
+  {
+    "iso2": "03",
+    "name": "Saint George",
+    "native": "Saint George",
+    "latitude": "13.13840220",
+    "longitude": "-59.54437210"
+  },
+  {
+    "iso2": "04",
+    "name": "Saint James",
+    "native": "Saint James",
+    "latitude": "13.18637930",
+    "longitude": "-59.62519200"
+  },
+  {
+    "iso2": "05",
+    "name": "Saint John",
+    "native": "Saint John",
+    "latitude": "13.18994630",
+    "longitude": "-59.55921510"
+  },
+  {
+    "iso2": "06",
+    "name": "Saint Joseph",
+    "native": "Saint Joseph",
+    "latitude": "13.18994630",
+    "longitude": "-59.55921510"
+  },
+  {
+    "iso2": "07",
+    "name": "Saint Lucy",
+    "native": "Saint Lucy",
+    "latitude": "13.30240680",
+    "longitude": "-59.61294450"
+  },
+  {
+    "iso2": "08",
+    "name": "Saint Michael",
+    "native": "Saint Michael",
+    "latitude": "13.11829850",
+    "longitude": "-59.60157830"
+  },
+  {
+    "iso2": "09",
+    "name": "Saint Peter",
+    "native": "Saint Peter",
+    "latitude": "13.26197790",
+    "longitude": "-59.62074440"
+  },
+  {
+    "iso2": "10",
+    "name": "Saint Philip",
+    "native": "Saint Philip",
+    "latitude": "13.12953900",
+    "longitude": "-59.46741020"
+  },
+  {
+    "iso2": "11",
+    "name": "Saint Thomas",
+    "native": "Saint Thomas",
+    "latitude": "13.17720200",
+    "longitude": "-59.58538330"
+  }
+]

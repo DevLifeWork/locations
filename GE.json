@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "AB",
+    "name": "Abkhazia",
+    "native": "აფხაზეთი",
+    "latitude": "42.99671870",
+    "longitude": "41.05447410"
+  },
+  {
+    "iso2": "AJ",
+    "name": "Adjara",
+    "native": "აჭარა",
+    "latitude": "41.67315080",
+    "longitude": "41.91966520"
+  },
+  {
+    "iso2": "GU",
+    "name": "Guria",
+    "native": "გურია",
+    "latitude": "41.97726810",
+    "longitude": "41.98282620"
+  },
+  {
+    "iso2": "IM",
+    "name": "Imereti",
+    "native": "იმერეთი",
+    "latitude": "42.18756000",
+    "longitude": "42.95215540"
+  },
+  {
+    "iso2": "KA",
+    "name": "Kakheti",
+    "native": "კახეთი",
+    "latitude": "41.81443170",
+    "longitude": "45.71749770"
+  },
+  {
+    "iso2": "KK",
+    "name": "Kvemo Kartli",
+    "native": "ქვემო ქართლი",
+    "latitude": "41.51245780",
+    "longitude": "44.54953690"
+  },
+  {
+    "iso2": "MM",
+    "name": "Mtskheta-Mtianeti",
+    "native": "მცხეთა-მთიანეთი",
+    "latitude": "42.22903120",
+    "longitude": "44.85699630"
+  },
+  {
+    "iso2": "RL",
+    "name": "Racha-Lechkhumi and Kvemo Svaneti",
+    "native": "რაჭა-ლეჩხუმი და ქვემო სვანეთი",
+    "latitude": "42.66884900",
+    "longitude": "43.12525100"
+  },
+  {
+    "iso2": "SZ",
+    "name": "Samegrelo-Zemo Svaneti",
+    "native": "სამეგრელო-ზემო სვანეთი",
+    "latitude": "42.63545200",
+    "longitude": "42.24871380"
+  },
+  {
+    "iso2": "SJ",
+    "name": "Samtskhe-Javakheti",
+    "native": "სამცხე-ჯავახეთი",
+    "latitude": "41.52963050",
+    "longitude": "43.24342080"
+  },
+  {
+    "iso2": "SK",
+    "name": "Shida Kartli",
+    "native": "შიდა ქართლი",
+    "latitude": "41.98868360",
+    "longitude": "43.98612500"
+  },
+  {
+    "iso2": "TB",
+    "name": "Tbilisi",
+    "native": "თბილის",
+    "latitude": "41.69345910",
+    "longitude": "44.80144950"
+  }
+]

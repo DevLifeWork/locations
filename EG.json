@@ -1,0 +1,191 @@
+[
+  {
+    "iso2": "ALX",
+    "name": "Alexandria",
+    "native": "الإسكندرية",
+    "latitude": "30.94329830",
+    "longitude": "29.76564500"
+  },
+  {
+    "iso2": "ASN",
+    "name": "Aswan",
+    "native": "أسوان",
+    "latitude": "23.66752870",
+    "longitude": "32.69164770"
+  },
+  {
+    "iso2": "AST",
+    "name": "Asyut",
+    "native": "أسيوط",
+    "latitude": "27.20651320",
+    "longitude": "31.55002820"
+  },
+  {
+    "iso2": "BH",
+    "name": "Beheira",
+    "native": "البحيرة",
+    "latitude": "30.79152060",
+    "longitude": "30.34654880"
+  },
+  {
+    "iso2": "BNS",
+    "name": "Beni Suef",
+    "native": "بني سويف",
+    "latitude": "29.07298120",
+    "longitude": "31.09825620"
+  },
+  {
+    "iso2": "C",
+    "name": "Cairo",
+    "native": "القاهرة",
+    "latitude": "30.03325160",
+    "longitude": "31.56216510"
+  },
+  {
+    "iso2": "DK",
+    "name": "Dakahlia",
+    "native": "الدقهلية",
+    "latitude": "31.13800460",
+    "longitude": "31.88824990"
+  },
+  {
+    "iso2": "DT",
+    "name": "Damietta",
+    "native": "دمياط",
+    "latitude": "31.41133310",
+    "longitude": "31.75570720"
+  },
+  {
+    "iso2": "FYM",
+    "name": "Faiyum",
+    "native": "الفيوم",
+    "latitude": "29.30840210",
+    "longitude": "30.84284970"
+  },
+  {
+    "iso2": "GH",
+    "name": "Gharbia",
+    "native": "الغربية",
+    "latitude": "30.83919470",
+    "longitude": "31.00160720"
+  },
+  {
+    "iso2": "GZ",
+    "name": "Giza",
+    "native": "الجيزة",
+    "latitude": "29.05403570",
+    "longitude": "29.41908070"
+  },
+  {
+    "iso2": "IS",
+    "name": "Ismailia",
+    "native": "الإسماعيلية",
+    "latitude": "30.60437750",
+    "longitude": "32.27708250"
+  },
+  {
+    "iso2": "KFS",
+    "name": "Kafr El-Sheikh",
+    "native": "كفر الشيخ",
+    "latitude": "31.38147650",
+    "longitude": "30.85135660"
+  },
+  {
+    "iso2": "LX",
+    "name": "Luxor",
+    "native": "الأقصر",
+    "latitude": "25.70209600",
+    "longitude": "32.64718600"
+  },
+  {
+    "iso2": "MT",
+    "name": "Matrouh",
+    "native": "مطروح",
+    "latitude": "29.78763850",
+    "longitude": "27.42704100"
+  },
+  {
+    "iso2": "MN",
+    "name": "Minya",
+    "native": "المنيا",
+    "latitude": "28.08933250",
+    "longitude": "30.75706230"
+  },
+  {
+    "iso2": "MNF",
+    "name": "Monufia",
+    "native": "المنوفية",
+    "latitude": "30.43700980",
+    "longitude": "30.74668520"
+  },
+  {
+    "iso2": "WAD",
+    "name": "New Valley",
+    "native": "الوادي الجديد",
+    "latitude": "24.87666650",
+    "longitude": "28.77573450"
+  },
+  {
+    "iso2": "SIN",
+    "name": "North Sinai",
+    "native": "شمال سيناء",
+    "latitude": "30.50428030",
+    "longitude": "33.59100600"
+  },
+  {
+    "iso2": "PTS",
+    "name": "Port Said",
+    "native": "بورسعيد",
+    "latitude": "31.18212750",
+    "longitude": "32.37258200"
+  },
+  {
+    "iso2": "KB",
+    "name": "Qalyubia",
+    "native": "القليوبية",
+    "latitude": "30.32923680",
+    "longitude": "31.21684660"
+  },
+  {
+    "iso2": "KN",
+    "name": "Qena",
+    "native": "قنا",
+    "latitude": "26.15930970",
+    "longitude": "32.71628550"
+  },
+  {
+    "iso2": "BA",
+    "name": "Red Sea",
+    "native": "البحر الأحمر",
+    "latitude": "25.58672790",
+    "longitude": "34.16946410"
+  },
+  {
+    "iso2": "SHR",
+    "name": "Sharqia",
+    "native": "الشرقية",
+    "latitude": "30.63327750",
+    "longitude": "31.78937390"
+  },
+  {
+    "iso2": "SHG",
+    "name": "Sohag",
+    "native": "سوهاج",
+    "latitude": "26.76246280",
+    "longitude": "32.09099360"
+  },
+  {
+    "iso2": "JS",
+    "name": "South Sinai",
+    "native": "جنوب سيناء",
+    "latitude": "28.64495640",
+    "longitude": "33.87113130"
+  },
+  {
+    "iso2": "SUZ",
+    "name": "Suez",
+    "native": "السويس",
+    "latitude": "29.41654270",
+    "longitude": "32.14909670"
+  }
+]

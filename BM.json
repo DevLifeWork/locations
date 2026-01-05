@@ -1,0 +1,65 @@
+[
+  {
+    "iso2": "DEV",
+    "name": "Devonshire",
+    "native": "Devonshire",
+    "latitude": "32.30380620",
+    "longitude": "-64.76069540"
+  },
+  {
+    "iso2": "HA",
+    "name": "Hamilton",
+    "native": "Hamilton",
+    "latitude": "32.33799060",
+    "longitude": "-64.73575560"
+  },
+  {
+    "iso2": "PAG",
+    "name": "Paget",
+    "native": "Paget",
+    "latitude": "32.28107400",
+    "longitude": "-64.77847870"
+  },
+  {
+    "iso2": "PEM",
+    "name": "Pembroke",
+    "native": "Pembroke",
+    "latitude": "32.30076720",
+    "longitude": "-64.79626300"
+  },
+  {
+    "iso2": "SGE",
+    "name": "Saint George's",
+    "native": "Saint George's",
+    "latitude": "32.37226890",
+    "longitude": "-64.69850200"
+  },
+  {
+    "iso2": "SAN",
+    "name": "Sandys",
+    "native": "Sandys",
+    "latitude": "32.29995280",
+    "longitude": "-64.86741030"
+  },
+  {
+    "iso2": "SMI",
+    "name": "Smith's",
+    "native": "Smith's",
+    "latitude": "32.31339660",
+    "longitude": "-64.73105880"
+  },
+  {
+    "iso2": "SOU",
+    "name": "Southampton",
+    "native": "Southampton",
+    "latitude": "32.25179590",
+    "longitude": "-64.84969890"
+  },
+  {
+    "iso2": "WAR",
+    "name": "Warwick",
+    "native": "Warwick",
+    "latitude": "32.26615340",
+    "longitude": "-64.80811980"
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "iso2": "30",
+    "name": "Alborz",
+    "native": "البرز",
+    "latitude": "35.94132390",
+    "longitude": "50.78842160"
+  },
+  {
+    "iso2": "24",
+    "name": "Ardabil",
+    "native": "اردبیل",
+    "latitude": "38.45839830",
+    "longitude": "47.93130010"
+  },
+  {
+    "iso2": "18",
+    "name": "Bushehr",
+    "native": "بوشهر",
+    "latitude": "28.89366450",
+    "longitude": "51.32048770"
+  },
+  {
+    "iso2": "14",
+    "name": "Chaharmahal and Bakhtiari",
+    "native": "چهارمحال و بختیاری",
+    "latitude": "32.01633070",
+    "longitude": "50.68570900"
+  },
+  {
+    "iso2": "03",
+    "name": "East Azerbaijan",
+    "native": "آذربایجان شرقی",
+    "latitude": "37.91603650",
+    "longitude": "46.67815890"
+  },
+  {
+    "iso2": "07",
+    "name": "Fars",
+    "native": "فارس",
+    "latitude": "29.29905100",
+    "longitude": "53.21845600"
+  },
+  {
+    "iso2": "01",
+    "name": "Gilan",
+    "native": "گیلان",
+    "latitude": "37.15156270",
+    "longitude": "49.63897430"
+  },
+  {
+    "iso2": "27",
+    "name": "Golestan",
+    "native": "گلستان",
+    "latitude": "37.19844360",
+    "longitude": "55.07067200"
+  },
+  {
+    "iso2": "13",
+    "name": "Hamadan",
+    "native": "همدان",
+    "latitude": "34.79928880",
+    "longitude": "48.51524640"
+  },
+  {
+    "iso2": "22",
+    "name": "Hormozgan",
+    "native": "هرمزگان",
+    "latitude": "27.71980950",
+    "longitude": "56.33580700"
+  },
+  {
+    "iso2": "16",
+    "name": "Ilam",
+    "native": "ایلام",
+    "latitude": "33.15456960",
+    "longitude": "46.75763430"
+  },
+  {
+    "iso2": "10",
+    "name": "Isfahan",
+    "native": "اصفهان",
+    "latitude": "33.18813860",
+    "longitude": "52.49816350"
+  },
+  {
+    "iso2": "08",
+    "name": "Kerman",
+    "native": "کرمان",
+    "latitude": "29.57185800",
+    "longitude": "57.30104700"
+  },
+  {
+    "iso2": "05",
+    "name": "Kermanshah",
+    "native": "کرمانشاه",
+    "latitude": "34.48673200",
+    "longitude": "46.80872700"
+  },
+  {
+    "iso2": "06",
+    "name": "Khuzestan",
+    "native": "خوزستان",
+    "latitude": "31.55630510",
+    "longitude": "49.00588850"
+  },
+  {
+    "iso2": "17",
+    "name": "Kohgiluyeh and Boyer-Ahmad",
+    "native": "کهگیلویه و بویراحمد",
+    "latitude": "30.81434760",
+    "longitude": "50.86614540"
+  },
+  {
+    "iso2": "12",
+    "name": "Kurdistan",
+    "native": "کردستان",
+    "latitude": "35.67278130",
+    "longitude": "47.01279810"
+  },
+  {
+    "iso2": "15",
+    "name": "Lorestan",
+    "native": "لرستان",
+    "latitude": "33.53682060",
+    "longitude": "48.24439450"
+  },
+  {
+    "iso2": "00",
+    "name": "Markazi",
+    "native": "مرکزی",
+    "latitude": "34.53027050",
+    "longitude": "49.78645610"
+  },
+  {
+    "iso2": "02",
+    "name": "Mazandaran",
+    "native": "مازندران",
+    "latitude": "36.31591590",
+    "longitude": "51.89685970"
+  },
+  {
+    "iso2": "28",
+    "name": "North Khorasan",
+    "native": "خراسان شمالی",
+    "latitude": "37.53788550",
+    "longitude": "56.95261370"
+  },
+  {
+    "iso2": "26",
+    "name": "Qazvin",
+    "native": "قزوین",
+    "latitude": "36.01562910",
+    "longitude": "49.83981610"
+  },
+  {
+    "iso2": "25",
+    "name": "Qom",
+    "native": "قم",
+    "latitude": "34.64157640",
+    "longitude": "50.87460350"
+  },
+  {
+    "iso2": "09",
+    "name": "Razavi Khorasan",
+    "native": "خراسان رضوی",
+    "latitude": "35.47950090",
+    "longitude": "59.02372910"
+  },
+  {
+    "iso2": "20",
+    "name": "Semnan",
+    "native": "سمنان",
+    "latitude": "35.38431450",
+    "longitude": "54.62093020"
+  },
+  {
+    "iso2": "11",
+    "name": "Sistan and Baluchestan",
+    "native": "سیستان و بلوچستان",
+    "latitude": "28.12924810",
+    "longitude": "60.82368480"
+  },
+  {
+    "iso2": "29",
+    "name": "South Khorasan",
+    "native": "خراسان جنوبی",
+    "latitude": "33.12957700",
+    "longitude": "58.10650690"
+  },
+  {
+    "iso2": "23",
+    "name": "Tehran",
+    "native": "تهران",
+    "latitude": "35.68925230",
+    "longitude": "51.38960040"
+  },
+  {
+    "iso2": "04",
+    "name": "West Azarbaijan",
+    "native": "آذربایجان غربی",
+    "latitude": "38.49427310",
+    "longitude": "44.32048530"
+  },
+  {
+    "iso2": "21",
+    "name": "Yazd",
+    "native": "یزد",
+    "latitude": "31.90522230",
+    "longitude": "54.37012350"
+  },
+  {
+    "iso2": "19",
+    "name": "Zanjan",
+    "native": "زنجان",
+    "latitude": "36.51585400",
+    "longitude": "48.47776160"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "AJ",
+    "name": "Ajloun",
+    "native": "عجلون",
+    "latitude": "32.33255840",
+    "longitude": "35.75168440"
+  },
+  {
+    "iso2": "AM",
+    "name": "Amman",
+    "native": "عمان",
+    "latitude": "31.94536330",
+    "longitude": "35.92838950"
+  },
+  {
+    "iso2": "AQ",
+    "name": "Aqaba",
+    "native": "العقبة",
+    "latitude": "29.53208600",
+    "longitude": "35.00628210"
+  },
+  {
+    "iso2": "BA",
+    "name": "Balqa",
+    "native": "البلقاء",
+    "latitude": "31.97829170",
+    "longitude": "35.65852320"
+  },
+  {
+    "iso2": "IR",
+    "name": "Irbid",
+    "native": "إربد",
+    "latitude": "32.55696360",
+    "longitude": "35.84789650"
+  },
+  {
+    "iso2": "JA",
+    "name": "Jerash",
+    "native": "جرش",
+    "latitude": "32.27472370",
+    "longitude": "35.89609540"
+  },
+  {
+    "iso2": "KA",
+    "name": "Karak",
+    "native": "الكرك",
+    "latitude": "31.12570360",
+    "longitude": "35.82470400"
+  },
+  {
+    "iso2": "MN",
+    "name": "Ma'an",
+    "native": "معان",
+    "latitude": "30.20000000",
+    "longitude": "35.73333290"
+  },
+  {
+    "iso2": "MD",
+    "name": "Madaba",
+    "native": "مادبا",
+    "latitude": "31.71960970",
+    "longitude": "35.79327540"
+  },
+  {
+    "iso2": "MA",
+    "name": "Mafraq",
+    "native": "المفرق",
+    "latitude": "32.34169230",
+    "longitude": "36.20201750"
+  },
+  {
+    "iso2": "AT",
+    "name": "Tafilah",
+    "native": "الطفيلة",
+    "latitude": "30.83333300",
+    "longitude": "35.59999990"
+  },
+  {
+    "iso2": "AZ",
+    "name": "Zarqa",
+    "native": "الزرقاء",
+    "latitude": "32.06085050",
+    "longitude": "36.09421210"
+  }
+]

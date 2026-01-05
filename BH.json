@@ -1,0 +1,30 @@
+[
+  {
+    "iso2": "13",
+    "name": "Capital",
+    "native": "عاصمة",
+    "latitude": "26.42432330",
+    "longitude": "50.47472510"
+  },
+  {
+    "iso2": "15",
+    "name": "Muharraq",
+    "native": "محارق",
+    "latitude": "26.24659460",
+    "longitude": "50.61641270"
+  },
+  {
+    "iso2": "17",
+    "name": "Northern",
+    "native": "شمالي",
+    "latitude": "26.27784770",
+    "longitude": "50.41811230"
+  },
+  {
+    "iso2": "14",
+    "name": "Southern",
+    "native": "الجنوب",
+    "latitude": "25.84000690",
+    "longitude": "50.59026930"
+  }
+]

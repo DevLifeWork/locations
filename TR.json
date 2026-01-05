@@ -1,0 +1,569 @@
+[
+  {
+    "iso2": "01",
+    "name": "Adana",
+    "native": "Adana",
+    "latitude": "37.14380010",
+    "longitude": "35.49840940"
+  },
+  {
+    "iso2": "02",
+    "name": "Adıyaman",
+    "native": "Adıyaman",
+    "latitude": "37.78936000",
+    "longitude": "38.31411010"
+  },
+  {
+    "iso2": "03",
+    "name": "Afyonkarahisar",
+    "native": "Afyonkarahisar",
+    "latitude": "38.68527290",
+    "longitude": "30.64274110"
+  },
+  {
+    "iso2": "04",
+    "name": "Ağrı",
+    "native": "Ağrı",
+    "latitude": "39.71912500",
+    "longitude": "43.05048940"
+  },
+  {
+    "iso2": "68",
+    "name": "Aksaray",
+    "native": "Aksaray",
+    "latitude": "38.37054160",
+    "longitude": "34.02690700"
+  },
+  {
+    "iso2": "05",
+    "name": "Amasya",
+    "native": "Amasya",
+    "latitude": "40.65032480",
+    "longitude": "35.83291480"
+  },
+  {
+    "iso2": "06",
+    "name": "Ankara",
+    "native": "Ankara",
+    "latitude": "39.71604220",
+    "longitude": "32.70591590"
+  },
+  {
+    "iso2": "07",
+    "name": "Antalya",
+    "native": "Antalya",
+    "latitude": "36.92796540",
+    "longitude": "30.72768650"
+  },
+  {
+    "iso2": "75",
+    "name": "Ardahan",
+    "native": "Ardahan",
+    "latitude": "41.11029660",
+    "longitude": "42.70355850"
+  },
+  {
+    "iso2": "08",
+    "name": "Artvin",
+    "native": "Artvin",
+    "latitude": "41.16050600",
+    "longitude": "41.83986270"
+  },
+  {
+    "iso2": "09",
+    "name": "Aydın",
+    "native": "Aydın",
+    "latitude": "37.74057980",
+    "longitude": "28.06764040"
+  },
+  {
+    "iso2": "10",
+    "name": "Balıkesir",
+    "native": "Balıkesir",
+    "latitude": "39.64739170",
+    "longitude": "27.88797870"
+  },
+  {
+    "iso2": "74",
+    "name": "Bartın",
+    "native": "Bartın",
+    "latitude": "41.49477150",
+    "longitude": "32.43542550"
+  },
+  {
+    "iso2": "72",
+    "name": "Batman",
+    "native": "Batman",
+    "latitude": "37.78741040",
+    "longitude": "41.25739240"
+  },
+  {
+    "iso2": "69",
+    "name": "Bayburt",
+    "native": "Bayburt",
+    "latitude": "40.26032000",
+    "longitude": "40.22804800"
+  },
+  {
+    "iso2": "11",
+    "name": "Bilecik",
+    "native": "Bilecik",
+    "latitude": "40.14351010",
+    "longitude": "29.97529110"
+  },
+  {
+    "iso2": "12",
+    "name": "Bingöl",
+    "native": "Bingöl",
+    "latitude": "39.07380300",
+    "longitude": "40.72961810"
+  },
+  {
+    "iso2": "13",
+    "name": "Bitlis",
+    "native": "Bitlis",
+    "latitude": "38.49508670",
+    "longitude": "42.16783720"
+  },
+  {
+    "iso2": "14",
+    "name": "Bolu",
+    "native": "Bolu",
+    "latitude": "40.62120990",
+    "longitude": "31.64602590"
+  },
+  {
+    "iso2": "15",
+    "name": "Burdur",
+    "native": "Burdur",
+    "latitude": "37.51834070",
+    "longitude": "30.16912540"
+  },
+  {
+    "iso2": "16",
+    "name": "Bursa",
+    "native": "Bursa",
+    "latitude": "40.18257340",
+    "longitude": "29.06750390"
+  },
+  {
+    "iso2": "17",
+    "name": "Çanakkale",
+    "native": "Çanakkale",
+    "latitude": "40.05498860",
+    "longitude": "26.92782920"
+  },
+  {
+    "iso2": "18",
+    "name": "Çankırı",
+    "native": "Çankırı",
+    "latitude": "40.59719470",
+    "longitude": "33.62127040"
+  },
+  {
+    "iso2": "19",
+    "name": "Çorum",
+    "native": "Çorum",
+    "latitude": "40.56983890",
+    "longitude": "34.72692920"
+  },
+  {
+    "iso2": "20",
+    "name": "Denizli",
+    "native": "Denizli",
+    "latitude": "37.78278750",
+    "longitude": "29.09664760"
+  },
+  {
+    "iso2": "21",
+    "name": "Diyarbakır",
+    "native": "Diyarbakır",
+    "latitude": "38.08147160",
+    "longitude": "40.42977670"
+  },
+  {
+    "iso2": "81",
+    "name": "Düzce",
+    "native": "Düzce",
+    "latitude": "40.87745450",
+    "longitude": "31.20096180"
+  },
+  {
+    "iso2": "22",
+    "name": "Edirne",
+    "native": "Edirne",
+    "latitude": "41.18044990",
+    "longitude": "26.62224420"
+  },
+  {
+    "iso2": "23",
+    "name": "Elazığ",
+    "native": "Elazığ",
+    "latitude": "38.58247710",
+    "longitude": "39.39617900"
+  },
+  {
+    "iso2": "24",
+    "name": "Erzincan",
+    "native": "Erzincan",
+    "latitude": "39.60734290",
+    "longitude": "39.20132090"
+  },
+  {
+    "iso2": "25",
+    "name": "Erzurum",
+    "native": "Erzurum",
+    "latitude": "39.90632000",
+    "longitude": "41.27277150"
+  },
+  {
+    "iso2": "26",
+    "name": "Eskişehir",
+    "native": "Eskişehir",
+    "latitude": "39.68211560",
+    "longitude": "31.07234760"
+  },
+  {
+    "iso2": "27",
+    "name": "Gaziantep",
+    "native": "Gaziantep",
+    "latitude": "37.06283170",
+    "longitude": "37.37926170"
+  },
+  {
+    "iso2": "28",
+    "name": "Giresun",
+    "native": "Giresun",
+    "latitude": "40.65316170",
+    "longitude": "38.51720320"
+  },
+  {
+    "iso2": "29",
+    "name": "Gümüşhane",
+    "native": "Gümüşhane",
+    "latitude": "40.25332190",
+    "longitude": "39.38496800"
+  },
+  {
+    "iso2": "30",
+    "name": "Hakkâri",
+    "native": "Hakkâri",
+    "latitude": "37.57669590",
+    "longitude": "43.73778620"
+  },
+  {
+    "iso2": "31",
+    "name": "Hatay",
+    "native": "Hatay",
+    "latitude": "36.34513320",
+    "longitude": "36.07480220"
+  },
+  {
+    "iso2": "76",
+    "name": "Iğdır",
+    "native": "Iğdır",
+    "latitude": "39.92187840",
+    "longitude": "44.04679570"
+  },
+  {
+    "iso2": "32",
+    "name": "Isparta",
+    "native": "Isparta",
+    "latitude": "37.94654120",
+    "longitude": "30.96020930"
+  },
+  {
+    "iso2": "34",
+    "name": "İstanbul",
+    "native": "İstanbul",
+    "latitude": "41.00638100",
+    "longitude": "28.97587150"
+  },
+  {
+    "iso2": "35",
+    "name": "İzmir",
+    "native": "İzmir",
+    "latitude": "38.41925370",
+    "longitude": "27.12846900"
+  },
+  {
+    "iso2": "46",
+    "name": "Kahramanmaraş",
+    "native": "Kahramanmaraş",
+    "latitude": "37.78303450",
+    "longitude": "36.83065500"
+  },
+  {
+    "iso2": "78",
+    "name": "Karabük",
+    "native": "Karabük",
+    "latitude": "41.19554020",
+    "longitude": "32.62311540"
+  },
+  {
+    "iso2": "70",
+    "name": "Karaman",
+    "native": "Karaman",
+    "latitude": "37.17968480",
+    "longitude": "33.33836650"
+  },
+  {
+    "iso2": "36",
+    "name": "Kars",
+    "native": "Karma",
+    "latitude": "40.45584350",
+    "longitude": "42.99795310"
+  },
+  {
+    "iso2": "37",
+    "name": "Kastamonu",
+    "native": "Kastamonu",
+    "latitude": "41.36802170",
+    "longitude": "33.76191770"
+  },
+  {
+    "iso2": "38",
+    "name": "Kayseri",
+    "native": "Kayseri",
+    "latitude": "38.65822320",
+    "longitude": "35.55463740"
+  },
+  {
+    "iso2": "79",
+    "name": "Kilis",
+    "native": "Kilis",
+    "latitude": "36.77972310",
+    "longitude": "37.14168920"
+  },
+  {
+    "iso2": "71",
+    "name": "Kırıkkale",
+    "native": "Kırıkkale",
+    "latitude": "39.88601050",
+    "longitude": "33.82789920"
+  },
+  {
+    "iso2": "39",
+    "name": "Kırklareli",
+    "native": "Kırklareli",
+    "latitude": "41.70780460",
+    "longitude": "27.60513340"
+  },
+  {
+    "iso2": "40",
+    "name": "Kırşehir",
+    "native": "Kırşehir",
+    "latitude": "39.33030660",
+    "longitude": "34.12658840"
+  },
+  {
+    "iso2": "41",
+    "name": "Kocaeli",
+    "native": "Kocaeli",
+    "latitude": "40.82165360",
+    "longitude": "29.95071840"
+  },
+  {
+    "iso2": "42",
+    "name": "Konya",
+    "native": "Konya",
+    "latitude": "38.02119510",
+    "longitude": "32.52249430"
+  },
+  {
+    "iso2": "43",
+    "name": "Kütahya",
+    "native": "Kütahya",
+    "latitude": "39.25225080",
+    "longitude": "29.49377320"
+  },
+  {
+    "iso2": "44",
+    "name": "Malatya",
+    "native": "Malatya",
+    "latitude": "38.48201560",
+    "longitude": "38.10353550"
+  },
+  {
+    "iso2": "45",
+    "name": "Manisa",
+    "native": "Manisa",
+    "latitude": "38.85744020",
+    "longitude": "28.05657110"
+  },
+  {
+    "iso2": "47",
+    "name": "Mardin",
+    "native": "Mardin",
+    "latitude": "37.32098020",
+    "longitude": "40.72512950"
+  },
+  {
+    "iso2": "33",
+    "name": "Mersin",
+    "native": "Mersin",
+    "latitude": "36.79783810",
+    "longitude": "34.62983910"
+  },
+  {
+    "iso2": "48",
+    "name": "Muğla",
+    "native": "Muğla",
+    "latitude": "37.21517840",
+    "longitude": "28.36373300"
+  },
+  {
+    "iso2": "49",
+    "name": "Muş",
+    "native": "Muş",
+    "latitude": "38.97407860",
+    "longitude": "41.95904330"
+  },
+  {
+    "iso2": "50",
+    "name": "Nevşehir",
+    "native": "Nevşehir",
+    "latitude": "38.72350720",
+    "longitude": "34.71941680"
+  },
+  {
+    "iso2": "51",
+    "name": "Niğde",
+    "native": "Niğde",
+    "latitude": "38.06646910",
+    "longitude": "34.70514380"
+  },
+  {
+    "iso2": "52",
+    "name": "Ordu",
+    "native": "Saat",
+    "latitude": "40.82925690",
+    "longitude": "37.40827640"
+  },
+  {
+    "iso2": "80",
+    "name": "Osmaniye",
+    "native": "Osmaniye",
+    "latitude": "37.25178820",
+    "longitude": "36.29935020"
+  },
+  {
+    "iso2": "53",
+    "name": "Rize",
+    "native": "Rize",
+    "latitude": "40.95696170",
+    "longitude": "40.88442800"
+  },
+  {
+    "iso2": "54",
+    "name": "Sakarya",
+    "native": "Sakarya",
+    "latitude": "40.77551880",
+    "longitude": "30.40208980"
+  },
+  {
+    "iso2": "55",
+    "name": "Samsun",
+    "native": "Samsun",
+    "latitude": "41.23035570",
+    "longitude": "35.96833380"
+  },
+  {
+    "iso2": "63",
+    "name": "Şanlıurfa",
+    "native": "Şanlıurfa",
+    "latitude": "37.25951980",
+    "longitude": "39.04081740"
+  },
+  {
+    "iso2": "56",
+    "name": "Siirt",
+    "native": "Siirt",
+    "latitude": "37.86469160",
+    "longitude": "42.05102940"
+  },
+  {
+    "iso2": "57",
+    "name": "Sinop",
+    "native": "Sinop",
+    "latitude": "41.64763770",
+    "longitude": "34.95601370"
+  },
+  {
+    "iso2": "58",
+    "name": "Sivas",
+    "native": "Sivas",
+    "latitude": "39.41917170",
+    "longitude": "37.10123880"
+  },
+  {
+    "iso2": "73",
+    "name": "Şırnak",
+    "native": "Şırnak",
+    "latitude": "37.45525300",
+    "longitude": "42.52120490"
+  },
+  {
+    "iso2": "59",
+    "name": "Tekirdağ",
+    "native": "Tekirdağ",
+    "latitude": "41.07314030",
+    "longitude": "27.41020130"
+  },
+  {
+    "iso2": "60",
+    "name": "Tokat",
+    "native": "Tokat",
+    "latitude": "40.39027130",
+    "longitude": "36.62518630"
+  },
+  {
+    "iso2": "61",
+    "name": "Trabzon",
+    "native": "Trabzon",
+    "latitude": "40.85264390",
+    "longitude": "39.78492730"
+  },
+  {
+    "iso2": "62",
+    "name": "Tunceli",
+    "native": "Tunceli",
+    "latitude": "39.21975530",
+    "longitude": "39.41396740"
+  },
+  {
+    "iso2": "64",
+    "name": "Uşak",
+    "native": "Uşak",
+    "latitude": "38.57689020",
+    "longitude": "29.37297790"
+  },
+  {
+    "iso2": "65",
+    "name": "Van",
+    "native": "Van",
+    "latitude": "38.32495990",
+    "longitude": "43.65898250"
+  },
+  {
+    "iso2": "77",
+    "name": "Yalova",
+    "native": "Yalova",
+    "latitude": "40.57954220",
+    "longitude": "29.16870050"
+  },
+  {
+    "iso2": "66",
+    "name": "Yozgat",
+    "native": "Yozgat",
+    "latitude": "39.71524220",
+    "longitude": "35.17099800"
+  },
+  {
+    "iso2": "67",
+    "name": "Zonguldak",
+    "native": "Zonguldak",
+    "latitude": "41.25032400",
+    "longitude": "31.83897380"
+  }
+]

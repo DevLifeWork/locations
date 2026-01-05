@@ -1,0 +1,1549 @@
+[
+  {
+    "iso2": "ABE",
+    "name": "Aberdeen",
+    "native": "Aberdeen",
+    "latitude": "57.14971700",
+    "longitude": "-2.09427800"
+  },
+  {
+    "iso2": "ABD",
+    "name": "Aberdeenshire",
+    "native": "Aberdeenshire",
+    "latitude": "57.16666700",
+    "longitude": "-2.66666700"
+  },
+  {
+    "iso2": "ANS",
+    "name": "Angus",
+    "native": "Angus",
+    "latitude": "56.66666700",
+    "longitude": "-2.91666700"
+  },
+  {
+    "iso2": "ANN",
+    "name": "Antrim and Newtownabbey",
+    "native": "Antrim and Newtownabbey",
+    "latitude": "54.68971360",
+    "longitude": "-6.17106120"
+  },
+  {
+    "iso2": "AND",
+    "name": "Ards and North Down",
+    "native": "Ards and North Down",
+    "latitude": "54.64896420",
+    "longitude": "-5.56278520"
+  },
+  {
+    "iso2": "AGB",
+    "name": "Argyll and Bute",
+    "native": "Argyll and Bute",
+    "latitude": "56.46034940",
+    "longitude": "-5.86184190"
+  },
+  {
+    "iso2": "ABC",
+    "name": "Armagh, Banbridge and Craigavon",
+    "native": "Armagh, Banbridge and Craigavon",
+    "latitude": "54.31610850",
+    "longitude": "-6.71891820"
+  },
+  {
+    "iso2": "BDG",
+    "name": "Barking and Dagenham",
+    "native": "Barking and Dagenham",
+    "latitude": "51.55411710",
+    "longitude": "0.15050510"
+  },
+  {
+    "iso2": "BNE",
+    "name": "Barnet",
+    "native": "Barnet",
+    "latitude": "51.60496730",
+    "longitude": "-0.20762950"
+  },
+  {
+    "iso2": "BNS",
+    "name": "Barnsley",
+    "native": "Barnsley",
+    "latitude": "53.55277190",
+    "longitude": "-1.48277550"
+  },
+  {
+    "iso2": "BAS",
+    "name": "Bath and North East Somerset",
+    "native": "Bath and North East Somerset",
+    "latitude": "51.35632380",
+    "longitude": "-2.48666140"
+  },
+  {
+    "iso2": "BDF",
+    "name": "Bedford",
+    "native": "Bedford",
+    "latitude": "52.18870140",
+    "longitude": "-0.46658920"
+  },
+  {
+    "iso2": "BFS",
+    "name": "Belfast",
+    "native": "Belfast",
+    "latitude": "54.59758040",
+    "longitude": "-5.92770970"
+  },
+  {
+    "iso2": "BEX",
+    "name": "Bexley",
+    "native": "Bexley",
+    "latitude": "51.44023750",
+    "longitude": "0.14794940"
+  },
+  {
+    "iso2": "BIR",
+    "name": "Birmingham",
+    "native": "Birmingham",
+    "latitude": "52.47969920",
+    "longitude": "-1.90269110"
+  },
+  {
+    "iso2": "BBD",
+    "name": "Blackburn with Darwen",
+    "native": "Blackburn with Darwen",
+    "latitude": "53.69575220",
+    "longitude": "-2.46829850"
+  },
+  {
+    "iso2": "BPL",
+    "name": "Blackpool",
+    "native": "Blackpool",
+    "latitude": "53.81750530",
+    "longitude": "-3.03567480"
+  },
+  {
+    "iso2": "BGW",
+    "name": "Blaenau Gwent",
+    "native": "Blaenau Gwent",
+    "latitude": "51.75337110",
+    "longitude": "-3.18484440"
+  },
+  {
+    "iso2": "BOL",
+    "name": "Bolton",
+    "native": "Bolton",
+    "latitude": "55.92081780",
+    "longitude": "-2.79059880"
+  },
+  {
+    "iso2": "BCP",
+    "name": "Bournemouth, Christchurch and Poole",
+    "native": "Bournemouth, Christchurch and Poole",
+    "latitude": "50.74570350",
+    "longitude": "-2.19062240"
+  },
+  {
+    "iso2": "BRC",
+    "name": "Bracknell Forest",
+    "native": "Bracknell Forest",
+    "latitude": "51.40026880",
+    "longitude": "-0.74178880"
+  },
+  {
+    "iso2": "BRD",
+    "name": "Bradford",
+    "native": "Bradford",
+    "latitude": "53.79598400",
+    "longitude": "-1.75939800"
+  },
+  {
+    "iso2": "BEN",
+    "name": "Brent",
+    "native": "Brent",
+    "latitude": "52.01889180",
+    "longitude": "-0.72350390"
+  },
+  {
+    "iso2": "BGE",
+    "name": "Bridgend",
+    "native": "Bridgend",
+    "latitude": "51.50831990",
+    "longitude": "-3.58120750"
+  },
+  {
+    "iso2": "BNH",
+    "name": "Brighton and Hove",
+    "native": "Brighton and Hove",
+    "latitude": "50.84531690",
+    "longitude": "-0.14974690"
+  },
+  {
+    "iso2": "BST",
+    "name": "Bristol",
+    "native": "Bristol",
+    "latitude": "51.45380220",
+    "longitude": "-2.59729850"
+  },
+  {
+    "iso2": "BRY",
+    "name": "Bromley",
+    "native": "Bromley",
+    "latitude": "51.36797050",
+    "longitude": "0.07006200"
+  },
+  {
+    "iso2": "BKM",
+    "name": "Buckinghamshire",
+    "native": "Buckinghamshire",
+    "latitude": "51.78349940",
+    "longitude": "-0.89464410"
+  },
+  {
+    "iso2": "BUR",
+    "name": "Bury",
+    "native": "Bury",
+    "latitude": "53.59334980",
+    "longitude": "-2.29660540"
+  },
+  {
+    "iso2": "CAY",
+    "name": "Caerphilly",
+    "native": "Caerphilly",
+    "latitude": "51.67238090",
+    "longitude": "-3.17839380"
+  },
+  {
+    "iso2": "CLD",
+    "name": "Calderdale",
+    "native": "Calderdale",
+    "latitude": "53.72047480",
+    "longitude": "-1.96228860"
+  },
+  {
+    "iso2": "CAM",
+    "name": "Cambridgeshire",
+    "native": "Cambridgeshire",
+    "latitude": "52.33333300",
+    "longitude": "0.08333300"
+  },
+  {
+    "iso2": "CMD",
+    "name": "Camden",
+    "native": "Camden",
+    "latitude": "51.54547360",
+    "longitude": "-0.16279020"
+  },
+  {
+    "iso2": "CRF",
+    "name": "Cardiff",
+    "native": "Cardiff",
+    "latitude": "51.48158100",
+    "longitude": "-3.17909000"
+  },
+  {
+    "iso2": "CMN",
+    "name": "Carmarthenshire",
+    "native": "Carmarthenshire",
+    "latitude": "51.89366980",
+    "longitude": "-4.21728270"
+  },
+  {
+    "iso2": "CCG",
+    "name": "Causeway Coast and Glens",
+    "native": "Causeway Coast and Glens",
+    "latitude": "55.03612980",
+    "longitude": "-6.59094490"
+  },
+  {
+    "iso2": "CBF",
+    "name": "Central Bedfordshire",
+    "native": "Central Bedfordshire",
+    "latitude": "51.99803280",
+    "longitude": "-0.47915140"
+  },
+  {
+    "iso2": "CGN",
+    "name": "Ceredigion",
+    "native": "Ceredigion",
+    "latitude": "52.29457640",
+    "longitude": "-3.95278100"
+  },
+  {
+    "iso2": "CHE",
+    "name": "Cheshire East",
+    "native": "Cheshire East",
+    "latitude": "53.16734220",
+    "longitude": "-2.29288030"
+  },
+  {
+    "iso2": "CHW",
+    "name": "Cheshire West and Chester",
+    "native": "Cheshire West and Chester",
+    "latitude": "53.16379790",
+    "longitude": "-2.72853610"
+  },
+  {
+    "iso2": "KHL",
+    "name": "City of Kingston upon Hull",
+    "native": "City of Kingston upon Hull",
+    "latitude": "53.76762360",
+    "longitude": "-0.32741980"
+  },
+  {
+    "iso2": "STH",
+    "name": "City of Southampton",
+    "native": "City of Southampton",
+    "latitude": "50.90018780",
+    "longitude": "-1.41395570"
+  },
+  {
+    "iso2": "CLK",
+    "name": "Clackmannanshire",
+    "native": "Clackmannanshire",
+    "latitude": "56.16639500",
+    "longitude": "-3.75139680"
+  },
+  {
+    "iso2": "CWY",
+    "name": "Conwy",
+    "native": "Conwy",
+    "latitude": "53.28118220",
+    "longitude": "-3.82870120"
+  },
+  {
+    "iso2": "CON",
+    "name": "Cornwall",
+    "native": "Cornwall",
+    "latitude": "50.44334890",
+    "longitude": "-4.62465660"
+  },
+  {
+    "iso2": "COV",
+    "name": "Coventry",
+    "native": "Coventry",
+    "latitude": "52.40682200",
+    "longitude": "-1.51969300"
+  },
+  {
+    "iso2": "CRY",
+    "name": "Croydon",
+    "native": "Croydon",
+    "latitude": "51.37130490",
+    "longitude": "-0.10195700"
+  },
+  {
+    "iso2": "CMA",
+    "name": "Cumbria",
+    "native": "Cumbria",
+    "latitude": "54.61431360",
+    "longitude": "-2.94208990"
+  },
+  {
+    "iso2": "DAL",
+    "name": "Darlington",
+    "native": "Darlington",
+    "latitude": "54.53525640",
+    "longitude": "-1.55294300"
+  },
+  {
+    "iso2": "DEN",
+    "name": "Denbighshire",
+    "native": "Denbighshire",
+    "latitude": "53.10978950",
+    "longitude": "-3.36712840"
+  },
+  {
+    "iso2": "DER",
+    "name": "Derby",
+    "native": "Derby",
+    "latitude": "53.16669270",
+    "longitude": "-1.58332230"
+  },
+  {
+    "iso2": "DBY",
+    "name": "Derbyshire",
+    "native": "Derbyshire",
+    "latitude": "53.11850330",
+    "longitude": "-1.55661790"
+  },
+  {
+    "iso2": "DRS",
+    "name": "Derry City and Strabane",
+    "native": "Derry City and Strabane",
+    "latitude": "55.00474430",
+    "longitude": "-7.32092220"
+  },
+  {
+    "iso2": "DEV",
+    "name": "Devon",
+    "native": "Devon",
+    "latitude": "50.72414050",
+    "longitude": "-3.66077880"
+  },
+  {
+    "iso2": "DNC",
+    "name": "Doncaster",
+    "native": "Doncaster",
+    "latitude": "53.52282000",
+    "longitude": "-1.12846200"
+  },
+  {
+    "iso2": "DOR",
+    "name": "Dorset",
+    "native": "Dorset",
+    "latitude": "50.74876350",
+    "longitude": "-2.34447860"
+  },
+  {
+    "iso2": "DUD",
+    "name": "Dudley",
+    "native": "Dudley",
+    "latitude": "55.05412430",
+    "longitude": "-1.59498640"
+  },
+  {
+    "iso2": "DGY",
+    "name": "Dumfries and Galloway",
+    "native": "Dumfries and Galloway",
+    "latitude": "55.08333300",
+    "longitude": "-3.83333300"
+  },
+  {
+    "iso2": "DND",
+    "name": "Dundee",
+    "native": "Dundee",
+    "latitude": "56.46201800",
+    "longitude": "-2.97072100"
+  },
+  {
+    "iso2": "DUR",
+    "name": "Durham",
+    "native": "Durham",
+    "latitude": "54.66666700",
+    "longitude": "-1.75000000"
+  },
+  {
+    "iso2": "EAL",
+    "name": "Ealing",
+    "native": "Ealing",
+    "latitude": "51.52508460",
+    "longitude": "-0.31429350"
+  },
+  {
+    "iso2": "EAY",
+    "name": "East Ayrshire",
+    "native": "East Ayrshire",
+    "latitude": "55.50000000",
+    "longitude": "-4.25000000"
+  },
+  {
+    "iso2": "EDU",
+    "name": "East Dunbartonshire",
+    "native": "East Dunbartonshire",
+    "latitude": "55.93333300",
+    "longitude": "-4.20000000"
+  },
+  {
+    "iso2": "ELN",
+    "name": "East Lothian",
+    "native": "East Lothian",
+    "latitude": "55.91579700",
+    "longitude": "-2.75119520"
+  },
+  {
+    "iso2": "ERW",
+    "name": "East Renfrewshire",
+    "native": "East Renfrewshire",
+    "latitude": "55.74947930",
+    "longitude": "-4.36065920"
+  },
+  {
+    "iso2": "ERY",
+    "name": "East Riding of Yorkshire",
+    "native": "East Riding of Yorkshire",
+    "latitude": "53.87359650",
+    "longitude": "-0.53477880"
+  },
+  {
+    "iso2": "ESX",
+    "name": "East Sussex",
+    "native": "East Sussex",
+    "latitude": "50.94042660",
+    "longitude": "0.36999780"
+  },
+  {
+    "iso2": "EDH",
+    "name": "Edinburgh",
+    "native": "Edinburgh",
+    "latitude": "55.95325200",
+    "longitude": "-3.18826700"
+  },
+  {
+    "iso2": "ENF",
+    "name": "Enfield",
+    "native": "Enfield",
+    "latitude": "51.65263840",
+    "longitude": "-0.09086390"
+  },
+  {
+    "iso2": "ENG",
+    "name": "England",
+    "native": "England",
+    "latitude": "52.53102140",
+    "longitude": "-1.26490620"
+  },
+  {
+    "iso2": "ESS",
+    "name": "Essex",
+    "native": "Essex",
+    "latitude": "51.77046790",
+    "longitude": "0.46466980"
+  },
+  {
+    "iso2": "FAL",
+    "name": "Falkirk",
+    "native": "Falkirk",
+    "latitude": "56.00187750",
+    "longitude": "-3.78391310"
+  },
+  {
+    "iso2": "FMO",
+    "name": "Fermanagh and Omagh",
+    "native": "Fermanagh and Omagh",
+    "latitude": "54.35588630",
+    "longitude": "-7.59366360"
+  },
+  {
+    "iso2": "FIF",
+    "name": "Fife",
+    "native": "Fife",
+    "latitude": "56.33333310",
+    "longitude": "-3.00000010"
+  },
+  {
+    "iso2": "FLN",
+    "name": "Flintshire",
+    "native": "Flintshire",
+    "latitude": "53.21650960",
+    "longitude": "-3.14021890"
+  },
+  {
+    "iso2": "GAT",
+    "name": "Gateshead",
+    "native": "Gateshead",
+    "latitude": "54.96257890",
+    "longitude": "-1.60192940"
+  },
+  {
+    "iso2": "GLG",
+    "name": "Glasgow",
+    "native": "Glasgow",
+    "latitude": "55.86423700",
+    "longitude": "-4.25180600"
+  },
+  {
+    "iso2": "GLS",
+    "name": "Gloucestershire",
+    "native": "Gloucestershire",
+    "latitude": "51.83333130",
+    "longitude": "-2.16666740"
+  },
+  {
+    "iso2": "GRE",
+    "name": "Greenwich",
+    "native": "Greenwich",
+    "latitude": "51.46862560",
+    "longitude": "0.04883060"
+  },
+  {
+    "iso2": "GWN",
+    "name": "Gwynedd",
+    "native": "Gwynedd",
+    "latitude": "52.90895850",
+    "longitude": "-3.83352440"
+  },
+  {
+    "iso2": "HCK",
+    "name": "Hackney",
+    "native": "Hackney",
+    "latitude": "51.54888190",
+    "longitude": "-0.04766910"
+  },
+  {
+    "iso2": "HAL",
+    "name": "Halton",
+    "native": "Stop",
+    "latitude": "55.00490990",
+    "longitude": "-2.00452160"
+  },
+  {
+    "iso2": "HMF",
+    "name": "Hammersmith and Fulham",
+    "native": "Hammersmith and Fulham",
+    "latitude": "51.49901560",
+    "longitude": "-0.22915000"
+  },
+  {
+    "iso2": "HAM",
+    "name": "Hampshire",
+    "native": "Hampshire",
+    "latitude": "51.04498140",
+    "longitude": "-1.24331330"
+  },
+  {
+    "iso2": "HRY",
+    "name": "Haringey",
+    "native": "Haringey",
+    "latitude": "51.59061130",
+    "longitude": "-0.11097090"
+  },
+  {
+    "iso2": "HRW",
+    "name": "Harrow",
+    "native": "Harrow",
+    "latitude": "51.58816270",
+    "longitude": "-0.34228510"
+  },
+  {
+    "iso2": "HPL",
+    "name": "Hartlepool",
+    "native": "Hartlepool",
+    "latitude": "54.69174500",
+    "longitude": "-1.21292600"
+  },
+  {
+    "iso2": "HAV",
+    "name": "Havering",
+    "native": "Gardening",
+    "latitude": "51.55792620",
+    "longitude": "0.24981280"
+  },
+  {
+    "iso2": "HEF",
+    "name": "Herefordshire",
+    "native": "Herefordshire",
+    "latitude": "52.08333300",
+    "longitude": "-2.75000000"
+  },
+  {
+    "iso2": "HRT",
+    "name": "Hertfordshire",
+    "native": "Hertfordshire",
+    "latitude": "51.84005230",
+    "longitude": "-0.09785520"
+  },
+  {
+    "iso2": "HLD",
+    "name": "Highland",
+    "native": "Highland",
+    "latitude": "57.50663570",
+    "longitude": "-5.00383670"
+  },
+  {
+    "iso2": "HIL",
+    "name": "Hillingdon",
+    "native": "Hillingdon",
+    "latitude": "51.53518320",
+    "longitude": "-0.44813780"
+  },
+  {
+    "iso2": "HNS",
+    "name": "Hounslow",
+    "native": "Hounslow",
+    "latitude": "51.46173340",
+    "longitude": "-0.38013100"
+  },
+  {
+    "iso2": "IVC",
+    "name": "Inverclyde",
+    "native": "Inverclyde",
+    "latitude": "55.90000000",
+    "longitude": "-4.75000000"
+  },
+  {
+    "iso2": "AGY",
+    "name": "Isle of Anglesey",
+    "native": "Isle of Anglesey",
+    "latitude": "53.28070200",
+    "longitude": "-4.68995190"
+  },
+  {
+    "iso2": "IOW",
+    "name": "Isle of Wight",
+    "native": "Isle of Wight",
+    "latitude": "50.67104820",
+    "longitude": "-1.33271110"
+  },
+  {
+    "iso2": "IOS",
+    "name": "Isles of Scilly",
+    "native": "Isles of Scilly",
+    "latitude": "49.92034090",
+    "longitude": "-6.29287910"
+  },
+  {
+    "iso2": "ISL",
+    "name": "Islington",
+    "native": "Islington",
+    "latitude": "51.54650630",
+    "longitude": "-0.10580580"
+  },
+  {
+    "iso2": "KEC",
+    "name": "Kensington and Chelsea",
+    "native": "Kensington and Chelsea",
+    "latitude": "51.49908050",
+    "longitude": "-0.19382530"
+  },
+  {
+    "iso2": "KEN",
+    "name": "Kent",
+    "native": "Kent",
+    "latitude": "51.20707480",
+    "longitude": "0.72103620"
+  },
+  {
+    "iso2": "KTT",
+    "name": "Kingston upon Thames",
+    "native": "Kingston upon Thames",
+    "latitude": "51.38177630",
+    "longitude": "-0.27699330"
+  },
+  {
+    "iso2": "KIR",
+    "name": "Kirklees",
+    "native": "Kirklees",
+    "latitude": "53.64226350",
+    "longitude": "-1.78094330"
+  },
+  {
+    "iso2": "KWL",
+    "name": "Knowsley",
+    "native": "Knowsley",
+    "latitude": "53.45459400",
+    "longitude": "-2.85290700"
+  },
+  {
+    "iso2": "LBH",
+    "name": "Lambeth",
+    "native": "Lambeth",
+    "latitude": "51.49521110",
+    "longitude": "-0.11633540"
+  },
+  {
+    "iso2": "LAN",
+    "name": "Lancashire",
+    "native": "Lancashire",
+    "latitude": "53.86117120",
+    "longitude": "-2.56509450"
+  },
+  {
+    "iso2": "LDS",
+    "name": "Leeds",
+    "native": "Leeds",
+    "latitude": "53.80075540",
+    "longitude": "-1.54907740"
+  },
+  {
+    "iso2": "LCE",
+    "name": "Leicester",
+    "native": "Leicester",
+    "latitude": "52.63687780",
+    "longitude": "-1.13975920"
+  },
+  {
+    "iso2": "LEC",
+    "name": "Leicestershire",
+    "native": "Leicestershire",
+    "latitude": "52.68491370",
+    "longitude": "-1.18476530"
+  },
+  {
+    "iso2": "LEW",
+    "name": "Lewisham",
+    "native": "Lewisham",
+    "latitude": "51.45352070",
+    "longitude": "-0.01247510"
+  },
+  {
+    "iso2": "LIN",
+    "name": "Lincolnshire",
+    "native": "Lincolnshire",
+    "latitude": "53.12822670",
+    "longitude": "-0.19019740"
+  },
+  {
+    "iso2": "LBC",
+    "name": "Lisburn and Castlereagh",
+    "native": "Lisburn and Castlereagh",
+    "latitude": "54.49740260",
+    "longitude": "-6.03307390"
+  },
+  {
+    "iso2": "LIV",
+    "name": "Liverpool",
+    "native": "Liverpool",
+    "latitude": "53.40719910",
+    "longitude": "-2.99168000"
+  },
+  {
+    "iso2": "LND",
+    "name": "London",
+    "native": "London",
+    "latitude": "51.51234430",
+    "longitude": "-0.09098520"
+  },
+  {
+    "iso2": "LUT",
+    "name": "Luton",
+    "native": "Luton",
+    "latitude": "51.89107730",
+    "longitude": "-0.51033490"
+  },
+  {
+    "iso2": "MAN",
+    "name": "Manchester",
+    "native": "Manchester",
+    "latitude": "53.48075930",
+    "longitude": "-2.24263050"
+  },
+  {
+    "iso2": "MDW",
+    "name": "Medway",
+    "native": "Medway",
+    "latitude": "51.41573860",
+    "longitude": "0.56873090"
+  },
+  {
+    "iso2": "MTY",
+    "name": "Merthyr Tydfil",
+    "native": "Merthyr Tydfil",
+    "latitude": "51.74674740",
+    "longitude": "-3.38132750"
+  },
+  {
+    "iso2": "MRT",
+    "name": "Merton",
+    "native": "Merton",
+    "latitude": "51.41086980",
+    "longitude": "-0.18809710"
+  },
+  {
+    "iso2": "MEA",
+    "name": "Mid and East Antrim",
+    "native": "Mid and East Antrim",
+    "latitude": "54.87257450",
+    "longitude": "-6.15024600"
+  },
+  {
+    "iso2": "MUL",
+    "name": "Mid Ulster",
+    "native": "Mid Ulster",
+    "latitude": "54.63855730",
+    "longitude": "-6.69258100"
+  },
+  {
+    "iso2": "MDB",
+    "name": "Middlesbrough",
+    "native": "Middlesbrough",
+    "latitude": "54.57422700",
+    "longitude": "-1.23495600"
+  },
+  {
+    "iso2": "MLN",
+    "name": "Midlothian",
+    "native": "Midlothian",
+    "latitude": "55.83333300",
+    "longitude": "-3.08333300"
+  },
+  {
+    "iso2": "MIK",
+    "name": "Milton Keynes",
+    "native": "Milton Keynes",
+    "latitude": "52.04065020",
+    "longitude": "-0.75940920"
+  },
+  {
+    "iso2": "MON",
+    "name": "Monmouthshire",
+    "native": "Monmouthshire",
+    "latitude": "51.75010580",
+    "longitude": "-2.83333310"
+  },
+  {
+    "iso2": "MRY",
+    "name": "Moray",
+    "native": "Moray",
+    "latitude": "57.41666700",
+    "longitude": "-3.25000000"
+  },
+  {
+    "iso2": "NTL",
+    "name": "Neath Port Talbot",
+    "native": "Neath Port Talbot",
+    "latitude": "51.66895570",
+    "longitude": "-3.72181790"
+  },
+  {
+    "iso2": "NET",
+    "name": "Newcastle upon Tyne",
+    "native": "Newcastle upon Tyne",
+    "latitude": "54.97825200",
+    "longitude": "-1.61778000"
+  },
+  {
+    "iso2": "NWM",
+    "name": "Newham",
+    "native": "Newham",
+    "latitude": "51.52551620",
+    "longitude": "0.03521630"
+  },
+  {
+    "iso2": "NWP",
+    "name": "Newport",
+    "native": "Newport",
+    "latitude": "52.76885940",
+    "longitude": "-2.37836760"
+  },
+  {
+    "iso2": "NMD",
+    "name": "Newry, Mourne and Down",
+    "native": "Newry, Mourne and Down",
+    "latitude": "54.17752830",
+    "longitude": "-6.33750600"
+  },
+  {
+    "iso2": "NFK",
+    "name": "Norfolk",
+    "native": "Norfolk",
+    "latitude": "52.66666700",
+    "longitude": "1.00000000"
+  },
+  {
+    "iso2": "NAY",
+    "name": "North Ayrshire",
+    "native": "North Ayrshire",
+    "latitude": "55.72785080",
+    "longitude": "-4.72717670"
+  },
+  {
+    "iso2": "NEL",
+    "name": "North East Lincolnshire",
+    "native": "North East Lincolnshire",
+    "latitude": "53.53680330",
+    "longitude": "-0.09368100"
+  },
+  {
+    "iso2": "NLK",
+    "name": "North Lanarkshire",
+    "native": "North Lanarkshire",
+    "latitude": "55.88305070",
+    "longitude": "-3.94615510"
+  },
+  {
+    "iso2": "NLN",
+    "name": "North Lincolnshire",
+    "native": "North Lincolnshire",
+    "latitude": "53.58974410",
+    "longitude": "-0.60232300"
+  },
+  {
+    "iso2": "NNH",
+    "name": "North Northamptonshire",
+    "native": "North Northamptonshire",
+    "latitude": "52.41710850",
+    "longitude": "-0.95355110"
+  },
+  {
+    "iso2": "NSM",
+    "name": "North Somerset",
+    "native": "North Somerset",
+    "latitude": "51.39663050",
+    "longitude": "-2.76912890"
+  },
+  {
+    "iso2": "NTY",
+    "name": "North Tyneside",
+    "native": "North Tyneside",
+    "latitude": "55.02979940",
+    "longitude": "-1.50825600"
+  },
+  {
+    "iso2": "NYK",
+    "name": "North Yorkshire",
+    "native": "North Yorkshire",
+    "latitude": "54.09159280",
+    "longitude": "-1.53591130"
+  },
+  {
+    "iso2": "NIR",
+    "name": "Northern Ireland",
+    "native": "Northern Ireland",
+    "latitude": "54.58598360",
+    "longitude": "-6.95915540"
+  },
+  {
+    "iso2": "NBL",
+    "name": "Northumberland",
+    "native": "Northumberland",
+    "latitude": "55.25000000",
+    "longitude": "-2.00055900"
+  },
+  {
+    "iso2": "NGM",
+    "name": "Nottingham",
+    "native": "Nottingham",
+    "latitude": "52.95478320",
+    "longitude": "-1.15810860"
+  },
+  {
+    "iso2": "NTT",
+    "name": "Nottinghamshire",
+    "native": "Nottinghamshire",
+    "latitude": "53.14592880",
+    "longitude": "-1.02149710"
+  },
+  {
+    "iso2": "OLD",
+    "name": "Oldham",
+    "native": "Oldham",
+    "latitude": "53.54157970",
+    "longitude": "-2.11478310"
+  },
+  {
+    "iso2": "ORK",
+    "name": "Orkney Islands",
+    "native": "Orkney Islands",
+    "latitude": "58.94182310",
+    "longitude": "-3.12969440"
+  },
+  {
+    "iso2": "ELS",
+    "name": "Outer Hebrides",
+    "native": "Outer Hebrides",
+    "latitude": "57.66666700",
+    "longitude": "-7.16666700"
+  },
+  {
+    "iso2": "OXF",
+    "name": "Oxfordshire",
+    "native": "Oxfordshire",
+    "latitude": "51.83333300",
+    "longitude": "-1.25000000"
+  },
+  {
+    "iso2": "PEM",
+    "name": "Pembrokeshire",
+    "native": "Pembrokeshire",
+    "latitude": "51.83392090",
+    "longitude": "-4.91666700"
+  },
+  {
+    "iso2": "PKN",
+    "name": "Perth and Kinross",
+    "native": "Perth and Kinross",
+    "latitude": "56.50000000",
+    "longitude": "-3.75000000"
+  },
+  {
+    "iso2": "PTE",
+    "name": "Peterborough",
+    "native": "Peterborough",
+    "latitude": "52.57257690",
+    "longitude": "-0.24273360"
+  },
+  {
+    "iso2": "PLY",
+    "name": "Plymouth",
+    "native": "Plymouth",
+    "latitude": "50.37141220",
+    "longitude": "-4.14244510"
+  },
+  {
+    "iso2": "POR",
+    "name": "Portsmouth",
+    "native": "Portsmouth",
+    "latitude": "50.80003100",
+    "longitude": "-1.09060230"
+  },
+  {
+    "iso2": "POW",
+    "name": "Powys",
+    "native": "Powys",
+    "latitude": "52.32714990",
+    "longitude": "-3.35533520"
+  },
+  {
+    "iso2": "RDG",
+    "name": "Reading",
+    "native": "Reading",
+    "latitude": "51.45149530",
+    "longitude": "-0.98363420"
+  },
+  {
+    "iso2": "RDB",
+    "name": "Redbridge",
+    "native": "Redbridge",
+    "latitude": "51.57658280",
+    "longitude": "0.04534010"
+  },
+  {
+    "iso2": "RCC",
+    "name": "Redcar and Cleveland",
+    "native": "Redcar and Cleveland",
+    "latitude": "54.56790560",
+    "longitude": "-1.00549630"
+  },
+  {
+    "iso2": "RFW",
+    "name": "Renfrewshire",
+    "native": "Renfrewshire",
+    "latitude": "55.83333300",
+    "longitude": "-4.50000000"
+  },
+  {
+    "iso2": "RCT",
+    "name": "Rhondda Cynon Taf",
+    "native": "Rhondda Cynon Taf",
+    "latitude": "51.66516360",
+    "longitude": "-3.45775580"
+  },
+  {
+    "iso2": "RIC",
+    "name": "Richmond upon Thames",
+    "native": "Richmond upon Thames",
+    "latitude": "51.44055290",
+    "longitude": "-0.30763940"
+  },
+  {
+    "iso2": "RCH",
+    "name": "Rochdale",
+    "native": "Roughly",
+    "latitude": "53.60971360",
+    "longitude": "-2.15610000"
+  },
+  {
+    "iso2": "ROT",
+    "name": "Rotherham",
+    "native": "Rotherham",
+    "latitude": "53.43260350",
+    "longitude": "-1.36350090"
+  },
+  {
+    "iso2": "RUT",
+    "name": "Rutland",
+    "native": "Rutland",
+    "latitude": "52.64230360",
+    "longitude": "-0.66326430"
+  },
+  {
+    "iso2": "SLF",
+    "name": "Salford",
+    "native": "Salford",
+    "latitude": "53.48752350",
+    "longitude": "-2.29012640"
+  },
+  {
+    "iso2": "SAW",
+    "name": "Sandwell",
+    "native": "Sandwell",
+    "latitude": "52.51484660",
+    "longitude": "-2.01348890"
+  },
+  {
+    "iso2": "SCT",
+    "name": "Scotland",
+    "native": "Scotland",
+    "latitude": "56.78611120",
+    "longitude": "-4.11405180"
+  },
+  {
+    "iso2": "SCB",
+    "name": "Scottish Borders",
+    "native": "Scottish Borders",
+    "latitude": "55.58333300",
+    "longitude": "-2.83333300"
+  },
+  {
+    "iso2": "SFT",
+    "name": "Sefton",
+    "native": "Sefton",
+    "latitude": "53.50344490",
+    "longitude": "-2.97035900"
+  },
+  {
+    "iso2": "SHF",
+    "name": "Sheffield",
+    "native": "Sheffield",
+    "latitude": "53.38066260",
+    "longitude": "-1.47022780"
+  },
+  {
+    "iso2": "ZET",
+    "name": "Shetland Islands",
+    "native": "Shetland Islands",
+    "latitude": "60.33333300",
+    "longitude": "-1.33333300"
+  },
+  {
+    "iso2": "SHR",
+    "name": "Shropshire",
+    "native": "Shropshire",
+    "latitude": "52.65233930",
+    "longitude": "-2.79586790"
+  },
+  {
+    "iso2": "SLG",
+    "name": "Slough",
+    "native": "Slough",
+    "latitude": "51.51053840",
+    "longitude": "-0.59504060"
+  },
+  {
+    "iso2": "SOL",
+    "name": "Solihull",
+    "native": "Solihull",
+    "latitude": "52.41181100",
+    "longitude": "-1.77761000"
+  },
+  {
+    "iso2": "SOM",
+    "name": "Somerset",
+    "native": "Somerset",
+    "latitude": "51.08333300",
+    "longitude": "-3.00000000"
+  },
+  {
+    "iso2": "SAY",
+    "name": "South Ayrshire",
+    "native": "South Ayrshire",
+    "latitude": "55.29981800",
+    "longitude": "-4.64598840"
+  },
+  {
+    "iso2": "SGC",
+    "name": "South Gloucestershire",
+    "native": "South Gloucestershire",
+    "latitude": "51.54919160",
+    "longitude": "-2.48095280"
+  },
+  {
+    "iso2": "SLK",
+    "name": "South Lanarkshire",
+    "native": "South Lanarkshire",
+    "latitude": "55.58316340",
+    "longitude": "-3.83322120"
+  },
+  {
+    "iso2": "STY",
+    "name": "South Tyneside",
+    "native": "South Tyneside",
+    "latitude": "54.96366930",
+    "longitude": "-1.44186340"
+  },
+  {
+    "iso2": "SOS",
+    "name": "Southend-on-Sea",
+    "native": "Southend-on-Sea",
+    "latitude": "51.54592690",
+    "longitude": "0.70771230"
+  },
+  {
+    "iso2": "SWK",
+    "name": "Southwark",
+    "native": "Southwark",
+    "latitude": "51.46525450",
+    "longitude": "-0.06901860"
+  },
+  {
+    "iso2": "SHN",
+    "name": "St Helens",
+    "native": "St Helens",
+    "latitude": "53.45354710",
+    "longitude": "-2.73432310"
+  },
+  {
+    "iso2": "STS",
+    "name": "Staffordshire",
+    "native": "Staffordshire",
+    "latitude": "52.82469420",
+    "longitude": "-2.00745470"
+  },
+  {
+    "iso2": "STG",
+    "name": "Stirling",
+    "native": "Stirling",
+    "latitude": "56.11652270",
+    "longitude": "-3.93690290"
+  },
+  {
+    "iso2": "SKP",
+    "name": "Stockport",
+    "native": "Stockport",
+    "latitude": "53.41063160",
+    "longitude": "-2.15753320"
+  },
+  {
+    "iso2": "STT",
+    "name": "Stockton-on-Tees",
+    "native": "Stockton-on-Tees",
+    "latitude": "54.56409400",
+    "longitude": "-1.31291640"
+  },
+  {
+    "iso2": "STE",
+    "name": "Stoke-on-Trent",
+    "native": "Stoke-on-Trent",
+    "latitude": "53.01620140",
+    "longitude": "-2.18126070"
+  },
+  {
+    "iso2": "SFK",
+    "name": "Suffolk",
+    "native": "Suffolk",
+    "latitude": "52.24100140",
+    "longitude": "1.04657160"
+  },
+  {
+    "iso2": "SND",
+    "name": "Sunderland",
+    "native": "Sunderland",
+    "latitude": "54.90585120",
+    "longitude": "-1.38287270"
+  },
+  {
+    "iso2": "SRY",
+    "name": "Surrey",
+    "native": "Surrey",
+    "latitude": "51.27153160",
+    "longitude": "-0.34145240"
+  },
+  {
+    "iso2": "STN",
+    "name": "Sutton",
+    "native": "Suton",
+    "latitude": "51.35737620",
+    "longitude": "-0.17527960"
+  },
+  {
+    "iso2": "SWA",
+    "name": "Swansea",
+    "native": "Swansea",
+    "latitude": "51.62144000",
+    "longitude": "-3.94364600"
+  },
+  {
+    "iso2": "SWD",
+    "name": "Swindon",
+    "native": "Swindon",
+    "latitude": "51.55577390",
+    "longitude": "-1.77971760"
+  },
+  {
+    "iso2": "TAM",
+    "name": "Tameside",
+    "native": "Tameside",
+    "latitude": "53.48058280",
+    "longitude": "-2.08098910"
+  },
+  {
+    "iso2": "TFW",
+    "name": "Telford and Wrekin",
+    "native": "Telford and Wrekin",
+    "latitude": "52.72144520",
+    "longitude": "-2.50086240"
+  },
+  {
+    "iso2": "THR",
+    "name": "Thurrock",
+    "native": "Thurrock",
+    "latitude": "51.50801690",
+    "longitude": "0.39628170"
+  },
+  {
+    "iso2": "TOB",
+    "name": "Torbay",
+    "native": "Torbay",
+    "latitude": "50.43923290",
+    "longitude": "-3.53698990"
+  },
+  {
+    "iso2": "TOF",
+    "name": "Torfaen",
+    "native": "Torfaen",
+    "latitude": "51.70022530",
+    "longitude": "-3.04460150"
+  },
+  {
+    "iso2": "TWH",
+    "name": "Tower Hamlets",
+    "native": "Tower Hamlets",
+    "latitude": "51.12886330",
+    "longitude": "1.29866860"
+  },
+  {
+    "iso2": "TRF",
+    "name": "Trafford",
+    "native": "Trafford",
+    "latitude": "53.41893600",
+    "longitude": "-2.35929720"
+  },
+  {
+    "iso2": "VGL",
+    "name": "Vale of Glamorgan",
+    "native": "Vale of Glamorgan",
+    "latitude": "51.44706460",
+    "longitude": "-3.39888310"
+  },
+  {
+    "iso2": "WKF",
+    "name": "Wakefield",
+    "native": "Wakefield",
+    "latitude": "53.68295410",
+    "longitude": "-1.49672860"
+  },
+  {
+    "iso2": "WLS",
+    "name": "Wales",
+    "native": "Wales",
+    "latitude": "52.29281160",
+    "longitude": "-3.73893000"
+  },
+  {
+    "iso2": "WLL",
+    "name": "Walsall",
+    "native": "Walsall",
+    "latitude": "52.58621400",
+    "longitude": "-1.98291900"
+  },
+  {
+    "iso2": "WFT",
+    "name": "Waltham Forest",
+    "native": "Waltham Forest",
+    "latitude": "51.59826330",
+    "longitude": "-0.01773880"
+  },
+  {
+    "iso2": "WND",
+    "name": "Wandsworth",
+    "native": "Wandsworth",
+    "latitude": "51.45682740",
+    "longitude": "-0.18966380"
+  },
+  {
+    "iso2": "WRT",
+    "name": "Warrington",
+    "native": "Warrington",
+    "latitude": "53.38994970",
+    "longitude": "-2.59431780"
+  },
+  {
+    "iso2": "WAR",
+    "name": "Warwickshire",
+    "native": "Warwickshire",
+    "latitude": "52.32130640",
+    "longitude": "-1.55369060"
+  },
+  {
+    "iso2": "WBK",
+    "name": "West Berkshire",
+    "native": "West Berkshire",
+    "latitude": "51.44631340",
+    "longitude": "-1.27588200"
+  },
+  {
+    "iso2": "WDU",
+    "name": "West Dunbartonshire",
+    "native": "West Dunbartonshire",
+    "latitude": "55.96666700",
+    "longitude": "-4.53333300"
+  },
+  {
+    "iso2": "WLN",
+    "name": "West Lothian",
+    "native": "West Lothian",
+    "latitude": "55.91666700",
+    "longitude": "-3.50000000"
+  },
+  {
+    "iso2": "WNH",
+    "name": "West Northamptonshire",
+    "native": "West Northamptonshire",
+    "latitude": "52.22689770",
+    "longitude": "-1.34831910"
+  },
+  {
+    "iso2": "WSX",
+    "name": "West Sussex",
+    "native": "West Sussex",
+    "latitude": "50.94458450",
+    "longitude": "-0.52784770"
+  },
+  {
+    "iso2": "WSM",
+    "name": "Westminster",
+    "native": "Westminster",
+    "latitude": "51.49732060",
+    "longitude": "-0.13714900"
+  },
+  {
+    "iso2": "WGN",
+    "name": "Wigan",
+    "native": "Wigan",
+    "latitude": "53.54571880",
+    "longitude": "-2.62646240"
+  },
+  {
+    "iso2": "WIL",
+    "name": "Wiltshire",
+    "native": "Wiltshire",
+    "latitude": "51.32416200",
+    "longitude": "-1.90324870"
+  },
+  {
+    "iso2": "WNM",
+    "name": "Windsor and Maidenhead",
+    "native": "Windsor and Maidenhead",
+    "latitude": "51.48034120",
+    "longitude": "-0.67695050"
+  },
+  {
+    "iso2": "WRL",
+    "name": "Wirral",
+    "native": "Wirral",
+    "latitude": "53.34097140",
+    "longitude": "-3.05009160"
+  },
+  {
+    "iso2": "WOK",
+    "name": "Wokingham",
+    "native": "Wokingham",
+    "latitude": "51.41045700",
+    "longitude": "-0.83386100"
+  },
+  {
+    "iso2": "WLV",
+    "name": "Wolverhampton",
+    "native": "Wolverhampton",
+    "latitude": "52.58476510",
+    "longitude": "-2.12756700"
+  },
+  {
+    "iso2": "WOR",
+    "name": "Worcestershire",
+    "native": "Worcestershire",
+    "latitude": "52.21094950",
+    "longitude": "-2.15695550"
+  },
+  {
+    "iso2": "WRX",
+    "name": "Wrexham",
+    "native": "Wrexham",
+    "latitude": "53.04650840",
+    "longitude": "-2.99378690"
+  },
+  {
+    "iso2": "YOR",
+    "name": "York",
+    "native": "York",
+    "latitude": "53.95996510",
+    "longitude": "-1.08729790"
+  }
+]

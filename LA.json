@@ -1,0 +1,128 @@
+[
+  {
+    "iso2": "AT",
+    "name": "Attapeu",
+    "native": "ອັດຕະປື",
+    "latitude": "14.79073000",
+    "longitude": "107.10083180"
+  },
+  {
+    "iso2": "BK",
+    "name": "Bokeo",
+    "native": "ບໍ່ແກ້ວ",
+    "latitude": "20.31744500",
+    "longitude": "100.39581120"
+  },
+  {
+    "iso2": "BL",
+    "name": "Bolikhamsai",
+    "native": "ບໍລິຄຳໄຊ",
+    "latitude": "18.58065940",
+    "longitude": "104.14915940"
+  },
+  {
+    "iso2": "CH",
+    "name": "Champasak",
+    "native": "ຈໍາປາສັກ",
+    "latitude": "14.88728850",
+    "longitude": "105.87658040"
+  },
+  {
+    "iso2": "HO",
+    "name": "Houaphanh",
+    "native": "ຫົວພັນ",
+    "latitude": "20.23547480",
+    "longitude": "103.62033870"
+  },
+  {
+    "iso2": "KH",
+    "name": "Khammouane",
+    "native": "ຄຳມ່ວນ",
+    "latitude": "17.58420550",
+    "longitude": "105.24713250"
+  },
+  {
+    "iso2": "LM",
+    "name": "Luang Namtha",
+    "native": "ຫຼວງນ້ຳທາ",
+    "latitude": "20.93300400",
+    "longitude": "101.05867370"
+  },
+  {
+    "iso2": "LP",
+    "name": "Luang Prabang",
+    "native": "ຫຼວງພະບາງ",
+    "latitude": "20.21154150",
+    "longitude": "102.61268400"
+  },
+  {
+    "iso2": "OU",
+    "name": "Oudomxay",
+    "native": "ອຸດົມໄຊ",
+    "latitude": "20.69301340",
+    "longitude": "101.98536780"
+  },
+  {
+    "iso2": "PH",
+    "name": "Phongsaly",
+    "native": "ຜົ້ງສາລີ",
+    "latitude": "21.67678160",
+    "longitude": "102.27731770"
+  },
+  {
+    "iso2": "XA",
+    "name": "Sainyabuli",
+    "native": "ໄຊຍາບູລີ",
+    "latitude": "19.25361390",
+    "longitude": "101.61809850"
+  },
+  {
+    "iso2": "SL",
+    "name": "Salavan",
+    "native": "ສາລະວັນ",
+    "latitude": "15.87128000",
+    "longitude": "106.33895650"
+  },
+  {
+    "iso2": "SV",
+    "name": "Savannakhet",
+    "native": "ສະຫວັນນະເຂດ",
+    "latitude": "16.50019580",
+    "longitude": "105.71559460"
+  },
+  {
+    "iso2": "XE",
+    "name": "Sekong",
+    "native": "ເຊກອງ",
+    "latitude": "15.86604190",
+    "longitude": "106.96377820"
+  },
+  {
+    "iso2": "VI",
+    "name": "Vientiane",
+    "native": "ວຽງຈັນ",
+    "latitude": "17.96409880",
+    "longitude": "102.61337070"
+  },
+  {
+    "iso2": "VT",
+    "name": "Vientiane",
+    "native": "ວຽງຈັນ",
+    "latitude": "17.96409880",
+    "longitude": "102.61337070"
+  },
+  {
+    "iso2": "XS",
+    "name": "Xaisomboun",
+    "native": "ໄຊສົມບູນ",
+    "latitude": "18.86317250",
+    "longitude": "103.03447830"
+  },
+  {
+    "iso2": "XI",
+    "name": "Xiangkhouang",
+    "native": "ຊຽງຂວາງ",
+    "latitude": "19.41304790",
+    "longitude": "103.46801260"
+  }
+]

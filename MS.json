@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "03",
+    "name": "Saint Anthony",
+    "native": "Saint Anthony",
+    "latitude": "16.70562450",
+    "longitude": "-62.18553040"
+  },
+  {
+    "iso2": "02",
+    "name": "Saint Georges",
+    "native": "Saint Georges",
+    "latitude": "16.74847550",
+    "longitude": "-62.19074720"
+  },
+  {
+    "iso2": "01",
+    "name": "Saint Peter",
+    "native": "Saint Peter",
+    "latitude": "16.77659810",
+    "longitude": "-62.20007860"
+  }
+]

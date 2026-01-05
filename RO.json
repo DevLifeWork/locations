@@ -1,0 +1,296 @@
+[
+  {
+    "iso2": "AB",
+    "name": "Alba",
+    "native": "Alba",
+    "latitude": "46.01593620",
+    "longitude": "23.54684970"
+  },
+  {
+    "iso2": "AR",
+    "name": "Arad",
+    "native": "Arad",
+    "latitude": "46.29137060",
+    "longitude": "21.89251850"
+  },
+  {
+    "iso2": "AG",
+    "name": "Arges",
+    "native": "Arges",
+    "latitude": "44.99397640",
+    "longitude": "24.84886850"
+  },
+  {
+    "iso2": "BC",
+    "name": "Bacău",
+    "native": "Bacău",
+    "latitude": "46.42287030",
+    "longitude": "26.71639910"
+  },
+  {
+    "iso2": "BH",
+    "name": "Bihor",
+    "native": "Bihor",
+    "latitude": "46.99268990",
+    "longitude": "22.19275200"
+  },
+  {
+    "iso2": "BN",
+    "name": "Bistrița-Năsăud",
+    "native": "Bistrița-Năsăud",
+    "latitude": "47.17725480",
+    "longitude": "24.54115920"
+  },
+  {
+    "iso2": "BT",
+    "name": "Botoșani",
+    "native": "Botoșani",
+    "latitude": "47.85282630",
+    "longitude": "26.75933400"
+  },
+  {
+    "iso2": "BR",
+    "name": "Braila",
+    "native": "Braila",
+    "latitude": "45.27160920",
+    "longitude": "27.97429320"
+  },
+  {
+    "iso2": "BV",
+    "name": "Brașov",
+    "native": "Brașov",
+    "latitude": "45.78602220",
+    "longitude": "25.15407320"
+  },
+  {
+    "iso2": "B",
+    "name": "Bucharest",
+    "native": "Bucureşti",
+    "latitude": "44.43614140",
+    "longitude": "26.10272020"
+  },
+  {
+    "iso2": "BZ",
+    "name": "Buzău",
+    "native": "Buzău",
+    "latitude": "45.26925810",
+    "longitude": "26.77481730"
+  },
+  {
+    "iso2": "CL",
+    "name": "Călărași",
+    "native": "Călărași",
+    "latitude": "44.31518740",
+    "longitude": "27.13901560"
+  },
+  {
+    "iso2": "CS",
+    "name": "Caraș-Severin",
+    "native": "Caraș-Severin",
+    "latitude": "45.12713440",
+    "longitude": "22.07714450"
+  },
+  {
+    "iso2": "CJ",
+    "name": "Cluj",
+    "native": "Cluj",
+    "latitude": "46.76937900",
+    "longitude": "23.58995420"
+  },
+  {
+    "iso2": "CT",
+    "name": "Constanța",
+    "native": "Constanța",
+    "latitude": "44.26785910",
+    "longitude": "28.29207870"
+  },
+  {
+    "iso2": "CV",
+    "name": "Covasna",
+    "native": "Covasna",
+    "latitude": "45.89667930",
+    "longitude": "26.01018060"
+  },
+  {
+    "iso2": "DB",
+    "name": "Dâmbovița",
+    "native": "Dâmbovița",
+    "latitude": "44.92245650",
+    "longitude": "25.48195750"
+  },
+  {
+    "iso2": "DJ",
+    "name": "Dolj",
+    "native": "Dolj",
+    "latitude": "44.21501230",
+    "longitude": "23.66936300"
+  },
+  {
+    "iso2": "GL",
+    "name": "Galați",
+    "native": "Galați",
+    "latitude": "45.77724390",
+    "longitude": "27.74965750"
+  },
+  {
+    "iso2": "GR",
+    "name": "Giurgiu",
+    "native": "Giurgiu",
+    "latitude": "43.90370760",
+    "longitude": "25.96992650"
+  },
+  {
+    "iso2": "GJ",
+    "name": "Gorj",
+    "native": "Gorj",
+    "latitude": "44.96116750",
+    "longitude": "23.32567990"
+  },
+  {
+    "iso2": "HR",
+    "name": "Harghita",
+    "native": "Harghita",
+    "latitude": "46.64430610",
+    "longitude": "25.62219190"
+  },
+  {
+    "iso2": "HD",
+    "name": "Hunedoara",
+    "native": "Hunedoara",
+    "latitude": "45.79540680",
+    "longitude": "22.94524300"
+  },
+  {
+    "iso2": "IL",
+    "name": "Ialomița",
+    "native": "Ialomița",
+    "latitude": "44.59607610",
+    "longitude": "27.20163680"
+  },
+  {
+    "iso2": "IS",
+    "name": "Iași",
+    "native": "Iași",
+    "latitude": "47.19773720",
+    "longitude": "27.19705980"
+  },
+  {
+    "iso2": "IF",
+    "name": "Ilfov",
+    "native": "Ilfov",
+    "latitude": "44.50170740",
+    "longitude": "26.24490770"
+  },
+  {
+    "iso2": "MM",
+    "name": "Maramureș",
+    "native": "Maramureș",
+    "latitude": "47.67125470",
+    "longitude": "24.19646130"
+  },
+  {
+    "iso2": "MH",
+    "name": "Mehedinți",
+    "native": "Mehedinți",
+    "latitude": "44.60349080",
+    "longitude": "23.05804190"
+  },
+  {
+    "iso2": "MS",
+    "name": "Mureș",
+    "native": "Mureș",
+    "latitude": "45.93865370",
+    "longitude": "23.29493160"
+  },
+  {
+    "iso2": "NT",
+    "name": "Neamț",
+    "native": "Neamț",
+    "latitude": "46.99100820",
+    "longitude": "26.51348130"
+  },
+  {
+    "iso2": "OT",
+    "name": "Olt",
+    "native": "Olt",
+    "latitude": "44.29232050",
+    "longitude": "24.46630720"
+  },
+  {
+    "iso2": "PH",
+    "name": "Prahova",
+    "native": "Prahova",
+    "latitude": "45.10875460",
+    "longitude": "26.03783490"
+  },
+  {
+    "iso2": "SJ",
+    "name": "Sălaj",
+    "native": "Sălaj",
+    "latitude": "47.15618680",
+    "longitude": "23.01919230"
+  },
+  {
+    "iso2": "SM",
+    "name": "Satu Mare",
+    "native": "O iapă",
+    "latitude": "47.78917630",
+    "longitude": "22.87255980"
+  },
+  {
+    "iso2": "SB",
+    "name": "Sibiu",
+    "native": "Sibiu",
+    "latitude": "45.88879600",
+    "longitude": "24.23742600"
+  },
+  {
+    "iso2": "SV",
+    "name": "Suceava",
+    "native": "Suceava",
+    "latitude": "47.53265340",
+    "longitude": "25.83459390"
+  },
+  {
+    "iso2": "TR",
+    "name": "Teleorman",
+    "native": "Teleorman",
+    "latitude": "44.06848760",
+    "longitude": "25.19104500"
+  },
+  {
+    "iso2": "TM",
+    "name": "Timiș",
+    "native": "Timiș",
+    "latitude": "45.63984000",
+    "longitude": "21.25992920"
+  },
+  {
+    "iso2": "TL",
+    "name": "Tulcea",
+    "native": "Tulcea",
+    "latitude": "45.04137690",
+    "longitude": "28.89732900"
+  },
+  {
+    "iso2": "VL",
+    "name": "Vâlcea",
+    "native": "Vâlcea",
+    "latitude": "45.04045360",
+    "longitude": "24.15387190"
+  },
+  {
+    "iso2": "VS",
+    "name": "Vaslui",
+    "native": "Vaslui",
+    "latitude": "46.49684700",
+    "longitude": "27.80367510"
+  },
+  {
+    "iso2": "VN",
+    "name": "Vrancea",
+    "native": "Vrancea",
+    "latitude": "45.78870880",
+    "longitude": "26.88380300"
+  }
+]

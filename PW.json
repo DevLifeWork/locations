@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "002",
+    "name": "Aimeliik",
+    "native": "Ameliikik",
+    "latitude": "7.56514970",
+    "longitude": "134.14696650"
+  },
+  {
+    "iso2": "004",
+    "name": "Airai",
+    "native": "Airai",
+    "latitude": "7.35993420",
+    "longitude": "134.56011540"
+  },
+  {
+    "iso2": "010",
+    "name": "Angaur",
+    "native": "Angaur",
+    "latitude": "6.90922300",
+    "longitude": "134.13879340"
+  },
+  {
+    "iso2": "050",
+    "name": "Hatohobei",
+    "native": "Hatohobei",
+    "latitude": "3.00706580",
+    "longitude": "131.12377810"
+  },
+  {
+    "iso2": "100",
+    "name": "Kayangel",
+    "native": "Kayael",
+    "latitude": "8.08224910",
+    "longitude": "134.71896330"
+  },
+  {
+    "iso2": "150",
+    "name": "Koror",
+    "native": "Increase",
+    "latitude": "7.33374870",
+    "longitude": "134.47628060"
+  },
+  {
+    "iso2": "212",
+    "name": "Melekeok",
+    "native": "Melekeok",
+    "latitude": "7.47260130",
+    "longitude": "134.75487430"
+  },
+  {
+    "iso2": "214",
+    "name": "Ngaraard",
+    "native": "To eat",
+    "latitude": "7.64245290",
+    "longitude": "134.73280640"
+  },
+  {
+    "iso2": "218",
+    "name": "Ngarchelong",
+    "native": "Ngarchelong",
+    "latitude": "7.84672350",
+    "longitude": "134.47330140"
+  },
+  {
+    "iso2": "222",
+    "name": "Ngardmau",
+    "native": "Kerdown",
+    "latitude": "7.72678900",
+    "longitude": "134.27654860"
+  },
+  {
+    "iso2": "224",
+    "name": "Ngatpang",
+    "native": "Ngatpang",
+    "latitude": "7.61175910",
+    "longitude": "134.17997320"
+  },
+  {
+    "iso2": "226",
+    "name": "Ngchesar",
+    "native": "Nkchesar",
+    "latitude": "7.41771600",
+    "longitude": "134.71149470"
+  },
+  {
+    "iso2": "227",
+    "name": "Ngeremlengui",
+    "native": "Ngeremlengui",
+    "latitude": "7.65902070",
+    "longitude": "134.21200440"
+  },
+  {
+    "iso2": "228",
+    "name": "Ngiwal",
+    "native": "Ngiwal",
+    "latitude": "7.54073160",
+    "longitude": "134.72982020"
+  },
+  {
+    "iso2": "350",
+    "name": "Peleliu",
+    "native": "Turn over",
+    "latitude": "7.01137970",
+    "longitude": "134.24606500"
+  },
+  {
+    "iso2": "370",
+    "name": "Sonsorol",
+    "native": "Sonsorol",
+    "latitude": "5.32681190",
+    "longitude": "132.22391170"
+  }
+]

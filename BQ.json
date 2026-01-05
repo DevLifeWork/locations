@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "BQ1",
+    "name": "Bonaire",
+    "native": "Bonaire",
+    "latitude": "12.20189020",
+    "longitude": "-68.26238220"
+  },
+  {
+    "iso2": "BQ2",
+    "name": "Saba",
+    "native": "Saba",
+    "latitude": "17.63546420",
+    "longitude": "-63.23267630"
+  },
+  {
+    "iso2": "BQ3",
+    "name": "Sint Eustatius",
+    "native": "Sint Eustatius",
+    "latitude": "17.48903060",
+    "longitude": "-62.97355500"
+  }
+]

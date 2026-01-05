@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "15",
+    "name": "Artemisa",
+    "native": "Artemisa",
+    "latitude": "22.82727630",
+    "longitude": "-82.92592450"
+  },
+  {
+    "iso2": "09",
+    "name": "Camagüey",
+    "native": "Camagüey",
+    "latitude": "21.31089320",
+    "longitude": "-77.94286950"
+  },
+  {
+    "iso2": "08",
+    "name": "Ciego de Ávila",
+    "native": "Ciego de Ávila",
+    "latitude": "21.84204720",
+    "longitude": "-78.75996820"
+  },
+  {
+    "iso2": "06",
+    "name": "Cienfuegos",
+    "native": "Cienfuegos",
+    "latitude": "22.14598640",
+    "longitude": "-80.45307750"
+  },
+  {
+    "iso2": "12",
+    "name": "Granma",
+    "native": "Granma",
+    "latitude": "20.19478890",
+    "longitude": "-77.29362650"
+  },
+  {
+    "iso2": "14",
+    "name": "Guantánamo",
+    "native": "Guantánamo",
+    "latitude": "20.21060630",
+    "longitude": "-74.69383950"
+  },
+  {
+    "iso2": "03",
+    "name": "Havana",
+    "native": "la Habana",
+    "latitude": "23.13530500",
+    "longitude": "-82.35896310"
+  },
+  {
+    "iso2": "11",
+    "name": "Holguín",
+    "native": "Holguín",
+    "latitude": "20.91155760",
+    "longitude": "-75.78919780"
+  },
+  {
+    "iso2": "99",
+    "name": "Isla de la Juventud",
+    "native": "Isla de la Juventud",
+    "latitude": "21.69109760",
+    "longitude": "-82.81558560"
+  },
+  {
+    "iso2": "10",
+    "name": "Las Tunas",
+    "native": "Las Tunas",
+    "latitude": "21.08870450",
+    "longitude": "-76.81216480"
+  },
+  {
+    "iso2": "04",
+    "name": "Matanzas",
+    "native": "Matanzas",
+    "latitude": "22.45459990",
+    "longitude": "-81.49615850"
+  },
+  {
+    "iso2": "16",
+    "name": "Mayabeque",
+    "native": "Mayabeque",
+    "latitude": "22.82541570",
+    "longitude": "-82.07010620"
+  },
+  {
+    "iso2": "01",
+    "name": "Pinar del Río",
+    "native": "Pinar del Río",
+    "latitude": "22.31244700",
+    "longitude": "-83.93893860"
+  },
+  {
+    "iso2": "07",
+    "name": "Sancti Spíritus",
+    "native": "Espíritu santo",
+    "latitude": "21.92756670",
+    "longitude": "-79.44321100"
+  },
+  {
+    "iso2": "13",
+    "name": "Santiago de Cuba",
+    "native": "Santiago de Cuba",
+    "latitude": "20.12094750",
+    "longitude": "-75.92400900"
+  },
+  {
+    "iso2": "05",
+    "name": "Villa Clara",
+    "native": "Villa Clara",
+    "latitude": "22.70361190",
+    "longitude": "-79.69449680"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "iso2": "JK",
+    "name": "Azad Kashmir",
+    "native": "آزاد کشمیر",
+    "latitude": "33.84412000",
+    "longitude": "73.79664200"
+  },
+  {
+    "iso2": "BA",
+    "name": "Balochistan",
+    "native": "بلوچستان",
+    "latitude": "28.00000000",
+    "longitude": "66.00000000"
+  },
+  {
+    "iso2": "GB",
+    "name": "Gilgit-Baltistan",
+    "native": "گلگٹ بلتستان",
+    "latitude": "35.99999720",
+    "longitude": "75.00000230"
+  },
+  {
+    "iso2": "IS",
+    "name": "Islamabad",
+    "native": "اسلام آباد",
+    "latitude": "33.69381180",
+    "longitude": "73.06515110"
+  },
+  {
+    "iso2": "KP",
+    "name": "Khyber Pakhtunkhwa",
+    "native": "خیبر پختوننہوا",
+    "latitude": "33.71280200",
+    "longitude": "71.26788050"
+  },
+  {
+    "iso2": "PB",
+    "name": "Punjab",
+    "native": "پنجاب",
+    "latitude": "31.00000000",
+    "longitude": "72.00000000"
+  },
+  {
+    "iso2": "SD",
+    "name": "Sindh",
+    "native": "سندھ",
+    "latitude": "25.50000000",
+    "longitude": "69.00000000"
+  }
+]

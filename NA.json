@@ -1,0 +1,100 @@
+[
+  {
+    "iso2": "ER",
+    "name": "Erongo",
+    "native": "Erongo",
+    "latitude": "-22.02781470",
+    "longitude": "15.38935800"
+  },
+  {
+    "iso2": "HA",
+    "name": "Hardap",
+    "native": "Hardap",
+    "latitude": "-24.41409440",
+    "longitude": "17.41340510"
+  },
+  {
+    "iso2": "KA",
+    "name": "Karas",
+    "native": "Karas",
+    "latitude": "-26.87520940",
+    "longitude": "17.76348180"
+  },
+  {
+    "iso2": "KE",
+    "name": "Kavango East",
+    "native": "Kavango East",
+    "latitude": "-18.39823550",
+    "longitude": "20.72468000"
+  },
+  {
+    "iso2": "KW",
+    "name": "Kavango West",
+    "native": "Kavango West",
+    "latitude": "-18.25611100",
+    "longitude": "18.97020100"
+  },
+  {
+    "iso2": "KH",
+    "name": "Khomas",
+    "native": "Khomas",
+    "latitude": "-22.90825530",
+    "longitude": "17.09198000"
+  },
+  {
+    "iso2": "KU",
+    "name": "Kunene",
+    "native": "Kunene",
+    "latitude": "-19.67928090",
+    "longitude": "13.97565640"
+  },
+  {
+    "iso2": "OW",
+    "name": "Ohangwena",
+    "native": "Ohangwena",
+    "latitude": "-17.58773690",
+    "longitude": "16.77379550"
+  },
+  {
+    "iso2": "OH",
+    "name": "Omaheke",
+    "native": "Omaheke",
+    "latitude": "-21.90746760",
+    "longitude": "19.39296610"
+  },
+  {
+    "iso2": "OS",
+    "name": "Omusati",
+    "native": "Omusati",
+    "latitude": "-18.28623140",
+    "longitude": "14.88566790"
+  },
+  {
+    "iso2": "ON",
+    "name": "Oshana",
+    "native": "Oshana",
+    "latitude": "-18.47023080",
+    "longitude": "15.74344190"
+  },
+  {
+    "iso2": "OT",
+    "name": "Oshikoto",
+    "native": "Oshikoto",
+    "latitude": "-18.54640460",
+    "longitude": "17.10196060"
+  },
+  {
+    "iso2": "OD",
+    "name": "Otjozondjupa",
+    "native": "Otjozondjupa",
+    "latitude": "-19.94249620",
+    "longitude": "18.39588600"
+  },
+  {
+    "iso2": "CA",
+    "name": "Zambezi",
+    "native": "Zambezi",
+    "latitude": "-17.69129220",
+    "longitude": "24.13773710"
+  }
+]

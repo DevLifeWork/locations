@@ -1,0 +1,93 @@
+[
+  {
+    "iso2": "AA",
+    "name": "Addis Ababa",
+    "native": "አዲስ አበባ",
+    "latitude": "9.00000000",
+    "longitude": "38.75000000"
+  },
+  {
+    "iso2": "AF",
+    "name": "Afar",
+    "native": "አፋር",
+    "latitude": "11.71082060",
+    "longitude": "41.03308660"
+  },
+  {
+    "iso2": "AM",
+    "name": "Amhara",
+    "native": "አማራ",
+    "latitude": "11.50000000",
+    "longitude": "38.50000000"
+  },
+  {
+    "iso2": "BE",
+    "name": "Benishangul-Gumuz",
+    "native": "ቤኒሻል-ጉሙዝ",
+    "latitude": "10.37782510",
+    "longitude": "35.50844420"
+  },
+  {
+    "iso2": "DD",
+    "name": "Dire Dawa",
+    "native": "አዝናኝ",
+    "latitude": "9.59132300",
+    "longitude": "41.85663410"
+  },
+  {
+    "iso2": "GA",
+    "name": "Gambela",
+    "native": "ጋምቤላ",
+    "latitude": "7.81026470",
+    "longitude": "34.18221720"
+  },
+  {
+    "iso2": "HA",
+    "name": "Harari",
+    "native": "ሐረሪ",
+    "latitude": "9.29055170",
+    "longitude": "42.18856720"
+  },
+  {
+    "iso2": "OR",
+    "name": "Oromia",
+    "native": "ኦሮሚያ",
+    "latitude": "7.67216440",
+    "longitude": "40.02997270"
+  },
+  {
+    "iso2": "SI",
+    "name": "Sidama",
+    "native": "ሲዳማ",
+    "latitude": "6.50000000",
+    "longitude": "38.50000000"
+  },
+  {
+    "iso2": "SO",
+    "name": "Somali",
+    "native": "ሶማሌ",
+    "latitude": "7.26298440",
+    "longitude": "43.53605310"
+  },
+  {
+    "iso2": "SN",
+    "name": "Southern Nations, Nationalities, and Peoples",
+    "native": "ደቡብ ብሔር ብሔረሰቦችና ሕዝቦች",
+    "latitude": "6.51569110",
+    "longitude": "36.95410700"
+  },
+  {
+    "iso2": "SW",
+    "name": "Southwest Ethiopia Peoples",
+    "native": "ደቡብ ምዕራብ የኢትዮጵያ ሕዝቦች",
+    "latitude": "7.30000000",
+    "longitude": "36.20000000"
+  },
+  {
+    "iso2": "TI",
+    "name": "Tigray",
+    "native": "ክልል ትግራይ",
+    "latitude": "13.88127300",
+    "longitude": "39.12749500"
+  }
+]

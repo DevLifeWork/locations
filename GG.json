@@ -1,0 +1,86 @@
+[
+  {
+    "iso2": "04",
+    "name": "Alderney",
+    "native": "Alderney",
+    "latitude": "49.71689110",
+    "longitude": "-2.19716940"
+  },
+  {
+    "iso2": "01",
+    "name": "Castel",
+    "native": "Castel",
+    "latitude": "49.46774020",
+    "longitude": "-2.59134590"
+  },
+  {
+    "iso2": "02",
+    "name": "Forest",
+    "native": "Forest",
+    "latitude": "49.43129170",
+    "longitude": "-2.59279680"
+  },
+  {
+    "iso2": "07",
+    "name": "Sark",
+    "native": "Sark",
+    "latitude": "49.42833730",
+    "longitude": "-2.35993940"
+  },
+  {
+    "iso2": "03",
+    "name": "St Andrew",
+    "native": "St Andrew",
+    "latitude": "49.44990060",
+    "longitude": "-2.56882250"
+  },
+  {
+    "iso2": "05",
+    "name": "St Martin",
+    "native": "St Martin",
+    "latitude": "49.43734880",
+    "longitude": "-2.55552400"
+  },
+  {
+    "iso2": "06",
+    "name": "St Peter Port",
+    "native": "St Peter Port",
+    "latitude": "49.45681420",
+    "longitude": "-2.53899790"
+  },
+  {
+    "iso2": "08",
+    "name": "St Pierre du Bois",
+    "native": "St Pierre du Bois",
+    "latitude": "49.43959950",
+    "longitude": "-2.64089630"
+  },
+  {
+    "iso2": "09",
+    "name": "St Sampson",
+    "native": "St Sampson",
+    "latitude": "49.48172730",
+    "longitude": "-2.53883950"
+  },
+  {
+    "iso2": "10",
+    "name": "St Saviour",
+    "native": "St Saviour",
+    "latitude": "49.44916480",
+    "longitude": "-2.62135570"
+  },
+  {
+    "iso2": "11",
+    "name": "Torteval",
+    "native": "Torteval",
+    "latitude": "49.43023210",
+    "longitude": "-2.66386210"
+  },
+  {
+    "iso2": "12",
+    "name": "Vale",
+    "native": "Vale",
+    "latitude": "49.49545600",
+    "longitude": "-2.52250870"
+  }
+]

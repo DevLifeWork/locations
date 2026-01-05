@@ -1,0 +1,121 @@
+[
+  {
+    "iso2": "14",
+    "name": "Acoua",
+    "native": "Acoua",
+    "latitude": "-12.72432450",
+    "longitude": "45.05893720"
+  },
+  {
+    "iso2": "16",
+    "name": "Bandraboua",
+    "native": "Bandraboua",
+    "latitude": "-12.70454820",
+    "longitude": "45.12219260"
+  },
+  {
+    "iso2": "05",
+    "name": "Bandrélé",
+    "native": "Bandrelé",
+    "latitude": "-12.91335860",
+    "longitude": "45.19286770"
+  },
+  {
+    "iso2": "07",
+    "name": "Boueni",
+    "native": "Bouen",
+    "latitude": "-12.91070860",
+    "longitude": "45.08012560"
+  },
+  {
+    "iso2": "11",
+    "name": "Chiconi",
+    "native": "Chiconi",
+    "latitude": "-12.83234970",
+    "longitude": "45.11497660"
+  },
+  {
+    "iso2": "08",
+    "name": "Chirongui",
+    "native": "Chirongui",
+    "latitude": "-12.93544000",
+    "longitude": "45.14921570"
+  },
+  {
+    "iso2": "04",
+    "name": "Dembeni",
+    "native": "Débat",
+    "latitude": "-12.84330810",
+    "longitude": "45.18399540"
+  },
+  {
+    "iso2": "01",
+    "name": "Dzaoudzi",
+    "native": "Leur",
+    "latitude": "-12.77606510",
+    "longitude": "45.25632460"
+  },
+  {
+    "iso2": "06",
+    "name": "Kani Keli",
+    "native": "Ce seul",
+    "latitude": "-12.95652220",
+    "longitude": "45.10526060"
+  },
+  {
+    "iso2": "17",
+    "name": "Koungou",
+    "native": "Maintenant",
+    "latitude": "-12.73575300",
+    "longitude": "45.20674590"
+  },
+  {
+    "iso2": "13",
+    "name": "M'Tsangamouji",
+    "native": "Entrée",
+    "latitude": "-12.76019410",
+    "longitude": "45.08768920"
+  },
+  {
+    "iso2": "03",
+    "name": "Mamoudzou",
+    "native": "Mamoudzou",
+    "latitude": "-12.78041360",
+    "longitude": "45.22797610"
+  },
+  {
+    "iso2": "15",
+    "name": "Mtsamboro",
+    "native": "Mtsamboro",
+    "latitude": "-12.69969690",
+    "longitude": "45.06799040"
+  },
+  {
+    "iso2": "10",
+    "name": "Ouangani",
+    "native": "Ambitieux",
+    "latitude": "-12.84982350",
+    "longitude": "45.13986640"
+  },
+  {
+    "iso2": "02",
+    "name": "Pamandzi",
+    "native": "En ville",
+    "latitude": "-12.79834460",
+    "longitude": "45.27465150"
+  },
+  {
+    "iso2": "09",
+    "name": "Sada",
+    "native": "Maintenant",
+    "latitude": "-12.85182890",
+    "longitude": "45.09931690"
+  },
+  {
+    "iso2": "12",
+    "name": "Tsingoni",
+    "native": "Tsingoni",
+    "latitude": "-12.78972520",
+    "longitude": "45.10380550"
+  }
+]

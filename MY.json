@@ -1,0 +1,114 @@
+[
+  {
+    "iso2": "01",
+    "name": "Johor",
+    "native": "Johor",
+    "latitude": "2.02288210",
+    "longitude": "103.31145640"
+  },
+  {
+    "iso2": "02",
+    "name": "Kedah",
+    "native": "Kedah",
+    "latitude": "5.80982650",
+    "longitude": "100.67150350"
+  },
+  {
+    "iso2": "03",
+    "name": "Kelantan",
+    "native": "Kelantan",
+    "latitude": "5.40213020",
+    "longitude": "102.06359720"
+  },
+  {
+    "iso2": "14",
+    "name": "Kuala Lumpur",
+    "native": "Kuala Lumpur",
+    "latitude": "3.15169640",
+    "longitude": "101.69423710"
+  },
+  {
+    "iso2": "15",
+    "name": "Labuan",
+    "native": "Labuan",
+    "latitude": "5.31683360",
+    "longitude": "115.21986130"
+  },
+  {
+    "iso2": "04",
+    "name": "Malacca",
+    "native": "Melaka",
+    "latitude": "2.18959400",
+    "longitude": "102.25008680"
+  },
+  {
+    "iso2": "05",
+    "name": "Negeri Sembilan",
+    "native": "Negeri Sembilan",
+    "latitude": "2.78318950",
+    "longitude": "102.19253190"
+  },
+  {
+    "iso2": "06",
+    "name": "Pahang",
+    "native": "Pahang",
+    "latitude": "3.61688220",
+    "longitude": "102.59945470"
+  },
+  {
+    "iso2": "07",
+    "name": "Penang",
+    "native": "Pulau Pinang",
+    "latitude": "5.40650130",
+    "longitude": "100.25590770"
+  },
+  {
+    "iso2": "08",
+    "name": "Perak",
+    "native": "Perak",
+    "latitude": "4.81218100",
+    "longitude": "100.97979080"
+  },
+  {
+    "iso2": "09",
+    "name": "Perlis",
+    "native": "Perlis",
+    "latitude": "6.48683920",
+    "longitude": "100.25776230"
+  },
+  {
+    "iso2": "16",
+    "name": "Putrajaya",
+    "native": "Putrajaya",
+    "latitude": "2.93843810",
+    "longitude": "101.69223000"
+  },
+  {
+    "iso2": "12",
+    "name": "Sabah",
+    "native": "Sabah",
+    "latitude": "5.42573590",
+    "longitude": "117.03263920"
+  },
+  {
+    "iso2": "13",
+    "name": "Sarawak",
+    "native": "Sarawak",
+    "latitude": "2.50238550",
+    "longitude": "112.95472830"
+  },
+  {
+    "iso2": "10",
+    "name": "Selangor",
+    "native": "Selangor",
+    "latitude": "3.20833040",
+    "longitude": "101.30414600"
+  },
+  {
+    "iso2": "11",
+    "name": "Terengganu",
+    "native": "Terengganu",
+    "latitude": "4.86307430",
+    "longitude": "102.99492970"
+  }
+]

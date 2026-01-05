@@ -1,0 +1,23 @@
+[
+  {
+    "iso2": "03",
+    "name": "Loyalty Islands Province",
+    "native": "Loyalty Islands Province",
+    "latitude": "-20.97296600",
+    "longitude": "167.28842950"
+  },
+  {
+    "iso2": "02",
+    "name": "North Province",
+    "native": "Province du Nord",
+    "latitude": "-20.14725120",
+    "longitude": "164.12375680"
+  },
+  {
+    "iso2": "01",
+    "name": "South Province",
+    "native": "Province du sud",
+    "latitude": "-22.27584210",
+    "longitude": "166.64179460"
+  }
+]
